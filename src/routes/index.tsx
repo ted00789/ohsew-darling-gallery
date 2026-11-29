@@ -3,7 +3,7 @@ import { ArrowRight, Heart, Scissors, Sparkles, Leaf } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CustomBand } from "@/components/site-shell";
 import { pageHead } from "@/lib/sewing";
-import hero from "@/assets/hero.webp.asset.json";
+import hero from "@/assets/sewing-red-dress.jpeg.asset.json";
 import clothing from "@/assets/clothing.webp.asset.json";
 import bows from "@/assets/bows.webp.asset.json";
 import home from "@/assets/home.webp.asset.json";
@@ -39,7 +39,7 @@ function Index() {
         <img
           className="hero-photo"
           src={hero.url}
-          alt="Mint gingham dress, floral bow, and sewing supplies on a linen worktable"
+          alt="Red heart-print dress, fabric bows, and sewing supplies on a linen worktable"
           fetchPriority="high"
         />
         <div className="content-width hero-content">
