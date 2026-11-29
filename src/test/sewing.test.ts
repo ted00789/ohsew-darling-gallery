@@ -4,9 +4,21 @@ import {
   contactSearchSchema,
   similarDescription,
   categories,
+  galleryGroups,
+  galleryItems,
 } from "@/lib/sewing";
 
 describe("Custom requests", () => {
+  it("offers exactly Girls and Boys as gallery entry groups", () => {
+    expect(galleryGroups.map((group) => group.name)).toEqual(["Girls", "Boys"]);
+  });
+  it("keeps girls clothing in Girls and boys clothing in Boys", () => {
+    expect(galleryItems("Girls", "Kids’ Clothing").map((item) => item.name)).toEqual(["Pink floral dress"]);
+    expect(galleryItems("Boys", "Kids’ Clothing").map((item) => item.name)).toEqual(["Embroidered shirt & gingham trousers"]);
+  });
+  it("includes the uploaded hair-accessories collection under Girls", () => {
+    expect(galleryItems("Girls", "Hair Accessories").map((item) => item.name)).toEqual(["A little bundle of bows"]);
+  });
   it("prefills the description with the requested item and customization option", () => {
     expect(similarDescription("Mint gingham flutter dress")).toBe(
       "I’d like something similar to Mint gingham flutter dress (or based on this design but with different colors/details).",

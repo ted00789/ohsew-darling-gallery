@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PageHeading, CustomBand } from "@/components/site-shell";
-import { categories, portfolio, similarDescription, pageHead } from "@/lib/sewing";
+import { galleryGroups, galleryItems, similarDescription, pageHead, type GalleryGroup } from "@/lib/sewing";
 export const Route = createFileRoute("/gallery")({
   head: () =>
     pageHead(
@@ -13,8 +13,10 @@ export const Route = createFileRoute("/gallery")({
   component: Gallery,
 });
 function Gallery() {
+  const [group, setGroup] = useState<GalleryGroup | null>(null);
   const [filter, setFilter] = useState("All");
-  const items = portfolio.filter((item) => filter === "All" || item.category === filter);
+  const items = group ? galleryItems(group, filter) : [];
+  const availableCategories = group ? [...new Set(galleryItems(group).map((item) => item.category))] : [];
   return (
     <>
       <PageHeading
@@ -22,8 +24,33 @@ function Gallery() {
         description="Find a starting point for something uniquely yours. Different colors, a personal detail, a whole new idea — there’s room to make it your own."
       />
       <section className="section content-width">
+        {group === null ? (
+          <div className="gallery-entry-grid">
+            {galleryGroups.map((entry) => (
+              <Button
+                key={entry.name}
+                variant="ghost"
+                className="category-card gallery-choice"
+                onClick={() => { setGroup(entry.name); setFilter("All"); }}
+              >
+                <img src={entry.image} alt={entry.alt} className="category-image gallery-photo" />
+                <div className="category-body">
+                  <h3>{entry.name}</h3>
+                  <span className="category-link">View collection <ArrowRight size={14} /></span>
+                </div>
+              </Button>
+            ))}
+          </div>
+        ) : (
+          <>
+            <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
+              <Button variant="outline" onClick={() => { setGroup(null); setFilter("All"); }}>
+                <ArrowLeft /> Girls &amp; Boys
+              </Button>
+              <h2>{group}</h2>
+            </div>
         <div className="filter-row" aria-label="Gallery categories">
-          {["All", ...categories].map((c) => (
+          {["All", ...availableCategories].map((c) => (
             <Button
               key={c}
               variant={filter === c ? "default" : "outline"}
@@ -44,7 +71,7 @@ function Gallery() {
               <img
                 src={item.image}
                 alt={item.name + " — illustrative sample"}
-                className="category-image"
+                className="category-image gallery-photo"
                 loading="lazy"
               />
               <div className="category-body">
@@ -59,8 +86,10 @@ function Gallery() {
             </article>
           ))}
         </div>
+          </>
+        )}
       </section>
-      <CustomBand />
+      {group !== null && <CustomBand />}
     </>
   );
 }

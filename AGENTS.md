@@ -31,6 +31,7 @@ use the editor.
 
 - Keep the shared header and footer in the root route and each content page in its own leaf route so navigation and metadata stay consistent.
 - Keep portfolio data, request-prefill generation, and form validation in the shared sewing module so gallery and contact contracts remain aligned.
+- Keep gallery group membership and filtering in the shared sewing module; the gallery opens with group cards so collection contents cannot leak into the initial selection screen.
 - Submit contact requests directly to the user-selected Formspree service; do not introduce a storage backend for this form because the owner chose external delivery.
 - Use CDN asset pointers for sample product imagery and clearly distinguish it from the owner's actual portfolio.
 - Build in TanStack Start SPA mode with Nitro disabled outside Lovable; enable its required deployment adapter only in Lovable's environment, and deploy only dist/client to GitHub Pages so self-hosting never requires a server runtime.

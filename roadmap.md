@@ -1,4 +1,6 @@
 # OhSEWDear website
+- [ ] Repair contact delivery through the supplied active Formspree link; verify acceptance (inbox arrival needs owner confirmation).
+- [x] Add Girls/Boys gallery entry cards and the three uploaded pictures; verify navigation and request prefilling.
 - [x] Build shared pastel styling and navigation using the uploaded logo.
 - [x] Build Home, Gallery, Pricing, How It Works, and Contact pages.
 - [x] Connect Formspree and gallery request prefilling.
