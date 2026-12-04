@@ -4,9 +4,9 @@ import { Button } from "@/components/ui/button";
 import { CustomBand } from "@/components/site-shell";
 import { pageHead } from "@/lib/sewing";
 import hero from "@/assets/sewing-red-dress.jpeg.asset.json";
-import clothing from "@/assets/clothing.webp.asset.json";
-import bows from "@/assets/bows.webp.asset.json";
-import home from "@/assets/home.webp.asset.json";
+import clothing from "@/assets/home-kids-red-dress.jpeg.asset.json";
+import bows from "@/assets/home-hair-three-bows.jpeg.asset.json";
+import home from "@/assets/home-pink-gingham-bow.jpeg.asset.json";
 export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
@@ -100,7 +100,7 @@ function Index() {
             <Link to="/gallery" key={item.title} className="category-card">
               <div className="overflow-hidden">
                 <img
-                  className="category-image"
+                  className="category-image home-category-image"
                   src={item.image}
                   alt={item.title + " — sample inspiration"}
                   loading="lazy"

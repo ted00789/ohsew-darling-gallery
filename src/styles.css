@@ -255,6 +255,11 @@
 .category-card:hover .category-image {
   transform: scale(1.025);
 }
+.category-image.home-category-image {
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-position: center;
+}
 .category-body {
   padding: 22px 24px;
 }
