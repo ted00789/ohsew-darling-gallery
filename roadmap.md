@@ -1,4 +1,5 @@
 # OhSEWDear website
+- [x] Add collection intros, 4:5 photos in a two-column mobile grid, and swipeable picture carousels.
 - [x] Set up Girls/Boys picture galleries with horizontal photos and Request Similar buttons underneath.
 - [ ] Repair contact delivery through the supplied active Formspree link; verify acceptance (inbox arrival needs owner confirmation).
 - [x] Add Girls/Boys gallery entry cards and the three uploaded pictures; verify navigation and request prefilling.

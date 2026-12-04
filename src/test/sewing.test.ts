@@ -19,6 +19,11 @@ describe("Custom requests", () => {
   it("includes the uploaded hair-accessories collection under Girls", () => {
     expect(galleryItems("Girls", "Hair Accessories").map((item) => item.name)).toEqual(["A little bundle of bows"]);
   });
+  it("gives every gallery piece multiple photos for its carousel", () => {
+    for (const group of galleryGroups) {
+      expect(galleryItems(group.name).every((item) => item.images.length >= 2)).toBe(true);
+    }
+  });
   it("prefills the description with the requested item and customization option", () => {
     expect(similarDescription("Mint gingham flutter dress")).toBe(
       "I’d like something similar to Mint gingham flutter dress (or based on this design but with different colors/details).",

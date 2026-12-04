@@ -2,6 +2,11 @@ import { z } from "zod";
 import girls from "@/assets/girls-floral-dress.jpeg.asset.json";
 import boys from "@/assets/boys-gingham-outfit.jpeg.asset.json";
 import hairAccessories from "@/assets/hair-accessories-bows.jpeg.asset.json";
+import redDress from "@/assets/home-kids-red-dress.jpeg.asset.json";
+import hairBows from "@/assets/home-hair-three-bows.jpeg.asset.json";
+import pinkBow from "@/assets/home-pink-gingham-bow.jpeg.asset.json";
+import sewingRedDress from "@/assets/sewing-red-dress.jpeg.asset.json";
+import clothing from "@/assets/clothing.webp.asset.json";
 import bows from "@/assets/bows.webp.asset.json";
 import home from "@/assets/home.webp.asset.json";
 export const categories = [
@@ -18,16 +23,61 @@ export const galleryGroups = [
   { name: "Boys", image: boys.url, alt: "Embroidered white shirt with red gingham trousers" },
 ] as const;
 export type GalleryGroup = (typeof galleryGroups)[number]["name"];
-type PortfolioItem = { name: string; category: (typeof categories)[number]; image: string; groups: readonly GalleryGroup[] };
+type PortfolioItem = {
+  name: string;
+  category: (typeof categories)[number];
+  images: readonly string[];
+  groups: readonly GalleryGroup[];
+};
 export const portfolio: PortfolioItem[] = [
-  { name: "Pink floral dress", category: categories[0], image: girls.url, groups: ["Girls"] },
-  { name: "Embroidered shirt & gingham trousers", category: categories[0], image: boys.url, groups: ["Boys"] },
-  { name: "A little bundle of bows", category: categories[1], image: hairAccessories.url, groups: ["Girls"] },
-  { name: "Floral embroidery hoop", category: categories[2], image: home.url, groups: ["Girls", "Boys"] },
-  { name: "Pastel birthday bunting", category: categories[3], image: home.url, groups: ["Girls", "Boys"] },
-  { name: "Keepsake patchwork quilt", category: categories[4], image: home.url, groups: ["Girls", "Boys"] },
-  { name: "Sweet floral embroidery", category: categories[5], image: home.url, groups: ["Girls", "Boys"] },
-  { name: "Little fabric keepsakes", category: categories[6], image: bows.url, groups: ["Girls", "Boys"] },
+  {
+    name: "Pink floral dress",
+    category: categories[0],
+    images: [girls.url, redDress.url, sewingRedDress.url, clothing.url],
+    groups: ["Girls"],
+  },
+  {
+    name: "Embroidered shirt & gingham trousers",
+    category: categories[0],
+    images: [boys.url, clothing.url],
+    groups: ["Boys"],
+  },
+  {
+    name: "A little bundle of bows",
+    category: categories[1],
+    images: [hairAccessories.url, hairBows.url, pinkBow.url, bows.url],
+    groups: ["Girls"],
+  },
+  {
+    name: "Floral embroidery hoop",
+    category: categories[2],
+    images: [home.url, pinkBow.url],
+    groups: ["Girls", "Boys"],
+  },
+  {
+    name: "Pastel birthday bunting",
+    category: categories[3],
+    images: [home.url, hairBows.url, pinkBow.url],
+    groups: ["Girls", "Boys"],
+  },
+  {
+    name: "Keepsake patchwork quilt",
+    category: categories[4],
+    images: [home.url, pinkBow.url],
+    groups: ["Girls", "Boys"],
+  },
+  {
+    name: "Sweet floral embroidery",
+    category: categories[5],
+    images: [home.url, girls.url, pinkBow.url],
+    groups: ["Girls", "Boys"],
+  },
+  {
+    name: "Little fabric keepsakes",
+    category: categories[6],
+    images: [bows.url, hairAccessories.url, hairBows.url],
+    groups: ["Girls", "Boys"],
+  },
 ];
 export function galleryItems(group: GalleryGroup, category = "All") {
   return portfolio.filter((item) => item.groups.includes(group) && (category === "All" || item.category === category));
