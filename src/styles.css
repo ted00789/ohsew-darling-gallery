@@ -356,7 +356,7 @@
 }
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
 }
 .gallery-entry-grid {
@@ -376,6 +376,12 @@
   height: auto;
   aspect-ratio: 16 / 9;
   object-fit: contain;
+}
+.category-image.gallery-collection-photo {
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center;
 }
 .sample-label {
   font-size: 10px;

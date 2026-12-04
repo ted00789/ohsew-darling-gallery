@@ -14,9 +14,7 @@ export const Route = createFileRoute("/gallery")({
 });
 function Gallery() {
   const [group, setGroup] = useState<GalleryGroup | null>(null);
-  const [filter, setFilter] = useState("All");
-  const items = group ? galleryItems(group, filter) : [];
-  const availableCategories = group ? [...new Set(galleryItems(group).map((item) => item.category))] : [];
+  const items = group ? galleryItems(group) : [];
   return (
     <>
       <PageHeading
@@ -31,7 +29,7 @@ function Gallery() {
                 key={entry.name}
                 variant="ghost"
                 className="category-card gallery-choice"
-                onClick={() => { setGroup(entry.name); setFilter("All"); }}
+                onClick={() => setGroup(entry.name)}
               >
                 <img src={entry.image} alt={entry.alt} className="category-image gallery-photo" />
                 <div className="category-body">
@@ -44,40 +42,26 @@ function Gallery() {
         ) : (
           <>
             <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
-              <Button variant="outline" onClick={() => { setGroup(null); setFilter("All"); }}>
+              <Button variant="outline" onClick={() => setGroup(null)}>
                 <ArrowLeft /> Girls &amp; Boys
               </Button>
               <h2>{group}</h2>
             </div>
-        <div className="filter-row" aria-label="Gallery categories">
-          {["All", ...availableCategories].map((c) => (
-            <Button
-              key={c}
-              variant={filter === c ? "default" : "outline"}
-              aria-pressed={filter === c}
-              onClick={() => setFilter(c)}
-              size="sm"
-            >
-              {c}
-            </Button>
-          ))}
-        </div>
         <p className="gallery-caption">
           Sample inspiration • Sarah’s own creations are coming soon.
         </p>
-        <div className="gallery-grid">
+        <div className="gallery-grid" aria-label={`${group} picture gallery`}>
           {items.map((item) => (
             <article className="category-card" key={item.name}>
               <img
                 src={item.image}
                 alt={item.name + " — illustrative sample"}
-                className="category-image gallery-photo"
+                className="category-image gallery-collection-photo"
                 loading="lazy"
               />
               <div className="category-body">
-                <p className="sample-label">{item.category}</p>
                 <h3>{item.name}</h3>
-                <Button asChild variant="link" className="p-0 mt-2">
+                <Button asChild variant="outline" className="mt-4 w-full">
                   <Link to="/contact" search={{ description: similarDescription(item.name) }}>
                     Request Similar <ArrowRight />
                   </Link>
