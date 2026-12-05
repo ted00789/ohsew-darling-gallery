@@ -1,4 +1,5 @@
 # OhSEWDear website
+- [ ] Optimize navigation, readability, gallery controls, and forms for mobile phones.
 - [x] Separate gallery cards by clothing design and color; keep only matching photos in each carousel.
 - [x] Match Girls/Boys entry cards to 4:5 and add eight uploaded photos in matching product carousels.
 - [x] Add collection intros, 4:5 photos in a two-column mobile grid, and swipeable picture carousels.
