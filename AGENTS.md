@@ -30,9 +30,11 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Keep the shared header and footer in the root route and each content page in its own leaf route so navigation and metadata stay consistent.
-- Keep portfolio data, request-prefill generation, and form validation in the shared sewing module so gallery and contact contracts remain aligned.
-- Keep gallery group membership and filtering in the shared sewing module; the gallery opens with group cards so collection contents cannot leak into the initial selection screen.
+- Keep the shopping category structure in the shared shop-structure module so the navigation, listing pages, and static build stay in step.
+- Keep product records in the product data file and the storefront rules in the shared shop module; the site is static, so that file is the inventory and there is no admin dashboard or database.
+- Never show a product without a price, a photo, and a payment link; mark it sold out or hidden instead of rendering a broken card.
+- Keep request-prefill generation, form validation, and page metadata helpers in the shared sewing module so the Interest/Idea Form and every "request something similar" link stay aligned.
 - Submit contact requests directly to the user-selected Formspree service; do not introduce a storage backend for this form because the owner chose external delivery.
 - Use CDN asset pointers for sample product imagery and clearly distinguish it from the owner's actual portfolio.
 - Build in TanStack Start SPA mode with Nitro disabled outside Lovable; enable its required deployment adapter only in Lovable's environment, and deploy only dist/client to GitHub Pages so self-hosting never requires a server runtime.
-- Generate static shell entry files for every existing route and package pointer assets during the shell's build callback, so clean deep links and images work without hosting rewrites or an asset proxy.
+- Generate static shell entry files for every existing route and for each non-hidden product, and package pointer assets during the shell's build callback, so clean deep links and images work without hosting rewrites or an asset proxy.

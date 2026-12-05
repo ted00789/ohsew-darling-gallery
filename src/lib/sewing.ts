@@ -1,136 +1,21 @@
 import { z } from "zod";
-import girls from "@/assets/girls-floral-dress.jpeg.asset.json";
-import boys from "@/assets/boys-gingham-outfit.jpeg.asset.json";
-import hairAccessories from "@/assets/hair-accessories-bows.jpeg.asset.json";
-import redDress from "@/assets/home-kids-red-dress.jpeg.asset.json";
-import pinkBow from "@/assets/home-pink-gingham-bow.jpeg.asset.json";
-import sewingRedDress from "@/assets/sewing-red-dress.jpeg.asset.json";
-import clothing from "@/assets/clothing.webp.asset.json";
-import hero from "@/assets/hero.webp.asset.json";
-import bows from "@/assets/bows.webp.asset.json";
-import home from "@/assets/home.webp.asset.json";
-import greenAngelOverall from "@/assets/gallery-green-angel-overall.jpeg.asset.json";
-import greenAngelOverallFlatlay from "@/assets/gallery-green-angel-overall-flatlay.png.asset.json";
-import redChristmasVest from "@/assets/gallery-red-christmas-vest.jpeg.asset.json";
-import patternedBows from "@/assets/gallery-patterned-bows.jpeg.asset.json";
-import blueGinghamBow from "@/assets/gallery-blue-gingham-bow.jpeg.asset.json";
-import poohOutfit from "@/assets/gallery-pooh-gingham-outfit.jpeg.asset.json";
-import poohOutfitFlatlay from "@/assets/gallery-pooh-gingham-flatlay.jpeg.asset.json";
-import pinkDaisyDress from "@/assets/gallery-pink-daisy-dress.png.asset.json";
-export const categories = [
-  "Kids’ Clothing",
-  "Hair Accessories",
-  "Home Decor",
-  "Birthday",
-  "Quilts & Larger Pieces",
-  "Embroidery & Appliqué",
-  "Bookmarks & Small Items",
-] as const;
-export const galleryGroups = [
-  { name: "Girls", image: girls.url, alt: "Pink floral dress with a pastel collar" },
-  { name: "Boys", image: boys.url, alt: "Pooh shirt with red gingham trousers" },
-] as const;
-export type GalleryGroup = (typeof galleryGroups)[number]["name"];
-type PortfolioItem = {
-  name: string;
-  category: (typeof categories)[number];
-  images: readonly string[];
-  groups: readonly GalleryGroup[];
-};
-export const portfolio: PortfolioItem[] = [
-  {
-    name: "Pink floral dress",
-    category: categories[0],
-    images: [girls.url],
-    groups: ["Girls"],
-  },
-  {
-    name: "Pink daisy ruffle dress",
-    category: categories[0],
-    images: [pinkDaisyDress.url],
-    groups: ["Girls"],
-  },
-  {
-    name: "Red heart-print dress",
-    category: categories[0],
-    images: [redDress.url, sewingRedDress.url],
-    groups: ["Girls"],
-  },
-  {
-    name: "Green gingham dress",
-    category: categories[0],
-    images: [clothing.url, hero.url],
-    groups: ["Girls"],
-  },
-  {
-    name: "Pooh shirt & red gingham trousers",
-    category: categories[0],
-    images: [boys.url],
-    groups: ["Boys"],
-  },
-  {
-    name: "Pooh shirt & red gingham shorts",
-    category: categories[0],
-    images: [poohOutfitFlatlay.url, poohOutfit.url],
-    groups: ["Boys"],
-  },
-  {
-    name: "Green angel Christmas overall",
-    category: categories[0],
-    images: [greenAngelOverallFlatlay.url, greenAngelOverall.url],
-    groups: ["Boys"],
-  },
-  {
-    name: "Red teddy Christmas vest",
-    category: categories[0],
-    images: [redChristmasVest.url],
-    groups: ["Boys"],
-  },
-  {
-    name: "A little bundle of bows",
-    category: categories[1],
-    images: [hairAccessories.url],
-    groups: ["Girls"],
-  },
-  {
-    name: "Pastel floral & mint bows",
-    category: categories[1],
-    images: [bows.url],
-    groups: ["Girls"],
-  },
-  {
-    name: "Blue gingham & patterned bows",
-    category: categories[1],
-    images: [patternedBows.url, blueGinghamBow.url],
-    groups: ["Girls"],
-  },
-  {
-    name: "Pink gingham wall bow",
-    category: categories[2],
-    images: [pinkBow.url],
-    groups: ["Girls", "Boys"],
-  },
-  {
-    name: "Pastel quilt, bunting & embroidery",
-    category: categories[2],
-    images: [home.url],
-    groups: ["Girls", "Boys"],
-  },
-];
-export function galleryItems(group: GalleryGroup, category = "All") {
-  return portfolio.filter((item) => item.groups.includes(group) && (category === "All" || item.category === category));
-}
+
+// Shared contract for the Interest/Idea Form: the same fields and prefill text are used
+// by the form itself and by every "request something similar" link across the site.
 export const similarDescription = (name: string) =>
   `I’d like something similar to ${name} (or based on this design but with different colors/details).`;
+
 export const contactSchema = z.object({
   name: z.string().trim().min(1, "Please enter your name.").max(100),
   email: z.string().trim().email("Please enter a valid email address.").max(255),
   phone: z.string().trim().max(40),
   description: z.string().trim().min(1, "Please describe what you’d like made.").max(5000),
 });
+
 export const contactSearchSchema = z.object({
   description: z.string().max(5000).optional().catch(""),
 });
+
 export function pageHead(title: string, description: string) {
   return {
     meta: [

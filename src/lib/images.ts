@@ -1,0 +1,70 @@
+// Every photo available to the storefront, keyed by a short name used in the product data.
+// Dropping a new asset pointer into src/assets and adding a line here makes it usable.
+import girlsFloralDress from "@/assets/girls-floral-dress.jpeg.asset.json";
+import boysGinghamOutfit from "@/assets/boys-gingham-outfit.jpeg.asset.json";
+import hairAccessoriesBows from "@/assets/hair-accessories-bows.jpeg.asset.json";
+import homeKidsRedDress from "@/assets/home-kids-red-dress.jpeg.asset.json";
+import homeHairThreeBows from "@/assets/home-hair-three-bows.jpeg.asset.json";
+import homePinkGinghamBow from "@/assets/home-pink-gingham-bow.jpeg.asset.json";
+import sewingRedDress from "@/assets/sewing-red-dress.jpeg.asset.json";
+import clothing from "@/assets/clothing.webp.asset.json";
+import hero from "@/assets/hero.webp.asset.json";
+import bows from "@/assets/bows.webp.asset.json";
+import home from "@/assets/home.webp.asset.json";
+import greenAngelOverall from "@/assets/gallery-green-angel-overall.jpeg.asset.json";
+import greenAngelOverallFlatlay from "@/assets/gallery-green-angel-overall-flatlay.png.asset.json";
+import redChristmasVest from "@/assets/gallery-red-christmas-vest.jpeg.asset.json";
+import patternedBows from "@/assets/gallery-patterned-bows.jpeg.asset.json";
+import blueGinghamBow from "@/assets/gallery-blue-gingham-bow.jpeg.asset.json";
+import poohOutfit from "@/assets/gallery-pooh-gingham-outfit.jpeg.asset.json";
+import poohOutfitFlatlay from "@/assets/gallery-pooh-gingham-flatlay.jpeg.asset.json";
+import pinkDaisyDress from "@/assets/gallery-pink-daisy-dress.png.asset.json";
+
+export const productImages: Record<string, string> = {
+  "girls-floral-dress": girlsFloralDress.url,
+  "boys-gingham-outfit": boysGinghamOutfit.url,
+  "hair-accessories-bows": hairAccessoriesBows.url,
+  "home-kids-red-dress": homeKidsRedDress.url,
+  "home-hair-three-bows": homeHairThreeBows.url,
+  "home-pink-gingham-bow": homePinkGinghamBow.url,
+  "sewing-red-dress": sewingRedDress.url,
+  clothing: clothing.url,
+  hero: hero.url,
+  bows: bows.url,
+  home: home.url,
+  "green-angel-overall": greenAngelOverall.url,
+  "green-angel-overall-flatlay": greenAngelOverallFlatlay.url,
+  "red-christmas-vest": redChristmasVest.url,
+  "patterned-bows": patternedBows.url,
+  "blue-gingham-bow": blueGinghamBow.url,
+  "pooh-outfit": poohOutfit.url,
+  "pooh-outfit-flatlay": poohOutfitFlatlay.url,
+  "pink-daisy-dress": pinkDaisyDress.url,
+};
+
+export function resolveImage(key: string) {
+  return productImages[key];
+}
+
+// Inspo Gallery: past creations shown as photography only — no names, prices, or buying.
+export const inspoPhotos: readonly { key: string; alt: string }[] = [
+  { key: "girls-floral-dress", alt: "Pink floral dress with a pale collar laid on linen" },
+  { key: "pink-daisy-dress", alt: "Pink daisy-print ruffle dress laid on linen" },
+  { key: "home-kids-red-dress", alt: "Red heart-print dress with a white collar on linen" },
+  { key: "sewing-red-dress", alt: "Red heart-print dress with bows and sewing supplies" },
+  { key: "clothing", alt: "Green gingham dress laid on linen" },
+  { key: "hero", alt: "Green gingham dress with sewing supplies" },
+  { key: "boys-gingham-outfit", alt: "Bear-embroidered shirt with red gingham trousers" },
+  { key: "pooh-outfit", alt: "Child wearing a Pooh shirt with red gingham shorts" },
+  { key: "pooh-outfit-flatlay", alt: "Pooh shirt with matching red gingham shorts laid flat" },
+  { key: "green-angel-overall", alt: "Baby wearing a green angel Christmas overall" },
+  { key: "green-angel-overall-flatlay", alt: "Green angel Christmas overall laid on linen" },
+  { key: "red-christmas-vest", alt: "Baby wearing a red Christmas vest and trousers" },
+  { key: "hair-accessories-bows", alt: "Three fabric bows stacked on linen" },
+  { key: "bows", alt: "Pastel floral and mint fabric bows" },
+  { key: "patterned-bows", alt: "Blue gingham, rainbow-striped, and floral fabric bows" },
+  { key: "blue-gingham-bow", alt: "Child wearing a blue gingham bow" },
+  { key: "home-hair-three-bows", alt: "Three fabric bows on a linen background" },
+  { key: "home-pink-gingham-bow", alt: "Large pink gingham bow hanging above a console" },
+  { key: "home", alt: "Pastel quilt, bunting, and embroidery pieces" },
+];

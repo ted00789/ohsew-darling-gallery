@@ -1,14 +1,39 @@
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
+import { shopRoutePaths } from "../src/lib/shop-structure";
 
 // Build tooling only: these files serve the same client-rendered shell, not SSR pages.
-export const staticRoutes = ["/", "/gallery", "/pricing", "/how-it-works", "/contact"] as const;
+export const staticRoutes = ["/", "/contact", ...shopRoutePaths()];
+
+const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+// Every product needs its own entry file so a shared product link opens without a rewrite server.
+export async function productRoutes(root: string) {
+  const raw = await readFile(resolve(root, "src/data/products.json"), "utf8").catch(() => "[]");
+  let data: unknown;
+  try {
+    data = JSON.parse(raw);
+  } catch {
+    return [];
+  }
+  if (!Array.isArray(data)) return [];
+
+  const slugs = new Set<string>();
+  for (const entry of data) {
+    if (!entry || typeof entry !== "object") continue;
+    const { slug, status } = entry as { slug?: unknown; status?: unknown };
+    if (status === "hidden") continue;
+    if (typeof slug === "string" && SLUG.test(slug)) slugs.add(slug);
+  }
+  return [...slugs].map((slug) => `/product/${slug}`);
+}
 
 export async function prepareStaticSite(root: string, html: string) {
   const output = resolve(root, "dist/client");
+  const routes = [...staticRoutes, ...(await productRoutes(root))];
   await mkdir(output, { recursive: true });
   await Promise.all(
-    staticRoutes.map(async (route) => {
+    routes.map(async (route) => {
       const entry = resolve(output, `.${route}`, "index.html");
       await mkdir(dirname(entry), { recursive: true });
       await writeFile(entry, html);

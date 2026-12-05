@@ -1,18 +1,18 @@
 # OhSEWDear website
 - [ ] Optimize navigation, readability, gallery controls, and forms for mobile phones.
+- [x] Restructure the site into a static boutique: Home, Shop Now dropdown, Contact only.
+- [x] Add shop listing pages for every Girls, Boys, Accessories, and Misc subcategory.
+- [x] Add product detail pages with a photo carousel, price, Stripe Buy Now, and Sold Out handling.
+- [x] Move the inquiry form to the Made to Order Interest/Idea Form and keep Contact as details only.
+- [x] Add the Inspo Gallery with a persistent Interest/Idea Form button.
+- [x] Update the home page to "One of a Kind & Made to Order" with four category cards.
+- [x] Generate static entry files for the new routes and every non-hidden product.
+- [ ] Owner to add real products, prices, photos, and Stripe payment links to src/data/products.json.
+- [ ] Repair contact delivery through the supplied active Formspree link; verify acceptance (inbox arrival needs owner confirmation).
+- [ ] Verify generated production files on plain static hosting (requires the GitHub build artifact; sandbox checks expose no production folder).
+- [ ] Verify the repaired published website (requires publishing the saved repair).
 - [x] Separate gallery cards by clothing design and color; keep only matching photos in each carousel.
 - [x] Match Girls/Boys entry cards to 4:5 and add eight uploaded photos in matching product carousels.
 - [x] Add collection intros, 4:5 photos in a two-column mobile grid, and swipeable picture carousels.
-- [x] Set up Girls/Boys picture galleries with horizontal photos and Request Similar buttons underneath.
-- [ ] Repair contact delivery through the supplied active Formspree link; verify acceptance (inbox arrival needs owner confirmation).
-- [x] Add Girls/Boys gallery entry cards and the three uploaded pictures; verify navigation and request prefilling.
 - [x] Build shared pastel styling and navigation using the uploaded logo.
-- [x] Build Home, Gallery, Pricing, How It Works, and Contact pages.
-- [x] Connect Formspree and gallery request prefilling.
-- [x] Verify navigation, filters, request flow, and mobile layout.
 - [x] Configure a static SPA build without a hosting runtime for GitHub Pages.
-- [x] Preserve clean URLs with static entry files and update GitHub Pages output.
-- [x] Use the requested placeholder contact endpoint and verify submission states.
-- [x] Repair preview loading and Lovable publishing compatibility; verify all five pages and navigation.
-- [ ] Verify generated production files on plain static hosting (requires the GitHub build artifact; sandbox checks expose no production folder).
-- [ ] Verify the repaired published website (requires publishing the saved repair).

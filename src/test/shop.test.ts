@@ -1,0 +1,97 @@
+import { describe, expect, it } from "vitest";
+import {
+  canPurchase,
+  findProduct,
+  formatPrice,
+  isListable,
+  isSoldOut,
+  listedProducts,
+  productPhotos,
+  productsIn,
+  type Product,
+} from "@/lib/shop";
+import { findSubcategory, shopSections } from "@/lib/shop-structure";
+
+const base: Product = {
+  slug: "test-dress",
+  name: "Test Dress",
+  section: "girls",
+  subcategory: "dresses",
+  price: 48,
+  currency: "USD",
+  images: ["girls-floral-dress"],
+  description: "",
+  details: [],
+  quantity: 1,
+  status: "available",
+  stripeLinks: [{ label: "Pay with card", url: "https://buy.stripe.com/test" }],
+};
+
+describe("Storefront rules", () => {
+  it("offers the requested sections and subcategories", () => {
+    expect(shopSections.map((section) => section.name)).toEqual([
+      "Girls",
+      "Boys",
+      "Accessories",
+      "Misc",
+    ]);
+    expect(findSubcategory("girls", "outerwear")?.subcategory.name).toBe("Outerwear");
+    expect(findSubcategory("boys", "one-piece")?.subcategory.name).toBe("One Piece");
+    expect(findSubcategory("accessories", "purses")?.subcategory.name).toBe("Purses");
+    expect(findSubcategory("misc", "quilts")?.subcategory.name).toBe("Quilts");
+    expect(findSubcategory("girls", "quilts")).toBeUndefined();
+  });
+
+  it("marks a piece sold out when its quantity reaches zero", () => {
+    expect(isSoldOut({ ...base, quantity: 0 })).toBe(true);
+    expect(isSoldOut({ ...base, status: "sold-out" })).toBe(true);
+    expect(isSoldOut({ ...base, quantity: 2 })).toBe(false);
+  });
+
+  it("only allows a purchase while the piece is in stock and has a Stripe link", () => {
+    expect(canPurchase(base)).toBe(true);
+    expect(canPurchase({ ...base, quantity: 0 })).toBe(false);
+    expect(canPurchase({ ...base, stripeLinks: [] })).toBe(false);
+  });
+
+  it("keeps hidden pieces off the storefront", () => {
+    expect(isListable({ ...base, status: "hidden" })).toBe(false);
+  });
+
+  it("never shows an incomplete piece", () => {
+    expect(isListable({ ...base, section: "girls", subcategory: "quilts" })).toBe(false);
+    expect(isListable({ ...base, images: ["not-a-real-photo"] })).toBe(false);
+    expect(isListable({ ...base, stripeLinks: [] })).toBe(false);
+    // A sold out piece needs no payment link, so it stays visible with its badge.
+    expect(isListable({ ...base, stripeLinks: [], quantity: 0 })).toBe(true);
+  });
+
+  it("lists only pieces from the requested section and subcategory", () => {
+    const catalog: Product[] = [
+      base,
+      { ...base, slug: "boy-set", section: "boys", subcategory: "sets" },
+      { ...base, slug: "girl-bow", section: "accessories", subcategory: "bows" },
+    ];
+    expect(productsIn("girls", "dresses", catalog).map((p) => p.slug)).toEqual(["test-dress"]);
+    expect(productsIn("boys", undefined, catalog).map((p) => p.slug)).toEqual(["boy-set"]);
+    expect(productsIn("accessories", undefined, catalog).map((p) => p.slug)).toEqual(["girl-bow"]);
+    expect(productsIn("misc", undefined, catalog)).toEqual([]);
+  });
+
+  it("shows prices as US currency", () => {
+    expect(formatPrice(48)).toBe("$48.00");
+    expect(formatPrice(1234.5, "USD")).toBe("$1,234.50");
+  });
+
+  it("never lists a product without a price, a photo, and a real category", () => {
+    for (const product of listedProducts) {
+      expect(product.price).toBeGreaterThan(0);
+      expect(productPhotos(product).length).toBeGreaterThan(0);
+      expect(findSubcategory(product.section, product.subcategory)).toBeDefined();
+    }
+  });
+
+  it("finds a listed product by its slug only", () => {
+    expect(findProduct("definitely-not-a-product")).toBeUndefined();
+  });
+});

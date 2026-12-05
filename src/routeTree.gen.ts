@@ -11,9 +11,15 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ContactRouteImport } from './routes/contact'
-import { Route as GalleryRouteImport } from './routes/gallery'
-import { Route as HowItWorksRouteImport } from './routes/how-it-works'
-import { Route as PricingRouteImport } from './routes/pricing'
+import { Route as MadeToOrderRouteImport } from './routes/made-to-order'
+import { Route as ShopRouteImport } from './routes/shop'
+import { Route as MadeToOrderIndexRouteImport } from './routes/made-to-order/index'
+import { Route as MadeToOrderInterestFormRouteImport } from './routes/made-to-order/interest-form'
+import { Route as ProductSlugRouteImport } from './routes/product/$slug'
+import { Route as ShopIndexRouteImport } from './routes/shop/index'
+import { Route as ShopSectionRouteImport } from './routes/shop/$section'
+import { Route as ShopSectionIndexRouteImport } from './routes/shop/$section/index'
+import { Route as ShopSectionSubcategoryRouteImport } from './routes/shop/$section/$subcategory'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -25,58 +31,134 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
-const GalleryRoute = GalleryRouteImport.update({
-  id: '/gallery',
-  path: '/gallery',
+const MadeToOrderRoute = MadeToOrderRouteImport.update({
+  id: '/made-to-order',
+  path: '/made-to-order',
   getParentRoute: () => rootRouteImport,
 } as any)
-const HowItWorksRoute = HowItWorksRouteImport.update({
-  id: '/how-it-works',
-  path: '/how-it-works',
+const ShopRoute = ShopRouteImport.update({
+  id: '/shop',
+  path: '/shop',
   getParentRoute: () => rootRouteImport,
 } as any)
-const PricingRoute = PricingRouteImport.update({
-  id: '/pricing',
-  path: '/pricing',
+const MadeToOrderIndexRoute = MadeToOrderIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => MadeToOrderRoute,
+} as any)
+const MadeToOrderInterestFormRoute = MadeToOrderInterestFormRouteImport.update({
+  id: '/interest-form',
+  path: '/interest-form',
+  getParentRoute: () => MadeToOrderRoute,
+} as any)
+const ProductSlugRoute = ProductSlugRouteImport.update({
+  id: '/product/$slug',
+  path: '/product/$slug',
   getParentRoute: () => rootRouteImport,
+} as any)
+const ShopIndexRoute = ShopIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ShopRoute,
+} as any)
+const ShopSectionRoute = ShopSectionRouteImport.update({
+  id: '/$section',
+  path: '/$section',
+  getParentRoute: () => ShopRoute,
+} as any)
+const ShopSectionIndexRoute = ShopSectionIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ShopSectionRoute,
+} as any)
+const ShopSectionSubcategoryRoute = ShopSectionSubcategoryRouteImport.update({
+  id: '/$subcategory',
+  path: '/$subcategory',
+  getParentRoute: () => ShopSectionRoute,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
-  '/gallery': typeof GalleryRoute
-  '/how-it-works': typeof HowItWorksRoute
-  '/pricing': typeof PricingRoute
+  '/made-to-order': typeof MadeToOrderRouteWithChildren
+  '/shop': typeof ShopRouteWithChildren
+  '/made-to-order/interest-form': typeof MadeToOrderInterestFormRoute
+  '/product/$slug': typeof ProductSlugRoute
+  '/shop/$section': typeof ShopSectionRouteWithChildren
+  '/made-to-order/': typeof MadeToOrderIndexRoute
+  '/shop/': typeof ShopIndexRoute
+  '/shop/$section/$subcategory': typeof ShopSectionSubcategoryRoute
+  '/shop/$section/': typeof ShopSectionIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
-  '/gallery': typeof GalleryRoute
-  '/how-it-works': typeof HowItWorksRoute
-  '/pricing': typeof PricingRoute
+  '/made-to-order/interest-form': typeof MadeToOrderInterestFormRoute
+  '/product/$slug': typeof ProductSlugRoute
+  '/made-to-order': typeof MadeToOrderIndexRoute
+  '/shop': typeof ShopIndexRoute
+  '/shop/$section/$subcategory': typeof ShopSectionSubcategoryRoute
+  '/shop/$section': typeof ShopSectionIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
-  '/gallery': typeof GalleryRoute
-  '/how-it-works': typeof HowItWorksRoute
-  '/pricing': typeof PricingRoute
+  '/made-to-order': typeof MadeToOrderRouteWithChildren
+  '/shop': typeof ShopRouteWithChildren
+  '/made-to-order/interest-form': typeof MadeToOrderInterestFormRoute
+  '/product/$slug': typeof ProductSlugRoute
+  '/shop/$section': typeof ShopSectionRouteWithChildren
+  '/made-to-order/': typeof MadeToOrderIndexRoute
+  '/shop/': typeof ShopIndexRoute
+  '/shop/$section/$subcategory': typeof ShopSectionSubcategoryRoute
+  '/shop/$section/': typeof ShopSectionIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/contact' | '/gallery' | '/how-it-works' | '/pricing'
+  fullPaths:
+    | '/'
+    | '/contact'
+    | '/made-to-order'
+    | '/shop'
+    | '/made-to-order/interest-form'
+    | '/product/$slug'
+    | '/shop/$section'
+    | '/made-to-order/'
+    | '/shop/'
+    | '/shop/$section/$subcategory'
+    | '/shop/$section/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/contact' | '/gallery' | '/how-it-works' | '/pricing'
-  id: '__root__' | '/' | '/contact' | '/gallery' | '/how-it-works' | '/pricing'
+  to:
+    | '/'
+    | '/contact'
+    | '/made-to-order/interest-form'
+    | '/product/$slug'
+    | '/made-to-order'
+    | '/shop'
+    | '/shop/$section/$subcategory'
+    | '/shop/$section'
+  id:
+    | '__root__'
+    | '/'
+    | '/contact'
+    | '/made-to-order'
+    | '/shop'
+    | '/made-to-order/interest-form'
+    | '/product/$slug'
+    | '/shop/$section'
+    | '/made-to-order/'
+    | '/shop/'
+    | '/shop/$section/$subcategory'
+    | '/shop/$section/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ContactRoute: typeof ContactRoute
-  GalleryRoute: typeof GalleryRoute
-  HowItWorksRoute: typeof HowItWorksRoute
-  PricingRoute: typeof PricingRoute
+  MadeToOrderRoute: typeof MadeToOrderRouteWithChildren
+  ShopRoute: typeof ShopRouteWithChildren
+  ProductSlugRoute: typeof ProductSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -95,36 +177,118 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/gallery': {
-      id: '/gallery'
-      path: '/gallery'
-      fullPath: '/gallery'
-      preLoaderRoute: typeof GalleryRouteImport
+    '/made-to-order': {
+      id: '/made-to-order'
+      path: '/made-to-order'
+      fullPath: '/made-to-order'
+      preLoaderRoute: typeof MadeToOrderRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/how-it-works': {
-      id: '/how-it-works'
-      path: '/how-it-works'
-      fullPath: '/how-it-works'
-      preLoaderRoute: typeof HowItWorksRouteImport
+    '/shop': {
+      id: '/shop'
+      path: '/shop'
+      fullPath: '/shop'
+      preLoaderRoute: typeof ShopRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/pricing': {
-      id: '/pricing'
-      path: '/pricing'
-      fullPath: '/pricing'
-      preLoaderRoute: typeof PricingRouteImport
+    '/made-to-order/': {
+      id: '/made-to-order/'
+      path: '/'
+      fullPath: '/made-to-order/'
+      preLoaderRoute: typeof MadeToOrderIndexRouteImport
+      parentRoute: typeof MadeToOrderRoute
+    }
+    '/made-to-order/interest-form': {
+      id: '/made-to-order/interest-form'
+      path: '/interest-form'
+      fullPath: '/made-to-order/interest-form'
+      preLoaderRoute: typeof MadeToOrderInterestFormRouteImport
+      parentRoute: typeof MadeToOrderRoute
+    }
+    '/product/$slug': {
+      id: '/product/$slug'
+      path: '/product/$slug'
+      fullPath: '/product/$slug'
+      preLoaderRoute: typeof ProductSlugRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/shop/': {
+      id: '/shop/'
+      path: '/'
+      fullPath: '/shop/'
+      preLoaderRoute: typeof ShopIndexRouteImport
+      parentRoute: typeof ShopRoute
+    }
+    '/shop/$section': {
+      id: '/shop/$section'
+      path: '/$section'
+      fullPath: '/shop/$section'
+      preLoaderRoute: typeof ShopSectionRouteImport
+      parentRoute: typeof ShopRoute
+    }
+    '/shop/$section/': {
+      id: '/shop/$section/'
+      path: '/'
+      fullPath: '/shop/$section/'
+      preLoaderRoute: typeof ShopSectionIndexRouteImport
+      parentRoute: typeof ShopSectionRoute
+    }
+    '/shop/$section/$subcategory': {
+      id: '/shop/$section/$subcategory'
+      path: '/$subcategory'
+      fullPath: '/shop/$section/$subcategory'
+      preLoaderRoute: typeof ShopSectionSubcategoryRouteImport
+      parentRoute: typeof ShopSectionRoute
     }
   }
 }
 
+interface MadeToOrderRouteChildren {
+  MadeToOrderInterestFormRoute: typeof MadeToOrderInterestFormRoute
+  MadeToOrderIndexRoute: typeof MadeToOrderIndexRoute
+}
+
+const MadeToOrderRouteChildren: MadeToOrderRouteChildren = {
+  MadeToOrderInterestFormRoute: MadeToOrderInterestFormRoute,
+  MadeToOrderIndexRoute: MadeToOrderIndexRoute,
+}
+
+const MadeToOrderRouteWithChildren = MadeToOrderRoute._addFileChildren(
+  MadeToOrderRouteChildren,
+)
+
+interface ShopSectionRouteChildren {
+  ShopSectionSubcategoryRoute: typeof ShopSectionSubcategoryRoute
+  ShopSectionIndexRoute: typeof ShopSectionIndexRoute
+}
+
+const ShopSectionRouteChildren: ShopSectionRouteChildren = {
+  ShopSectionSubcategoryRoute: ShopSectionSubcategoryRoute,
+  ShopSectionIndexRoute: ShopSectionIndexRoute,
+}
+
+const ShopSectionRouteWithChildren = ShopSectionRoute._addFileChildren(
+  ShopSectionRouteChildren,
+)
+
+interface ShopRouteChildren {
+  ShopSectionRoute: typeof ShopSectionRouteWithChildren
+  ShopIndexRoute: typeof ShopIndexRoute
+}
+
+const ShopRouteChildren: ShopRouteChildren = {
+  ShopSectionRoute: ShopSectionRouteWithChildren,
+  ShopIndexRoute: ShopIndexRoute,
+}
+
+const ShopRouteWithChildren = ShopRoute._addFileChildren(ShopRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ContactRoute: ContactRoute,
-  GalleryRoute: GalleryRoute,
-  HowItWorksRoute: HowItWorksRoute,
-  PricingRoute: PricingRoute,
+  MadeToOrderRoute: MadeToOrderRouteWithChildren,
+  ShopRoute: ShopRouteWithChildren,
+  ProductSlugRoute: ProductSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

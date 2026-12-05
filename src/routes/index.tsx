@@ -7,31 +7,16 @@ import hero from "@/assets/sewing-red-dress.jpeg.asset.json";
 import clothing from "@/assets/home-kids-red-dress.jpeg.asset.json";
 import bows from "@/assets/home-hair-three-bows.jpeg.asset.json";
 import home from "@/assets/home-pink-gingham-bow.jpeg.asset.json";
+
 export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
-      "Handmade with love",
-      "Custom children’s clothing, hair accessories, quilts, embroidery, and thoughtful handmade creations by Sarah Manas.",
+      "One of a Kind & Made to Order",
+      "Shop finished handmade pieces for girls, boys, and the home — or request something made just for you by Sarah Manas.",
     ),
   component: Index,
 });
-const previews = [
-  {
-    title: "Kids’ Clothing",
-    description: "Little outfits for big memories. Made for your one-of-a-kind little ones.",
-    image: clothing.url,
-  },
-  {
-    title: "Hair Accessories",
-    description: "Sweet bows and pretty little details to brighten every day.",
-    image: bows.url,
-  },
-  {
-    title: "Home & Celebrations",
-    description: "Thoughtful touches for cozy homes and moments worth celebrating.",
-    image: home.url,
-  },
-];
+
 function Index() {
   return (
     <>
@@ -49,24 +34,22 @@ function Index() {
             </div>
             <p className="hero-brand">OhSEWDear — by Sarah Manas</p>
             <h1>
-              Handmade creations
+              One of a Kind
               <br />
-              for those <em>dearest</em>
-              <br />
-              to you.
+              &amp; <em>Made to Order</em>
             </h1>
             <p className="hero-summary">
-              From little outfits to treasured keepsakes, each piece is made just for you — with
-              care in every stitch.
+              Finished pieces ready to go to a new home, and custom creations made just for you —
+              with care in every stitch.
             </p>
             <div className="hero-actions">
               <Button asChild size="lg">
-                <Link to="/gallery">
-                  See the Gallery <ArrowRight />
+                <Link to="/shop">
+                  Shop Now <ArrowRight />
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline">
-                <Link to="/contact">Request a Custom Piece</Link>
+                <Link to="/made-to-order/interest-form">Interest/Idea Form</Link>
               </Button>
             </div>
             <div className="hero-note">
@@ -77,13 +60,13 @@ function Index() {
       </section>
       <div className="trust-strip">
         <span>
-          <Scissors size={16} /> Handmade with care
+          <Sparkles size={16} /> One of a Kind
         </span>
         <span>
-          <Sparkles size={16} /> Made just for you
+          <Scissors size={16} /> Made to Order
         </span>
         <span>
-          <Leaf size={16} /> Little details, big love
+          <Leaf size={16} /> Handmade by Sarah
         </span>
       </div>
       <section className="section content-width">
@@ -95,26 +78,77 @@ function Index() {
             smile.
           </p>
         </div>
-        <div className="category-grid">
-          {previews.map((item) => (
-            <Link to="/gallery" key={item.title} className="category-card">
-              <div className="overflow-hidden">
-                <img
-                  className="category-image home-category-image"
-                  src={item.image}
-                  alt={item.title + " — sample inspiration"}
-                  loading="lazy"
-                />
+        <div className="category-grid home-category-grid">
+          <Link to="/shop" className="category-card">
+            <div className="overflow-hidden">
+              <img
+                className="category-image home-category-image"
+                src={clothing.url}
+                alt="Kids’ Clothing — sample inspiration"
+                loading="lazy"
+              />
+            </div>
+            <div className="category-body">
+              <h3>Kids’ Clothing</h3>
+              <p>Little outfits for big memories. Made for your one-of-a-kind little ones.</p>
+              <span className="category-link">
+                Browse the shop <ArrowRight size={14} />
+              </span>
+            </div>
+          </Link>
+          <Link to="/shop/$section" params={{ section: "accessories" }} className="category-card">
+            <div className="overflow-hidden">
+              <img
+                className="category-image home-category-image"
+                src={bows.url}
+                alt="Accessories — sample inspiration"
+                loading="lazy"
+              />
+            </div>
+            <div className="category-body">
+              <h3>Accessories</h3>
+              <p>Sweet bows and pretty little details to brighten every day.</p>
+              <span className="category-link">
+                Find your inspiration <ArrowRight size={14} />
+              </span>
+            </div>
+          </Link>
+          <Link to="/shop/$section" params={{ section: "misc" }} className="category-card">
+            <div className="overflow-hidden">
+              <img
+                className="category-image home-category-image"
+                src={home.url}
+                alt="Home & Celebrations — sample inspiration"
+                loading="lazy"
+              />
+            </div>
+            <div className="category-body">
+              <h3>Home &amp; Celebrations</h3>
+              <p>Thoughtful touches for cozy homes and moments worth celebrating.</p>
+              <span className="category-link">
+                Find your inspiration <ArrowRight size={14} />
+              </span>
+            </div>
+          </Link>
+          <Link to="/made-to-order/interest-form" className="category-card">
+            <div className="overflow-hidden">
+              <div
+                className="category-image-placeholder"
+                role="img"
+                aria-label="Made to Order — photograph coming soon"
+              >
+                <Scissors size={28} strokeWidth={1.4} />
+                <span>A photograph is on its way</span>
               </div>
-              <div className="category-body">
-                <h3>{item.title}</h3>
-                <p>{item.description}</p>
-                <span className="category-link">
-                  Find your inspiration <ArrowRight size={14} />
-                </span>
-              </div>
-            </Link>
-          ))}
+            </div>
+            <div className="category-body">
+              <h3>Made to Order</h3>
+              <p>No perfect piece yet? Tell me your idea and I’ll make it just for you.</p>
+              <span className="category-link">
+                Share your idea <ArrowRight size={14} />
+              </span>
+            </div>
+          </Link>
         </div>
       </section>
       <CustomBand />
