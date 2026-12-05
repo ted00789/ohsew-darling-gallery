@@ -16,27 +16,45 @@ describe("Custom requests", () => {
     expect(galleryItems("Girls", "Kids’ Clothing").map((item) => item.name)).toEqual([
       "Pink floral dress",
       "Pink daisy ruffle dress",
+      "Red heart-print dress",
+      "Green gingham dress",
     ]);
     expect(galleryItems("Boys", "Kids’ Clothing").map((item) => item.name)).toEqual([
-      "Embroidered shirt & gingham trousers",
+      "Pooh shirt & red gingham trousers",
       "Pooh shirt & red gingham shorts",
       "Green angel Christmas overall",
       "Red teddy Christmas vest",
     ]);
   });
-  it("includes both hair-accessories collections under Girls", () => {
+  it("keeps each visually different bow set in its own Girls collection", () => {
     expect(galleryItems("Girls", "Hair Accessories").map((item) => item.name)).toEqual([
       "A little bundle of bows",
+      "Pastel floral & mint bows",
       "Blue gingham & patterned bows",
     ]);
   });
-  it("gives every gallery piece at least one photo", () => {
+  it("gives every gallery piece at least one photo without duplicate slides", () => {
     for (const group of galleryGroups) {
-      expect(galleryItems(group.name).every((item) => item.images.length >= 1)).toBe(true);
+      for (const item of galleryItems(group.name)) {
+        expect(item.images.length).toBeGreaterThanOrEqual(1);
+        expect(new Set(item.images).size).toBe(item.images.length);
+      }
     }
   });
-  it("keeps each newly uploaded matching set together", () => {
+  it("separates the pink floral dress from other colors and designs", () => {
+    const pinkFloral = galleryItems("Girls").find((item) => item.name === "Pink floral dress");
+    const pinkDaisy = galleryItems("Girls").find((item) => item.name === "Pink daisy ruffle dress");
+    const redDress = galleryItems("Girls").find((item) => item.name === "Red heart-print dress");
+    expect(pinkFloral?.images.map((image) => image.split("/").pop())).toEqual(["girls-floral-dress.jpeg"]);
+    expect(pinkDaisy?.images.map((image) => image.split("/").pop())).toEqual(["gallery-pink-daisy-dress.png"]);
+    expect(redDress?.images.map((image) => image.split("/").pop())).toEqual([
+      "home-kids-red-dress.jpeg",
+      "sewing-red-dress.jpeg",
+    ]);
+  });
+  it("keeps matching photo sets together", () => {
     const expectedSlides = {
+      "Green gingham dress": ["clothing.webp", "sewing-hero.webp"],
       "Green angel Christmas overall": [
         "gallery-green-angel-overall-flatlay.png",
         "gallery-green-angel-overall.jpeg",
@@ -51,9 +69,8 @@ describe("Custom requests", () => {
       ],
     };
     for (const [name, filenames] of Object.entries(expectedSlides)) {
-      const item = galleryItems(name === "Blue gingham & patterned bows" ? "Girls" : "Boys").find(
-        (entry) => entry.name === name,
-      );
+      const group = ["Blue gingham & patterned bows", "Green gingham dress"].includes(name) ? "Girls" : "Boys";
+      const item = galleryItems(group).find((entry) => entry.name === name);
       expect(item?.images.map((image) => image.split("/").pop())).toEqual(filenames);
     }
   });

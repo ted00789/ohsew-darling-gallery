@@ -3,10 +3,10 @@ import girls from "@/assets/girls-floral-dress.jpeg.asset.json";
 import boys from "@/assets/boys-gingham-outfit.jpeg.asset.json";
 import hairAccessories from "@/assets/hair-accessories-bows.jpeg.asset.json";
 import redDress from "@/assets/home-kids-red-dress.jpeg.asset.json";
-import hairBows from "@/assets/home-hair-three-bows.jpeg.asset.json";
 import pinkBow from "@/assets/home-pink-gingham-bow.jpeg.asset.json";
 import sewingRedDress from "@/assets/sewing-red-dress.jpeg.asset.json";
 import clothing from "@/assets/clothing.webp.asset.json";
+import hero from "@/assets/hero.webp.asset.json";
 import bows from "@/assets/bows.webp.asset.json";
 import home from "@/assets/home.webp.asset.json";
 import greenAngelOverall from "@/assets/gallery-green-angel-overall.jpeg.asset.json";
@@ -28,7 +28,7 @@ export const categories = [
 ] as const;
 export const galleryGroups = [
   { name: "Girls", image: girls.url, alt: "Pink floral dress with a pastel collar" },
-  { name: "Boys", image: boys.url, alt: "Embroidered white shirt with red gingham trousers" },
+  { name: "Boys", image: boys.url, alt: "Pooh shirt with red gingham trousers" },
 ] as const;
 export type GalleryGroup = (typeof galleryGroups)[number]["name"];
 type PortfolioItem = {
@@ -41,7 +41,7 @@ export const portfolio: PortfolioItem[] = [
   {
     name: "Pink floral dress",
     category: categories[0],
-    images: [girls.url, redDress.url, sewingRedDress.url, clothing.url],
+    images: [girls.url],
     groups: ["Girls"],
   },
   {
@@ -51,9 +51,21 @@ export const portfolio: PortfolioItem[] = [
     groups: ["Girls"],
   },
   {
-    name: "Embroidered shirt & gingham trousers",
+    name: "Red heart-print dress",
     category: categories[0],
-    images: [boys.url, clothing.url],
+    images: [redDress.url, sewingRedDress.url],
+    groups: ["Girls"],
+  },
+  {
+    name: "Green gingham dress",
+    category: categories[0],
+    images: [clothing.url, hero.url],
+    groups: ["Girls"],
+  },
+  {
+    name: "Pooh shirt & red gingham trousers",
+    category: categories[0],
+    images: [boys.url],
     groups: ["Boys"],
   },
   {
@@ -77,7 +89,13 @@ export const portfolio: PortfolioItem[] = [
   {
     name: "A little bundle of bows",
     category: categories[1],
-    images: [hairAccessories.url, hairBows.url, pinkBow.url, bows.url],
+    images: [hairAccessories.url],
+    groups: ["Girls"],
+  },
+  {
+    name: "Pastel floral & mint bows",
+    category: categories[1],
+    images: [bows.url],
     groups: ["Girls"],
   },
   {
@@ -87,33 +105,15 @@ export const portfolio: PortfolioItem[] = [
     groups: ["Girls"],
   },
   {
-    name: "Floral embroidery hoop",
+    name: "Pink gingham wall bow",
     category: categories[2],
-    images: [home.url, pinkBow.url],
+    images: [pinkBow.url],
     groups: ["Girls", "Boys"],
   },
   {
-    name: "Pastel birthday bunting",
-    category: categories[3],
-    images: [home.url, hairBows.url, pinkBow.url],
-    groups: ["Girls", "Boys"],
-  },
-  {
-    name: "Keepsake patchwork quilt",
-    category: categories[4],
-    images: [home.url, pinkBow.url],
-    groups: ["Girls", "Boys"],
-  },
-  {
-    name: "Sweet floral embroidery",
-    category: categories[5],
-    images: [home.url, girls.url, pinkBow.url],
-    groups: ["Girls", "Boys"],
-  },
-  {
-    name: "Little fabric keepsakes",
-    category: categories[6],
-    images: [bows.url, hairAccessories.url, hairBows.url],
+    name: "Pastel quilt, bunting & embroidery",
+    category: categories[2],
+    images: [home.url],
     groups: ["Girls", "Boys"],
   },
 ];

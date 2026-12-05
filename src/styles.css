@@ -416,6 +416,9 @@
   object-position: center;
   user-select: none;
 }
+.gallery-collection-photo[src$="sewing-red-dress.jpeg"] {
+  object-position: right center;
+}
 .gallery-carousel-controls {
   display: flex;
   align-items: center;
