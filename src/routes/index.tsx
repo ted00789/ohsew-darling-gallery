@@ -94,7 +94,7 @@ function Index() {
               <h3>Kids’ Clothing</h3>
               <p>Little outfits for big memories. Made for your one-of-a-kind little ones.</p>
               <span className="category-link">
-                Browse the shop <ArrowRight size={14} />
+                Browse to shop <ArrowRight size={14} />
               </span>
             </div>
           </Link>
@@ -111,7 +111,7 @@ function Index() {
               <h3>Accessories</h3>
               <p>Sweet bows and pretty little details to brighten every day.</p>
               <span className="category-link">
-                Browse the shop <ArrowRight size={14} />
+                Browse to shop <ArrowRight size={14} />
               </span>
             </div>
           </Link>
@@ -128,7 +128,7 @@ function Index() {
               <h3>Home &amp; Celebrations</h3>
               <p>Thoughtful touches for cozy homes and moments worth celebrating.</p>
               <span className="category-link">
-                Find your inspiration <ArrowRight size={14} />
+                Browse to shop <ArrowRight size={14} />
               </span>
             </div>
           </Link>

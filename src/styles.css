@@ -1177,6 +1177,19 @@
 .home-category-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
+.home-category-grid .category-card {
+  display: flex;
+  flex-direction: column;
+}
+.home-category-grid .category-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.home-category-grid .category-link {
+  margin-top: auto;
+  padding-top: 15px;
+}
 .category-image-placeholder {
   aspect-ratio: 4 / 5;
   display: grid;
