@@ -41,8 +41,8 @@ function Index() {
               to you.
             </h1>
             <p className="hero-summary">
-              Finished pieces ready to go to a new home, and custom creations made just for you —
-              with care in every stitch.
+              From little outfits to treasured keepsakes, each piece is made just for you — with
+              care in every stitch.
             </p>
             <div className="hero-actions">
               <Button asChild size="lg">
