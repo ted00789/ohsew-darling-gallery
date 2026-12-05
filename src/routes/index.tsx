@@ -111,7 +111,7 @@ function Index() {
               <h3>Accessories</h3>
               <p>Sweet bows and pretty little details to brighten every day.</p>
               <span className="category-link">
-                Find your inspiration <ArrowRight size={14} />
+                Browse the shop <ArrowRight size={14} />
               </span>
             </div>
           </Link>
