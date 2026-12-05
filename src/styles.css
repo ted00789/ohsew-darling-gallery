@@ -45,6 +45,7 @@
   --mint: oklch(0.958 0.027 10);
   --blush: oklch(0.972 0.021 28);
   --lilac: oklch(0.95 0.02 300);
+  --slogan-red: oklch(0.5 0.19 22);
   --shadow-soft: 0 8px 24px oklch(0.33 0.032 355 / 0.06);
 }
 @layer base {
@@ -181,7 +182,7 @@
   margin-bottom: 22px;
 }
 .hero h1 em {
-  color: var(--primary);
+  color: var(--slogan-red);
 }
 .hero-summary {
   max-width: 390px;

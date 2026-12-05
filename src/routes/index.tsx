@@ -34,9 +34,11 @@ function Index() {
             </div>
             <p className="hero-brand">OhSEWDear — by Sarah Manas</p>
             <h1>
-              One of a Kind
+              Handmade creations
               <br />
-              &amp; <em>Made to Order</em>
+              for those <em>dearest</em>
+              <br />
+              to you.
             </h1>
             <p className="hero-summary">
               Finished pieces ready to go to a new home, and custom creations made just for you —
