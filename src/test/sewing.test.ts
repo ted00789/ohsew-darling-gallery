@@ -13,15 +13,48 @@ describe("Custom requests", () => {
     expect(galleryGroups.map((group) => group.name)).toEqual(["Girls", "Boys"]);
   });
   it("keeps girls clothing in Girls and boys clothing in Boys", () => {
-    expect(galleryItems("Girls", "Kids’ Clothing").map((item) => item.name)).toEqual(["Pink floral dress"]);
-    expect(galleryItems("Boys", "Kids’ Clothing").map((item) => item.name)).toEqual(["Embroidered shirt & gingham trousers"]);
+    expect(galleryItems("Girls", "Kids’ Clothing").map((item) => item.name)).toEqual([
+      "Pink floral dress",
+      "Pink daisy ruffle dress",
+    ]);
+    expect(galleryItems("Boys", "Kids’ Clothing").map((item) => item.name)).toEqual([
+      "Embroidered shirt & gingham trousers",
+      "Pooh shirt & red gingham shorts",
+      "Green angel Christmas overall",
+      "Red teddy Christmas vest",
+    ]);
   });
-  it("includes the uploaded hair-accessories collection under Girls", () => {
-    expect(galleryItems("Girls", "Hair Accessories").map((item) => item.name)).toEqual(["A little bundle of bows"]);
+  it("includes both hair-accessories collections under Girls", () => {
+    expect(galleryItems("Girls", "Hair Accessories").map((item) => item.name)).toEqual([
+      "A little bundle of bows",
+      "Blue gingham & patterned bows",
+    ]);
   });
-  it("gives every gallery piece multiple photos for its carousel", () => {
+  it("gives every gallery piece at least one photo", () => {
     for (const group of galleryGroups) {
-      expect(galleryItems(group.name).every((item) => item.images.length >= 2)).toBe(true);
+      expect(galleryItems(group.name).every((item) => item.images.length >= 1)).toBe(true);
+    }
+  });
+  it("keeps each newly uploaded matching set together", () => {
+    const expectedSlides = {
+      "Green angel Christmas overall": [
+        "gallery-green-angel-overall-flatlay.png",
+        "gallery-green-angel-overall.jpeg",
+      ],
+      "Pooh shirt & red gingham shorts": [
+        "gallery-pooh-gingham-flatlay.jpeg",
+        "gallery-pooh-gingham-outfit.jpeg",
+      ],
+      "Blue gingham & patterned bows": [
+        "gallery-patterned-bows.jpeg",
+        "gallery-blue-gingham-bow.jpeg",
+      ],
+    };
+    for (const [name, filenames] of Object.entries(expectedSlides)) {
+      const item = galleryItems(name === "Blue gingham & patterned bows" ? "Girls" : "Boys").find(
+        (entry) => entry.name === name,
+      );
+      expect(item?.images.map((image) => image.split("/").pop())).toEqual(filenames);
     }
   });
   it("prefills the description with the requested item and customization option", () => {

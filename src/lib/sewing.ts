@@ -9,6 +9,14 @@ import sewingRedDress from "@/assets/sewing-red-dress.jpeg.asset.json";
 import clothing from "@/assets/clothing.webp.asset.json";
 import bows from "@/assets/bows.webp.asset.json";
 import home from "@/assets/home.webp.asset.json";
+import greenAngelOverall from "@/assets/gallery-green-angel-overall.jpeg.asset.json";
+import greenAngelOverallFlatlay from "@/assets/gallery-green-angel-overall-flatlay.png.asset.json";
+import redChristmasVest from "@/assets/gallery-red-christmas-vest.jpeg.asset.json";
+import patternedBows from "@/assets/gallery-patterned-bows.jpeg.asset.json";
+import blueGinghamBow from "@/assets/gallery-blue-gingham-bow.jpeg.asset.json";
+import poohOutfit from "@/assets/gallery-pooh-gingham-outfit.jpeg.asset.json";
+import poohOutfitFlatlay from "@/assets/gallery-pooh-gingham-flatlay.jpeg.asset.json";
+import pinkDaisyDress from "@/assets/gallery-pink-daisy-dress.png.asset.json";
 export const categories = [
   "Kids’ Clothing",
   "Hair Accessories",
@@ -37,15 +45,45 @@ export const portfolio: PortfolioItem[] = [
     groups: ["Girls"],
   },
   {
+    name: "Pink daisy ruffle dress",
+    category: categories[0],
+    images: [pinkDaisyDress.url],
+    groups: ["Girls"],
+  },
+  {
     name: "Embroidered shirt & gingham trousers",
     category: categories[0],
     images: [boys.url, clothing.url],
     groups: ["Boys"],
   },
   {
+    name: "Pooh shirt & red gingham shorts",
+    category: categories[0],
+    images: [poohOutfitFlatlay.url, poohOutfit.url],
+    groups: ["Boys"],
+  },
+  {
+    name: "Green angel Christmas overall",
+    category: categories[0],
+    images: [greenAngelOverallFlatlay.url, greenAngelOverall.url],
+    groups: ["Boys"],
+  },
+  {
+    name: "Red teddy Christmas vest",
+    category: categories[0],
+    images: [redChristmasVest.url],
+    groups: ["Boys"],
+  },
+  {
     name: "A little bundle of bows",
     category: categories[1],
     images: [hairAccessories.url, hairBows.url, pinkBow.url, bows.url],
+    groups: ["Girls"],
+  },
+  {
+    name: "Blue gingham & patterned bows",
+    category: categories[1],
+    images: [patternedBows.url, blueGinghamBow.url],
     groups: ["Girls"],
   },
   {

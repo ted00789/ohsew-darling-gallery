@@ -1,4 +1,5 @@
 # OhSEWDear website
+- [x] Match Girls/Boys entry cards to 4:5 and add eight uploaded photos in matching product carousels.
 - [x] Add collection intros, 4:5 photos in a two-column mobile grid, and swipeable picture carousels.
 - [x] Set up Girls/Boys picture galleries with horizontal photos and Request Similar buttons underneath.
 - [ ] Repair contact delivery through the supplied active Formspree link; verify acceptance (inbox arrival needs owner confirmation).

@@ -49,33 +49,35 @@ function GalleryCarousel({ name, images }: { name: string; images: readonly stri
           </div>
         ))}
       </div>
-      <div className="gallery-carousel-controls">
-        <Button
-          type="button"
-          variant="ghost"
-          size="icon"
-          className="gallery-carousel-button"
-          aria-label={`Previous photo for ${name}`}
-          onClick={() => goTo(current - 1)}
-          disabled={current === 0}
-        >
-          <ChevronLeft />
-        </Button>
-        <span className="gallery-carousel-count" aria-live="polite">
-          {current + 1} / {images.length}
-        </span>
-        <Button
-          type="button"
-          variant="ghost"
-          size="icon"
-          className="gallery-carousel-button"
-          aria-label={`Next photo for ${name}`}
-          onClick={() => goTo(current + 1)}
-          disabled={current === images.length - 1}
-        >
-          <ChevronRight />
-        </Button>
-      </div>
+      {images.length > 1 && (
+        <div className="gallery-carousel-controls">
+          <Button
+            type="button"
+            variant="ghost"
+            size="icon"
+            className="gallery-carousel-button"
+            aria-label={`Previous photo for ${name}`}
+            onClick={() => goTo(current - 1)}
+            disabled={current === 0}
+          >
+            <ChevronLeft />
+          </Button>
+          <span className="gallery-carousel-count" aria-live="polite">
+            {current + 1} / {images.length}
+          </span>
+          <Button
+            type="button"
+            variant="ghost"
+            size="icon"
+            className="gallery-carousel-button"
+            aria-label={`Next photo for ${name}`}
+            onClick={() => goTo(current + 1)}
+            disabled={current === images.length - 1}
+          >
+            <ChevronRight />
+          </Button>
+        </div>
+      )}
     </div>
   );
 }

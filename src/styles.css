@@ -374,8 +374,9 @@
 }
 .category-image.gallery-photo {
   height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: contain;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
 }
 .gallery-intro {
   max-width: 620px;
