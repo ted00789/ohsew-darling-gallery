@@ -100,6 +100,10 @@ import girlsTiggerFloralSetShirt from "@/assets/girls-tigger-floral-set-shirt.jp
 import girlsTiggerFloralSetPants from "@/assets/girls-tigger-floral-set-pants.jpeg.asset.json";
 import girlsTiggerFloralSetWaistbandDetail from "@/assets/girls-tigger-floral-set-waistband-detail.jpeg.asset.json";
 import girlsTiggerFloralSetHemDetail from "@/assets/girls-tigger-floral-set-hem-detail.jpeg.asset.json";
+import floralPants4tFront from "@/assets/floral-pants-4t-front.jpeg.asset.json";
+import floralPants4tBack from "@/assets/floral-pants-4t-back.jpeg.asset.json";
+import floralPants4tWaistbandDetail from "@/assets/floral-pants-4t-waistband-detail.jpeg.asset.json";
+import floralPants4tHemDetail from "@/assets/floral-pants-4t-hem-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -202,6 +206,10 @@ export const productImages: Record<string, string> = {
   "girls-tigger-floral-set-pants": girlsTiggerFloralSetPants.url,
   "girls-tigger-floral-set-waistband-detail": girlsTiggerFloralSetWaistbandDetail.url,
   "girls-tigger-floral-set-hem-detail": girlsTiggerFloralSetHemDetail.url,
+  "floral-pants-4t-front": floralPants4tFront.url,
+  "floral-pants-4t-back": floralPants4tBack.url,
+  "floral-pants-4t-waistband-detail": floralPants4tWaistbandDetail.url,
+  "floral-pants-4t-hem-detail": floralPants4tHemDetail.url,
 };
 
 export function resolveImage(key: string) {

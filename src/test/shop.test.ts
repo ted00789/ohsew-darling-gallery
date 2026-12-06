@@ -486,4 +486,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/3cI7sL7Uae423W486KcAo0f" },
     ]);
   });
+
+  it("lists 4T Floral Pants in Girls Bottoms with four matching photos", () => {
+    const pants = productsIn("girls", "bottoms").find((product) => product.slug === "4t-floral-pants");
+    expect(pants?.name).toBe("4T Floral Pants");
+    expect(pants?.images).toEqual([
+      "floral-pants-4t-front",
+      "floral-pants-4t-back",
+      "floral-pants-4t-waistband-detail",
+      "floral-pants-4t-hem-detail",
+    ]);
+    if (!pants) throw new Error("4T Floral Pants must be listed");
+    expect(productPhotos(pants)).toHaveLength(4);
+  });
+
+  it("prices 4T Floral Pants at exactly $28 USD", () => {
+    expect(findProduct("4t-floral-pants")?.price).toBe(28);
+    expect(findProduct("4t-floral-pants")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for 4T Floral Pants", () => {
+    expect(findProduct("4t-floral-pants")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/5kQcN50rI0dc64cdr4cAo0g" },
+    ]);
+  });
 });

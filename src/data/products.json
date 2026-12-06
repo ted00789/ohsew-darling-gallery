@@ -399,5 +399,29 @@
         "url": "https://buy.stripe.com/3cI7sL7Uae423W486KcAo0f"
       }
     ]
+  },
+  {
+    "slug": "4t-floral-pants",
+    "name": "4T Floral Pants",
+    "section": "girls",
+    "subcategory": "bottoms",
+    "price": 28,
+    "currency": "USD",
+    "images": [
+      "floral-pants-4t-front",
+      "floral-pants-4t-back",
+      "floral-pants-4t-waistband-detail",
+      "floral-pants-4t-hem-detail"
+    ],
+    "description": "Floral-print pants in size 4T, with pink, peach, and yellow flowers on a light background and a gathered elastic waistband.",
+    "details": ["Size 4T", "Pink, peach, and yellow floral print", "Elastic waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/5kQcN50rI0dc64cdr4cAo0g"
+      }
+    ]
   }
 ]
