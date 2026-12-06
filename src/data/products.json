@@ -98,5 +98,30 @@
         "url": "https://buy.stripe.com/bJe28r1vM2lkgIQdr4cAo03"
       }
     ]
+  },
+  {
+    "slug": "2t-valentines-posh-dress",
+    "name": "2T Valentine's Posh Dress",
+    "section": "girls",
+    "subcategory": "dresses",
+    "price": 48,
+    "currency": "USD",
+    "images": [
+      "valentines-posh-dress-front",
+      "valentines-posh-dress-back",
+      "valentines-posh-dress-collar-detail",
+      "valentines-posh-dress-sleeve-detail",
+      "valentines-posh-dress-back-buttons"
+    ],
+    "description": "A red-and-pink heart-print dress with a white collar, short puff sleeves, and a gathered skirt, handmade in size 2T.",
+    "details": ["Size 2T", "Red-and-pink heart-print fabric", "White collar", "Short puff sleeves", "Back button closure"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/cNi28r1vM1hgaksbiWcAo04"
+      }
+    ]
   }
 ]

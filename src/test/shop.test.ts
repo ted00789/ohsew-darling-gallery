@@ -185,4 +185,29 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/bJe28r1vM2lkgIQdr4cAo03" },
     ]);
   });
+
+  it("lists the Valentine's Posh Dress in Girls Dresses with its five matching photos", () => {
+    const dress = productsIn("girls", "dresses").find((product) => product.slug === "2t-valentines-posh-dress");
+    expect(dress?.name).toBe("2T Valentine's Posh Dress");
+    expect(dress?.images).toEqual([
+      "valentines-posh-dress-front",
+      "valentines-posh-dress-back",
+      "valentines-posh-dress-collar-detail",
+      "valentines-posh-dress-sleeve-detail",
+      "valentines-posh-dress-back-buttons",
+    ]);
+    if (!dress) throw new Error("Valentine's Posh Dress must be listed");
+    expect(productPhotos(dress)).toHaveLength(5);
+  });
+
+  it("prices the Valentine's Posh Dress at exactly $48 USD", () => {
+    expect(findProduct("2t-valentines-posh-dress")?.price).toBe(48);
+    expect(findProduct("2t-valentines-posh-dress")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Valentine's Posh Dress", () => {
+    expect(findProduct("2t-valentines-posh-dress")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/cNi28r1vM1hgaksbiWcAo04" },
+    ]);
+  });
 });
