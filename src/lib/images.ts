@@ -153,6 +153,10 @@ import christmasSquaresBowFront from "@/assets/christmas-squares-door-bow-front.
 import christmasSquaresBowAlternate from "@/assets/christmas-squares-door-bow-alternate-view.jpeg.asset.json";
 import christmasSquaresBowDetail from "@/assets/christmas-squares-door-bow-bow-detail.jpeg.asset.json";
 import christmasSquaresBowTail from "@/assets/christmas-squares-door-bow-tail-detail.jpeg.asset.json";
+import fallFoodsBowFront from "@/assets/fall-foods-door-bow-front.jpeg.asset.json";
+import fallFoodsBowAlternate from "@/assets/fall-foods-door-bow-alternate-view.jpeg.asset.json";
+import fallFoodsBowDetail from "@/assets/fall-foods-door-bow-bow-detail.jpeg.asset.json";
+import fallFoodsBowTail from "@/assets/fall-foods-door-bow-tail-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -308,6 +312,10 @@ export const productImages: Record<string, string> = {
   "christmas-squares-door-bow-alternate-view": christmasSquaresBowAlternate.url,
   "christmas-squares-door-bow-bow-detail": christmasSquaresBowDetail.url,
   "christmas-squares-door-bow-tail-detail": christmasSquaresBowTail.url,
+  "fall-foods-door-bow-front": fallFoodsBowFront.url,
+  "fall-foods-door-bow-alternate-view": fallFoodsBowAlternate.url,
+  "fall-foods-door-bow-bow-detail": fallFoodsBowDetail.url,
+  "fall-foods-door-bow-tail-detail": fallFoodsBowTail.url,
 };
 
 export function resolveImage(key: string) {

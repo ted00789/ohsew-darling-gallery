@@ -760,4 +760,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/14AeVd3DUgcabow2MqcAo0q" },
     ]);
   });
+
+  it("lists Fall Foods Door Decor Bow in Misc Door Bows with four matching photos", () => {
+    const bow = productsIn("misc", "door-bows").find((product) => product.slug === "fall-foods-door-decor-bow");
+    expect(bow?.name).toBe("Fall Foods Door Decor Bow");
+    expect(bow?.images).toEqual([
+      "fall-foods-door-bow-front",
+      "fall-foods-door-bow-alternate-view",
+      "fall-foods-door-bow-bow-detail",
+      "fall-foods-door-bow-tail-detail",
+    ]);
+    if (!bow) throw new Error("Fall Foods Door Decor Bow must be listed");
+    expect(productPhotos(bow)).toHaveLength(4);
+  });
+
+  it("prices Fall Foods Door Decor Bow at exactly $32 USD", () => {
+    expect(findProduct("fall-foods-door-decor-bow")?.price).toBe(32);
+    expect(findProduct("fall-foods-door-decor-bow")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for Fall Foods Door Decor Bow", () => {
+    expect(findProduct("fall-foods-door-decor-bow")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/aFa6oH1vM1hg9go2MqcAo0r" },
+    ]);
+  });
 });

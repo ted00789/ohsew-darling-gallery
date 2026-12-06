@@ -672,5 +672,29 @@
         "url": "https://buy.stripe.com/14AeVd3DUgcabow2MqcAo0q"
       }
     ]
+  },
+  {
+    "slug": "fall-foods-door-decor-bow",
+    "name": "Fall Foods Door Decor Bow",
+    "section": "misc",
+    "subcategory": "door-bows",
+    "price": 32,
+    "currency": "USD",
+    "images": [
+      "fall-foods-door-bow-front",
+      "fall-foods-door-bow-alternate-view",
+      "fall-foods-door-bow-bow-detail",
+      "fall-foods-door-bow-tail-detail"
+    ],
+    "description": "An autumn door decor bow with generous loops and long tails. The rich brown fabric features golden pastries, pie slices, cupcakes, warm drinks and colorful fall leaves for a cozy seasonal touch.",
+    "details": ["Fall foods and leaves print", "Brown, gold, orange and cream palette", "Generous bow loops", "Long fabric tails", "Door decoration"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/aFa6oH1vM1hg9go2MqcAo0r"
+      }
+    ]
   }
 ]
