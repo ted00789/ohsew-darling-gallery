@@ -621,5 +621,32 @@
         "url": "https://buy.stripe.com/bJe5kDa2if86gIQ5YCcAo0o"
       }
     ]
+  },
+  {
+    "slug": "18m-piglet-pantaloons-hat-set",
+    "name": "18M Piglet Pantaloons & Hat Set",
+    "section": "girls",
+    "subcategory": "sets",
+    "price": 55,
+    "currency": "USD",
+    "images": [
+      "piglet-pantaloons-hat-set-18m-outfit",
+      "piglet-pantaloons-hat-set-18m-shirt",
+      "piglet-pantaloons-hat-set-18m-pantaloons",
+      "piglet-pantaloons-hat-set-18m-waistband-detail",
+      "piglet-pantaloons-hat-set-18m-cuff-detail",
+      "piglet-pantaloons-hat-set-18m-hat",
+      "piglet-pantaloons-hat-set-18m-hat-inside"
+    ],
+    "description": "A size 18M set pairing a white puff-sleeve shirt with pink gingham pantaloons and a matching ruffled hat. The shirt features Piglet holding purple flowers in an embroidered design, while the pantaloons have a gathered elastic waistband and ruffled ankle cuffs.",
+    "details": ["Size 18M", "Shirt, pantaloons and matching hat set", "Piglet floral embroidery", "Pink gingham fabric", "Elastic waistband and gathered ankle cuffs", "Matching ruffled hat"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/00w5kD4HYaRQaks86KcAo0p"
+      }
+    ]
   }
 ]

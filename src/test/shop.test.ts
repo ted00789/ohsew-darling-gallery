@@ -709,4 +709,31 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/bJe5kDa2if86gIQ5YCcAo0o" },
     ]);
   });
+
+  it("lists the 18M Piglet Pantaloons & Hat Set in Girls Sets with seven matching photos", () => {
+    const set = productsIn("girls", "sets").find((product) => product.slug === "18m-piglet-pantaloons-hat-set");
+    expect(set?.name).toBe("18M Piglet Pantaloons & Hat Set");
+    expect(set?.images).toEqual([
+      "piglet-pantaloons-hat-set-18m-outfit",
+      "piglet-pantaloons-hat-set-18m-shirt",
+      "piglet-pantaloons-hat-set-18m-pantaloons",
+      "piglet-pantaloons-hat-set-18m-waistband-detail",
+      "piglet-pantaloons-hat-set-18m-cuff-detail",
+      "piglet-pantaloons-hat-set-18m-hat",
+      "piglet-pantaloons-hat-set-18m-hat-inside",
+    ]);
+    if (!set) throw new Error("18M Piglet Pantaloons & Hat Set must be listed");
+    expect(productPhotos(set)).toHaveLength(7);
+  });
+
+  it("prices the 18M Piglet Pantaloons & Hat Set at exactly $55 USD", () => {
+    expect(findProduct("18m-piglet-pantaloons-hat-set")?.price).toBe(55);
+    expect(findProduct("18m-piglet-pantaloons-hat-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the 18M Piglet Pantaloons & Hat Set", () => {
+    expect(findProduct("18m-piglet-pantaloons-hat-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/00w5kD4HYaRQaks86KcAo0p" },
+    ]);
+  });
 });

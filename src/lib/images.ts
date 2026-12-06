@@ -142,6 +142,13 @@ import floralRomperHatSet18mFront from "@/assets/floral-romper-hat-set-18m-rompe
 import floralRomperHatSet18mBack from "@/assets/floral-romper-hat-set-18m-romper-back.jpeg.asset.json";
 import floralRomperHatSet18mSnapDetail from "@/assets/floral-romper-hat-set-18m-snap-detail.jpeg.asset.json";
 import floralRomperHatSet18mHat from "@/assets/floral-romper-hat-set-18m-hat.jpeg.asset.json";
+import pigletSet18mOutfit from "@/assets/piglet-pantaloons-hat-set-18m-outfit.jpeg.asset.json";
+import pigletSet18mShirt from "@/assets/piglet-pantaloons-hat-set-18m-shirt.jpeg.asset.json";
+import pigletSet18mPantaloons from "@/assets/piglet-pantaloons-hat-set-18m-pantaloons.jpeg.asset.json";
+import pigletSet18mWaistband from "@/assets/piglet-pantaloons-hat-set-18m-waistband-detail.jpeg.asset.json";
+import pigletSet18mCuff from "@/assets/piglet-pantaloons-hat-set-18m-cuff-detail.jpeg.asset.json";
+import pigletSet18mHat from "@/assets/piglet-pantaloons-hat-set-18m-hat.jpeg.asset.json";
+import pigletSet18mHatInside from "@/assets/piglet-pantaloons-hat-set-18m-hat-inside.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -286,6 +293,13 @@ export const productImages: Record<string, string> = {
   "floral-romper-hat-set-18m-romper-back": floralRomperHatSet18mBack.url,
   "floral-romper-hat-set-18m-snap-detail": floralRomperHatSet18mSnapDetail.url,
   "floral-romper-hat-set-18m-hat": floralRomperHatSet18mHat.url,
+  "piglet-pantaloons-hat-set-18m-outfit": pigletSet18mOutfit.url,
+  "piglet-pantaloons-hat-set-18m-shirt": pigletSet18mShirt.url,
+  "piglet-pantaloons-hat-set-18m-pantaloons": pigletSet18mPantaloons.url,
+  "piglet-pantaloons-hat-set-18m-waistband-detail": pigletSet18mWaistband.url,
+  "piglet-pantaloons-hat-set-18m-cuff-detail": pigletSet18mCuff.url,
+  "piglet-pantaloons-hat-set-18m-hat": pigletSet18mHat.url,
+  "piglet-pantaloons-hat-set-18m-hat-inside": pigletSet18mHatInside.url,
 };
 
 export function resolveImage(key: string) {
