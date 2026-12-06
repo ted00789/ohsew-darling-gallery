@@ -495,5 +495,32 @@
         "url": "https://buy.stripe.com/3cI00j8Ye0dcaks1ImcAo0j"
       }
     ]
+  },
+  {
+    "slug": "12m-boys-winnie-the-pooh-set",
+    "name": "12M Boys Winnie the Pooh Set",
+    "section": "boys",
+    "subcategory": "sets",
+    "price": 35,
+    "currency": "USD",
+    "images": [
+      "boys-pooh-set-12m-outfit",
+      "boys-pooh-set-12m-shirt",
+      "boys-pooh-set-12m-embroidery-detail",
+      "boys-pooh-set-12m-shorts-front",
+      "boys-pooh-set-12m-waistband-detail",
+      "boys-pooh-set-12m-hem-detail",
+      "boys-pooh-set-12m-shorts-back"
+    ],
+    "description": "A size 12M set pairing a white short-sleeve shirt with green gingham shorts. Winnie the Pooh holds a green umbrella in the embroidered shirt design, with matching green boots.",
+    "details": ["Size 12M", "Two-piece shirt and shorts set", "Winnie the Pooh umbrella embroidery", "Green gingham shorts", "Elastic waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/14A5kDdeuf869gocn0cAo0k"
+      }
+    ]
   }
 ]

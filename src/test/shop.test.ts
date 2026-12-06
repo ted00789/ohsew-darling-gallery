@@ -583,4 +583,31 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/3cI00j8Ye0dcaks1ImcAo0j" },
     ]);
   });
+
+  it("lists the 12M Boys Winnie the Pooh Set in Boys Sets with seven matching photos", () => {
+    const set = productsIn("boys", "sets").find((product) => product.slug === "12m-boys-winnie-the-pooh-set");
+    expect(set?.name).toBe("12M Boys Winnie the Pooh Set");
+    expect(set?.images).toEqual([
+      "boys-pooh-set-12m-outfit",
+      "boys-pooh-set-12m-shirt",
+      "boys-pooh-set-12m-embroidery-detail",
+      "boys-pooh-set-12m-shorts-front",
+      "boys-pooh-set-12m-waistband-detail",
+      "boys-pooh-set-12m-hem-detail",
+      "boys-pooh-set-12m-shorts-back",
+    ]);
+    if (!set) throw new Error("12M Boys Winnie the Pooh Set must be listed");
+    expect(productPhotos(set)).toHaveLength(7);
+  });
+
+  it("prices the 12M Boys Winnie the Pooh Set at exactly $35 USD", () => {
+    expect(findProduct("12m-boys-winnie-the-pooh-set")?.price).toBe(35);
+    expect(findProduct("12m-boys-winnie-the-pooh-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the 12M Boys Winnie the Pooh Set", () => {
+    expect(findProduct("12m-boys-winnie-the-pooh-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/14A5kDdeuf869gocn0cAo0k" },
+    ]);
+  });
 });
