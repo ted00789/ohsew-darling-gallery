@@ -39,3 +39,4 @@ use the editor.
 - Use CDN asset pointers for sample product imagery and clearly distinguish it from the owner's actual portfolio.
 - Build in TanStack Start SPA mode with Nitro disabled outside Lovable; enable its required deployment adapter only in Lovable's environment, and deploy only dist/client to GitHub Pages so self-hosting never requires a server runtime.
 - Generate static shell entry files for every existing route and for each non-hidden product, and package pointer assets during the shell's build callback, so clean deep links and images work without hosting rewrites or an asset proxy.
+- Regenerate the static sitemap in the shell build callback from shared shop paths and the public storefront catalog; keep a public XML copy for preview and omit lastmod without page-specific timestamps, so search discovery works on server-free hosting.

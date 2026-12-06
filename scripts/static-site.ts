@@ -28,7 +28,7 @@ export async function productRoutes(root: string) {
   return [...slugs].map((slug) => `/product/${slug}`);
 }
 
-export async function prepareStaticSite(root: string, html: string) {
+export async function prepareStaticSite(root: string, html: string, sitemap?: string) {
   const output = resolve(root, "dist/client");
   const routes = [...staticRoutes, ...(await productRoutes(root))];
   await mkdir(output, { recursive: true });
@@ -43,6 +43,7 @@ export async function prepareStaticSite(root: string, html: string) {
     writeFile(resolve(output, "404.html"), html),
     writeFile(resolve(output, ".nojekyll"), ""),
     readFile(resolve(root, "CNAME")).then((domain) => writeFile(resolve(output, "CNAME"), domain)),
+    ...(sitemap ? [writeFile(resolve(output, "sitemap.xml"), sitemap)] : []),
   ]);
 
   // Keep the existing image URLs unchanged, but include their bytes for non-Lovable hosting.

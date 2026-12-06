@@ -1,7 +1,7 @@
 import { z } from "zod";
-import productsData from "@/data/products.json";
-import { resolveImage } from "@/lib/images";
-import { findSubcategory } from "@/lib/shop-structure";
+import productsData from "../data/products.json";
+import { resolveImage } from "./images";
+import { findSubcategory } from "./shop-structure";
 
 // The product catalog. With the site hosted on GitHub Pages there is no server to talk
 // to, so this file IS the inventory: edit it, commit, and the site rebuilds.

@@ -21,6 +21,13 @@ async function fixture() {
 }
 
 describe("Static hosting output", () => {
+  it("writes the freshly generated sitemap into the deployable output", async () => {
+    const directory = await fixture();
+    const sitemap = '<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ohsew-darling-gallery.lovable.app/</loc></url></urlset>';
+    await prepareStaticSite(directory, "client-shell-fixture", sitemap);
+    expect(await readFile(resolve(directory, "dist/client/sitemap.xml"), "utf8")).toBe(sitemap);
+  });
+
   it.each([
     "index.html",
     "contact/index.html",
