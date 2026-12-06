@@ -72,5 +72,31 @@
         "url": "https://buy.stripe.com/00w9AT2zQ0dcbow3QucAo02"
       }
     ]
+  },
+  {
+    "slug": "2t-sunny-days-topcoat",
+    "name": "2T Sunny Days Topcoat",
+    "section": "girls",
+    "subcategory": "outerwear",
+    "price": 40,
+    "currency": "USD",
+    "images": [
+      "sunny-days-topcoat-front",
+      "sunny-days-topcoat-back",
+      "sunny-days-topcoat-front-collar",
+      "sunny-days-topcoat-hem",
+      "sunny-days-topcoat-inside-detail",
+      "sunny-days-topcoat-back-collar"
+    ],
+    "description": "A sunny yellow-and-blue topcoat with a lemon, daisy, and gingham print, a white sailor-style collar, and a button front, handmade in size 2T.",
+    "details": ["Size 2T", "Yellow-and-blue lemon, daisy, and gingham print", "White sailor-style collar", "Button front", "Long sleeves"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/bJe28r1vM2lkgIQdr4cAo03"
+      }
+    ]
   }
 ]

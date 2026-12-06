@@ -159,4 +159,30 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/00w9AT2zQ0dcbow3QucAo02" },
     ]);
   });
+
+  it("lists the Sunny Days Topcoat in Girls Outerwear with its six matching photos", () => {
+    const topcoat = productsIn("girls", "outerwear").find((product) => product.slug === "2t-sunny-days-topcoat");
+    expect(topcoat?.name).toBe("2T Sunny Days Topcoat");
+    expect(topcoat?.images).toEqual([
+      "sunny-days-topcoat-front",
+      "sunny-days-topcoat-back",
+      "sunny-days-topcoat-front-collar",
+      "sunny-days-topcoat-hem",
+      "sunny-days-topcoat-inside-detail",
+      "sunny-days-topcoat-back-collar",
+    ]);
+    if (!topcoat) throw new Error("Sunny Days Topcoat must be listed");
+    expect(productPhotos(topcoat)).toHaveLength(6);
+  });
+
+  it("prices the Sunny Days Topcoat at exactly $40 USD", () => {
+    expect(findProduct("2t-sunny-days-topcoat")?.price).toBe(40);
+    expect(findProduct("2t-sunny-days-topcoat")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Sunny Days Topcoat", () => {
+    expect(findProduct("2t-sunny-days-topcoat")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/bJe28r1vM2lkgIQdr4cAo03" },
+    ]);
+  });
 });

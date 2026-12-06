@@ -33,6 +33,12 @@ import oxfordBlueTopcoatFrontCollar from "@/assets/oxford-blue-topcoat-front-col
 import oxfordBlueTopcoatHem from "@/assets/oxford-blue-topcoat-hem.jpeg.asset.json";
 import oxfordBlueTopcoatSizeLabel from "@/assets/oxford-blue-topcoat-size-label.jpeg.asset.json";
 import oxfordBlueTopcoatBackCollar from "@/assets/oxford-blue-topcoat-back-collar.jpeg.asset.json";
+import sunnyDaysTopcoatFront from "@/assets/sunny-days-topcoat-front.jpeg.asset.json";
+import sunnyDaysTopcoatBack from "@/assets/sunny-days-topcoat-back.jpeg.asset.json";
+import sunnyDaysTopcoatFrontCollar from "@/assets/sunny-days-topcoat-front-collar.jpeg.asset.json";
+import sunnyDaysTopcoatHem from "@/assets/sunny-days-topcoat-hem.jpeg.asset.json";
+import sunnyDaysTopcoatInsideDetail from "@/assets/sunny-days-topcoat-inside-detail.jpeg.asset.json";
+import sunnyDaysTopcoatBackCollar from "@/assets/sunny-days-topcoat-back-collar.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -68,6 +74,12 @@ export const productImages: Record<string, string> = {
   "oxford-blue-topcoat-hem": oxfordBlueTopcoatHem.url,
   "oxford-blue-topcoat-size-label": oxfordBlueTopcoatSizeLabel.url,
   "oxford-blue-topcoat-back-collar": oxfordBlueTopcoatBackCollar.url,
+  "sunny-days-topcoat-front": sunnyDaysTopcoatFront.url,
+  "sunny-days-topcoat-back": sunnyDaysTopcoatBack.url,
+  "sunny-days-topcoat-front-collar": sunnyDaysTopcoatFrontCollar.url,
+  "sunny-days-topcoat-hem": sunnyDaysTopcoatHem.url,
+  "sunny-days-topcoat-inside-detail": sunnyDaysTopcoatInsideDetail.url,
+  "sunny-days-topcoat-back-collar": sunnyDaysTopcoatBackCollar.url,
 };
 
 export function resolveImage(key: string) {
