@@ -109,4 +109,28 @@ describe("Storefront rules", () => {
   it("finds a listed product by its slug only", () => {
     expect(findProduct("definitely-not-a-product")).toBeUndefined();
   });
+
+  it("lists the Mistletoe & Angel Dress under Girls Dresses with all four supplied photos", () => {
+    const dress = productsIn("girls", "dresses").find((product) => product.slug === "2t-mistletoe-angel-dress");
+    expect(dress?.name).toBe("2T Mistletoe & Angel Dress");
+    expect(dress?.images).toEqual([
+      "mistletoe-angel-dress-front",
+      "mistletoe-angel-dress-back",
+      "mistletoe-angel-dress-angel-detail",
+      "mistletoe-angel-dress-ruffle-detail",
+    ]);
+    if (!dress) throw new Error("Mistletoe & Angel Dress must be listed");
+    expect(productPhotos(dress)).toHaveLength(4);
+  });
+
+  it("prices the Mistletoe & Angel Dress at exactly $45", () => {
+    expect(findProduct("2t-mistletoe-angel-dress")?.price).toBe(45);
+    expect(findProduct("2t-mistletoe-angel-dress")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe checkout for the Mistletoe & Angel Dress", () => {
+    expect(findProduct("2t-mistletoe-angel-dress")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/aFa00j5M29NM3W45YCcAo01" },
+    ]);
+  });
 });

@@ -22,5 +22,29 @@
         "url": "https://buy.stripe.com/cNieVd3DU6BA64c0EicAo00"
       }
     ]
+  },
+  {
+    "slug": "2t-mistletoe-angel-dress",
+    "name": "2T Mistletoe & Angel Dress",
+    "section": "girls",
+    "subcategory": "dresses",
+    "price": 45,
+    "currency": "USD",
+    "images": [
+      "mistletoe-angel-dress-front",
+      "mistletoe-angel-dress-back",
+      "mistletoe-angel-dress-angel-detail",
+      "mistletoe-angel-dress-ruffle-detail"
+    ],
+    "description": "A light-colored dress with a green embroidered angel, short puff sleeves, and a gathered ruffle hem, handmade in size 2T.",
+    "details": ["Size 2T", "Green angel embroidery", "Short puff sleeves", "Ruffled hem"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/aFa00j5M29NM3W45YCcAo01"
+      }
+    ]
   }
 ]

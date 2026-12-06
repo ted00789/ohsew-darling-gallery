@@ -23,6 +23,10 @@ import flowerRuffleDressFront from "@/assets/flower-ruffle-dress-front.jpeg.asse
 import flowerRuffleDressBack from "@/assets/flower-ruffle-dress-back.jpeg.asset.json";
 import flowerRuffleDressNeckline from "@/assets/flower-ruffle-dress-neckline.jpeg.asset.json";
 import flowerRuffleDressRuffleDetail from "@/assets/flower-ruffle-dress-ruffle-detail.jpeg.asset.json";
+import mistletoeAngelDressFront from "@/assets/mistletoe-angel-dress-front.jpeg.asset.json";
+import mistletoeAngelDressBack from "@/assets/mistletoe-angel-dress-back.jpeg.asset.json";
+import mistletoeAngelDressAngelDetail from "@/assets/mistletoe-angel-dress-angel-detail.jpeg.asset.json";
+import mistletoeAngelDressRuffleDetail from "@/assets/mistletoe-angel-dress-ruffle-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -48,6 +52,10 @@ export const productImages: Record<string, string> = {
   "flower-ruffle-dress-back": flowerRuffleDressBack.url,
   "flower-ruffle-dress-neckline": flowerRuffleDressNeckline.url,
   "flower-ruffle-dress-ruffle-detail": flowerRuffleDressRuffleDetail.url,
+  "mistletoe-angel-dress-front": mistletoeAngelDressFront.url,
+  "mistletoe-angel-dress-back": mistletoeAngelDressBack.url,
+  "mistletoe-angel-dress-angel-detail": mistletoeAngelDressAngelDetail.url,
+  "mistletoe-angel-dress-ruffle-detail": mistletoeAngelDressRuffleDetail.url,
 };
 
 export function resolveImage(key: string) {
