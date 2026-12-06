@@ -46,5 +46,31 @@
         "url": "https://buy.stripe.com/aFa00j5M29NM3W45YCcAo01"
       }
     ]
+  },
+  {
+    "slug": "2t-oxford-blue-topcoat",
+    "name": "2T Oxford Blue Topcoat",
+    "section": "girls",
+    "subcategory": "outerwear",
+    "price": 52,
+    "currency": "USD",
+    "images": [
+      "oxford-blue-topcoat-front",
+      "oxford-blue-topcoat-back",
+      "oxford-blue-topcoat-front-collar",
+      "oxford-blue-topcoat-hem",
+      "oxford-blue-topcoat-size-label",
+      "oxford-blue-topcoat-back-collar"
+    ],
+    "description": "An Oxford blue topcoat with a white sailor-style collar, blue ruffle trim, and a button front, handmade in size 2T.",
+    "details": ["Size 2T", "White sailor-style collar with blue trim", "Button front", "Long sleeves"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/00w9AT2zQ0dcbow3QucAo02"
+      }
+    ]
   }
 ]

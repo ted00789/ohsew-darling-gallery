@@ -133,4 +133,30 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/aFa00j5M29NM3W45YCcAo01" },
     ]);
   });
+
+  it("lists the 2T Oxford Blue Topcoat in Girls Outerwear with its six matching photos", () => {
+    const topcoat = productsIn("girls", "outerwear").find((product) => product.slug === "2t-oxford-blue-topcoat");
+    expect(topcoat?.name).toBe("2T Oxford Blue Topcoat");
+    expect(topcoat?.images).toEqual([
+      "oxford-blue-topcoat-front",
+      "oxford-blue-topcoat-back",
+      "oxford-blue-topcoat-front-collar",
+      "oxford-blue-topcoat-hem",
+      "oxford-blue-topcoat-size-label",
+      "oxford-blue-topcoat-back-collar",
+    ]);
+    if (!topcoat) throw new Error("Oxford Blue Topcoat must be listed");
+    expect(productPhotos(topcoat)).toHaveLength(6);
+  });
+
+  it("prices the Oxford Blue Topcoat at exactly $52 USD", () => {
+    expect(findProduct("2t-oxford-blue-topcoat")?.price).toBe(52);
+    expect(findProduct("2t-oxford-blue-topcoat")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Oxford Blue Topcoat", () => {
+    expect(findProduct("2t-oxford-blue-topcoat")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/00w9AT2zQ0dcbow3QucAo02" },
+    ]);
+  });
 });

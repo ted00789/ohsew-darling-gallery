@@ -27,6 +27,12 @@ import mistletoeAngelDressFront from "@/assets/mistletoe-angel-dress-front.jpeg.
 import mistletoeAngelDressBack from "@/assets/mistletoe-angel-dress-back.jpeg.asset.json";
 import mistletoeAngelDressAngelDetail from "@/assets/mistletoe-angel-dress-angel-detail.jpeg.asset.json";
 import mistletoeAngelDressRuffleDetail from "@/assets/mistletoe-angel-dress-ruffle-detail.jpeg.asset.json";
+import oxfordBlueTopcoatFront from "@/assets/oxford-blue-topcoat-front.jpeg.asset.json";
+import oxfordBlueTopcoatBack from "@/assets/oxford-blue-topcoat-back.jpeg.asset.json";
+import oxfordBlueTopcoatFrontCollar from "@/assets/oxford-blue-topcoat-front-collar.jpeg.asset.json";
+import oxfordBlueTopcoatHem from "@/assets/oxford-blue-topcoat-hem.jpeg.asset.json";
+import oxfordBlueTopcoatSizeLabel from "@/assets/oxford-blue-topcoat-size-label.jpeg.asset.json";
+import oxfordBlueTopcoatBackCollar from "@/assets/oxford-blue-topcoat-back-collar.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -56,6 +62,12 @@ export const productImages: Record<string, string> = {
   "mistletoe-angel-dress-back": mistletoeAngelDressBack.url,
   "mistletoe-angel-dress-angel-detail": mistletoeAngelDressAngelDetail.url,
   "mistletoe-angel-dress-ruffle-detail": mistletoeAngelDressRuffleDetail.url,
+  "oxford-blue-topcoat-front": oxfordBlueTopcoatFront.url,
+  "oxford-blue-topcoat-back": oxfordBlueTopcoatBack.url,
+  "oxford-blue-topcoat-front-collar": oxfordBlueTopcoatFrontCollar.url,
+  "oxford-blue-topcoat-hem": oxfordBlueTopcoatHem.url,
+  "oxford-blue-topcoat-size-label": oxfordBlueTopcoatSizeLabel.url,
+  "oxford-blue-topcoat-back-collar": oxfordBlueTopcoatBackCollar.url,
 };
 
 export function resolveImage(key: string) {
