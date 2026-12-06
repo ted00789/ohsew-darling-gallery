@@ -12,8 +12,8 @@ import madeToOrder from "@/assets/made-to-order-sewing.jpg.asset.json";
 export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
-      "One of a Kind & Made to Order",
-      "Shop finished handmade pieces for girls, boys, and the home — or request something made just for you by Sarah Manas.",
+      "Custom Handmade Clothing & Creations",
+      "Discover handmade children’s clothing, accessories, and home decorations by Sarah Manas. Shop one-of-a-kind pieces or request custom sewing made just for you.",
     ),
   component: Index,
 });
