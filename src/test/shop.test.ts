@@ -634,4 +634,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/dRm9AT2zQgca9go1ImcAo0l" },
     ]);
   });
+
+  it("lists the 12M Winnie the Pooh Floral Shorts Set in Girls Sets with four matching photos", () => {
+    const set = productsIn("girls", "sets").find((product) => product.slug === "12m-winnie-the-pooh-floral-shorts-set");
+    expect(set?.name).toBe("12M Winnie the Pooh Floral Shorts Set");
+    expect(set?.images).toEqual([
+      "pooh-floral-shorts-set-12m-front",
+      "pooh-floral-shorts-set-12m-back",
+      "pooh-floral-shorts-set-12m-shorts",
+      "pooh-floral-shorts-set-12m-waistband-detail",
+    ]);
+    if (!set) throw new Error("12M Winnie the Pooh Floral Shorts Set must be listed");
+    expect(productPhotos(set)).toHaveLength(4);
+  });
+
+  it("prices the 12M Winnie the Pooh Floral Shorts Set at exactly $40 USD", () => {
+    expect(findProduct("12m-winnie-the-pooh-floral-shorts-set")?.price).toBe(40);
+    expect(findProduct("12m-winnie-the-pooh-floral-shorts-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the 12M Winnie the Pooh Floral Shorts Set", () => {
+    expect(findProduct("12m-winnie-the-pooh-floral-shorts-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/cNibJ18Ye8JIdwE0EicAo0m" },
+    ]);
+  });
 });

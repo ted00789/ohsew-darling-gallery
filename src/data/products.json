@@ -546,5 +546,29 @@
         "url": "https://buy.stripe.com/dRm9AT2zQgca9go1ImcAo0l"
       }
     ]
+  },
+  {
+    "slug": "12m-winnie-the-pooh-floral-shorts-set",
+    "name": "12M Winnie the Pooh Floral Shorts Set",
+    "section": "girls",
+    "subcategory": "sets",
+    "price": 40,
+    "currency": "USD",
+    "images": [
+      "pooh-floral-shorts-set-12m-front",
+      "pooh-floral-shorts-set-12m-back",
+      "pooh-floral-shorts-set-12m-shorts",
+      "pooh-floral-shorts-set-12m-waistband-detail"
+    ],
+    "description": "A cheerful size 12M set pairing a white short-sleeve shirt with yellow floral shorts. Winnie the Pooh watches a butterfly in the embroidered shirt design, while the shorts feature white outlined flowers and a gathered elastic waistband.",
+    "details": ["Size 12M", "Two-piece shirt and shorts set", "Winnie the Pooh and butterfly embroidery", "Yellow floral shorts", "Elastic waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/cNibJ18Ye8JIdwE0EicAo0m"
+      }
+    ]
   }
 ]
