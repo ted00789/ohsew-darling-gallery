@@ -19,6 +19,10 @@ import blueGinghamBow from "@/assets/gallery-blue-gingham-bow.jpeg.asset.json";
 import poohOutfit from "@/assets/gallery-pooh-gingham-outfit.jpeg.asset.json";
 import poohOutfitFlatlay from "@/assets/gallery-pooh-gingham-flatlay.jpeg.asset.json";
 import pinkDaisyDress from "@/assets/gallery-pink-daisy-dress.png.asset.json";
+import flowerRuffleDressFront from "@/assets/flower-ruffle-dress-front.jpeg.asset.json";
+import flowerRuffleDressBack from "@/assets/flower-ruffle-dress-back.jpeg.asset.json";
+import flowerRuffleDressNeckline from "@/assets/flower-ruffle-dress-neckline.jpeg.asset.json";
+import flowerRuffleDressRuffleDetail from "@/assets/flower-ruffle-dress-ruffle-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -40,6 +44,10 @@ export const productImages: Record<string, string> = {
   "pooh-outfit": poohOutfit.url,
   "pooh-outfit-flatlay": poohOutfitFlatlay.url,
   "pink-daisy-dress": pinkDaisyDress.url,
+  "flower-ruffle-dress-front": flowerRuffleDressFront.url,
+  "flower-ruffle-dress-back": flowerRuffleDressBack.url,
+  "flower-ruffle-dress-neckline": flowerRuffleDressNeckline.url,
+  "flower-ruffle-dress-ruffle-detail": flowerRuffleDressRuffleDetail.url,
 };
 
 export function resolveImage(key: string) {

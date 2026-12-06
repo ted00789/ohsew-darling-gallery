@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "slug": "2t-flower-ruffle-dress",
+    "name": "2T Flower Ruffle Dress",
+    "section": "girls",
+    "subcategory": "dresses",
+    "price": 38,
+    "currency": "USD",
+    "images": [
+      "flower-ruffle-dress-front",
+      "flower-ruffle-dress-back",
+      "flower-ruffle-dress-neckline",
+      "flower-ruffle-dress-ruffle-detail"
+    ],
+    "description": "A pink daisy-print dress with a gathered ruffle hem, handmade in size 2T.",
+    "details": ["Size 2T", "Pink daisy-print fabric", "Ruffled hem"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/cNieVd3DU6BA64c0EicAo00"
+      }
+    ]
+  }
+]

@@ -91,6 +91,21 @@ describe("Storefront rules", () => {
     }
   });
 
+  it("lists the supplied 2T Flower Ruffle Dress with its exact price and Stripe link", () => {
+    const dress = findProduct("2t-flower-ruffle-dress");
+    expect(dress).toMatchObject({
+      name: "2T Flower Ruffle Dress",
+      section: "girls",
+      subcategory: "dresses",
+      price: 38,
+      quantity: 1,
+      stripeLinks: [
+        { label: "Pay with card", url: "https://buy.stripe.com/cNieVd3DU6BA64c0EicAo00" },
+      ],
+    });
+    expect(dress?.images).toHaveLength(4);
+  });
+
   it("finds a listed product by its slug only", () => {
     expect(findProduct("definitely-not-a-product")).toBeUndefined();
   });
