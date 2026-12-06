@@ -437,4 +437,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/4gM7sL4HY2lkcsAev8cAo0d" },
     ]);
   });
+
+  it("lists 3T Snowman Pocket Pants in Girls Bottoms with four matching photos", () => {
+    const pants = productsIn("girls", "bottoms").find((product) => product.slug === "3t-snowman-pocket-pants");
+    expect(pants?.name).toBe("3T Snowman Pocket Pants");
+    expect(pants?.images).toEqual([
+      "snowman-pocket-pants-front",
+      "snowman-pocket-pants-back",
+      "snowman-pocket-pants-pocket-detail",
+      "snowman-pocket-pants-hem-detail",
+    ]);
+    if (!pants) throw new Error("Snowman Pocket Pants must be listed");
+    expect(productPhotos(pants)).toHaveLength(4);
+  });
+
+  it("prices Snowman Pocket Pants at exactly $32 USD", () => {
+    expect(findProduct("3t-snowman-pocket-pants")?.price).toBe(32);
+    expect(findProduct("3t-snowman-pocket-pants")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for Snowman Pocket Pants", () => {
+    expect(findProduct("3t-snowman-pocket-pants")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/7sY4gz5M29NM3W45YCcAo0e" },
+    ]);
+  });
 });

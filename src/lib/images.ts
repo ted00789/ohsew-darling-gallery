@@ -91,6 +91,10 @@ import paisleyPantsFront from "@/assets/paisley-pants-front.jpeg.asset.json";
 import paisleyPantsBack from "@/assets/paisley-pants-back.jpeg.asset.json";
 import paisleyPantsWaistbandDetail from "@/assets/paisley-pants-waistband-detail.jpeg.asset.json";
 import paisleyPantsHemDetail from "@/assets/paisley-pants-hem-detail.jpeg.asset.json";
+import snowmanPocketPantsFront from "@/assets/snowman-pocket-pants-front.jpeg.asset.json";
+import snowmanPocketPantsBack from "@/assets/snowman-pocket-pants-back.jpeg.asset.json";
+import snowmanPocketPantsPocketDetail from "@/assets/snowman-pocket-pants-pocket-detail.jpeg.asset.json";
+import snowmanPocketPantsHemDetail from "@/assets/snowman-pocket-pants-hem-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -184,6 +188,10 @@ export const productImages: Record<string, string> = {
   "paisley-pants-back": paisleyPantsBack.url,
   "paisley-pants-waistband-detail": paisleyPantsWaistbandDetail.url,
   "paisley-pants-hem-detail": paisleyPantsHemDetail.url,
+  "snowman-pocket-pants-front": snowmanPocketPantsFront.url,
+  "snowman-pocket-pants-back": snowmanPocketPantsBack.url,
+  "snowman-pocket-pants-pocket-detail": snowmanPocketPantsPocketDetail.url,
+  "snowman-pocket-pants-hem-detail": snowmanPocketPantsHemDetail.url,
 };
 
 export function resolveImage(key: string) {

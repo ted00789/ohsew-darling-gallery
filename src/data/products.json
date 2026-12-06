@@ -350,5 +350,29 @@
         "url": "https://buy.stripe.com/4gM7sL4HY2lkcsAev8cAo0d"
       }
     ]
+  },
+  {
+    "slug": "3t-snowman-pocket-pants",
+    "name": "3T Snowman Pocket Pants",
+    "section": "girls",
+    "subcategory": "bottoms",
+    "price": 32,
+    "currency": "USD",
+    "images": [
+      "snowman-pocket-pants-front",
+      "snowman-pocket-pants-back",
+      "snowman-pocket-pants-pocket-detail",
+      "snowman-pocket-pants-hem-detail"
+    ],
+    "description": "Colorful snowman-print pants in size 3T, with front patch pockets and a gathered elastic waistband.",
+    "details": ["Size 3T", "Colorful snowman print", "Front patch pockets", "Elastic waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/7sY4gz5M29NM3W45YCcAo0e"
+      }
+    ]
   }
 ]
