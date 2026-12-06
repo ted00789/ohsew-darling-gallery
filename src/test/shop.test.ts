@@ -461,4 +461,29 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/7sY4gz5M29NM3W45YCcAo0e" },
     ]);
   });
+
+  it("lists 3T Tigger + Floral Pants Set in Girls Sets with five matching photos", () => {
+    const set = productsIn("girls", "sets").find((product) => product.slug === "3t-tigger-floral-pants-set");
+    expect(set?.name).toBe("3T Tigger + Floral Pants Set");
+    expect(set?.images).toEqual([
+      "girls-tigger-floral-set-outfit",
+      "girls-tigger-floral-set-shirt",
+      "girls-tigger-floral-set-pants",
+      "girls-tigger-floral-set-waistband-detail",
+      "girls-tigger-floral-set-hem-detail",
+    ]);
+    if (!set) throw new Error("Tigger + Floral Pants Set must be listed");
+    expect(productPhotos(set)).toHaveLength(5);
+  });
+
+  it("prices the Tigger + Floral Pants Set at exactly $42 USD", () => {
+    expect(findProduct("3t-tigger-floral-pants-set")?.price).toBe(42);
+    expect(findProduct("3t-tigger-floral-pants-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Tigger + Floral Pants Set", () => {
+    expect(findProduct("3t-tigger-floral-pants-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/3cI7sL7Uae423W486KcAo0f" },
+    ]);
+  });
 });

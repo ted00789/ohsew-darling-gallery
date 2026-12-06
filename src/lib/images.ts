@@ -95,6 +95,11 @@ import snowmanPocketPantsFront from "@/assets/snowman-pocket-pants-front.jpeg.as
 import snowmanPocketPantsBack from "@/assets/snowman-pocket-pants-back.jpeg.asset.json";
 import snowmanPocketPantsPocketDetail from "@/assets/snowman-pocket-pants-pocket-detail.jpeg.asset.json";
 import snowmanPocketPantsHemDetail from "@/assets/snowman-pocket-pants-hem-detail.jpeg.asset.json";
+import girlsTiggerFloralSetOutfit from "@/assets/girls-tigger-floral-set-outfit.jpeg.asset.json";
+import girlsTiggerFloralSetShirt from "@/assets/girls-tigger-floral-set-shirt.jpeg.asset.json";
+import girlsTiggerFloralSetPants from "@/assets/girls-tigger-floral-set-pants.jpeg.asset.json";
+import girlsTiggerFloralSetWaistbandDetail from "@/assets/girls-tigger-floral-set-waistband-detail.jpeg.asset.json";
+import girlsTiggerFloralSetHemDetail from "@/assets/girls-tigger-floral-set-hem-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -192,6 +197,11 @@ export const productImages: Record<string, string> = {
   "snowman-pocket-pants-back": snowmanPocketPantsBack.url,
   "snowman-pocket-pants-pocket-detail": snowmanPocketPantsPocketDetail.url,
   "snowman-pocket-pants-hem-detail": snowmanPocketPantsHemDetail.url,
+  "girls-tigger-floral-set-outfit": girlsTiggerFloralSetOutfit.url,
+  "girls-tigger-floral-set-shirt": girlsTiggerFloralSetShirt.url,
+  "girls-tigger-floral-set-pants": girlsTiggerFloralSetPants.url,
+  "girls-tigger-floral-set-waistband-detail": girlsTiggerFloralSetWaistbandDetail.url,
+  "girls-tigger-floral-set-hem-detail": girlsTiggerFloralSetHemDetail.url,
 };
 
 export function resolveImage(key: string) {

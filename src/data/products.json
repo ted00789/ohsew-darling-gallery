@@ -374,5 +374,30 @@
         "url": "https://buy.stripe.com/7sY4gz5M29NM3W45YCcAo0e"
       }
     ]
+  },
+  {
+    "slug": "3t-tigger-floral-pants-set",
+    "name": "3T Tigger + Floral Pants Set",
+    "section": "girls",
+    "subcategory": "sets",
+    "price": 42,
+    "currency": "USD",
+    "images": [
+      "girls-tigger-floral-set-outfit",
+      "girls-tigger-floral-set-shirt",
+      "girls-tigger-floral-set-pants",
+      "girls-tigger-floral-set-waistband-detail",
+      "girls-tigger-floral-set-hem-detail"
+    ],
+    "description": "A white short-sleeve shirt with Tigger, flowers, and butterfly embroidery, paired with colorful floral-print pants in size 3T.",
+    "details": ["Size 3T", "Matching shirt and pants", "Tigger, flowers, and butterfly embroidery", "Colorful floral-print pants", "Elastic pants waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/3cI7sL7Uae423W486KcAo0f"
+      }
+    ]
   }
 ]
