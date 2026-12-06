@@ -7,6 +7,7 @@ import hero from "@/assets/sewing-red-dress.jpeg.asset.json";
 import clothing from "@/assets/home-kids-red-dress.jpeg.asset.json";
 import bows from "@/assets/home-hair-three-bows.jpeg.asset.json";
 import home from "@/assets/home-pink-gingham-bow.jpeg.asset.json";
+import madeToOrder from "@/assets/made-to-order-sewing.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () =>
@@ -134,14 +135,12 @@ function Index() {
           </Link>
           <Link to="/made-to-order/interest-form" className="category-card">
             <div className="overflow-hidden">
-              <div
-                className="category-image-placeholder"
-                role="img"
-                aria-label="Made to Order — photograph coming soon"
-              >
-                <Scissors size={28} strokeWidth={1.4} />
-                <span>A photograph is on its way</span>
-              </div>
+              <img
+                className="category-image home-category-image"
+                src={madeToOrder.url}
+                alt="Made to Order — sewing floral fabric beside a dress sketch"
+                loading="lazy"
+              />
             </div>
             <div className="category-body">
               <h3>Made to Order</h3>
