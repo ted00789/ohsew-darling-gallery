@@ -285,4 +285,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/6oU7sLa2ibVU3W41ImcAo07" },
     ]);
   });
+
+  it("lists the Winnie the Pooh Ruffles Dress in Girls Dresses with its four matching photos", () => {
+    const dress = productsIn("girls", "dresses").find((product) => product.slug === "3m-winnie-the-pooh-ruffles-dress");
+    expect(dress?.name).toBe("3M Winnie the Pooh Ruffles Dress");
+    expect(dress?.images).toEqual([
+      "pooh-ruffles-dress-front",
+      "pooh-ruffles-dress-back",
+      "pooh-ruffles-dress-embroidery-detail",
+      "pooh-ruffles-dress-ruffle-detail",
+    ]);
+    if (!dress) throw new Error("Winnie the Pooh Ruffles Dress must be listed");
+    expect(productPhotos(dress)).toHaveLength(4);
+  });
+
+  it("prices the Winnie the Pooh Ruffles Dress at exactly $35 USD", () => {
+    expect(findProduct("3m-winnie-the-pooh-ruffles-dress")?.price).toBe(35);
+    expect(findProduct("3m-winnie-the-pooh-ruffles-dress")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Winnie the Pooh Ruffles Dress", () => {
+    expect(findProduct("3m-winnie-the-pooh-ruffles-dress")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/00w7sL7Ua7FEaksaeScAo08" },
+    ]);
+  });
 });

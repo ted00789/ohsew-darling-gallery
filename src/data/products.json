@@ -198,5 +198,29 @@
         "url": "https://buy.stripe.com/6oU7sLa2ibVU3W41ImcAo07"
       }
     ]
+  },
+  {
+    "slug": "3m-winnie-the-pooh-ruffles-dress",
+    "name": "3M Winnie the Pooh Ruffles Dress",
+    "section": "girls",
+    "subcategory": "dresses",
+    "price": 35,
+    "currency": "USD",
+    "images": [
+      "pooh-ruffles-dress-front",
+      "pooh-ruffles-dress-back",
+      "pooh-ruffles-dress-embroidery-detail",
+      "pooh-ruffles-dress-ruffle-detail"
+    ],
+    "description": "A pale yellow dress with tied shoulder straps, Winnie the Pooh holding a red balloon embroidered on the front, and a gathered ruffle hem, handmade in size 3M.",
+    "details": ["Size 3 months", "Pale yellow fabric", "Tie shoulder straps", "Winnie the Pooh and red balloon embroidery", "Ruffled hem"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/00w7sL7Ua7FEaksaeScAo08"
+      }
+    ]
   }
 ]
