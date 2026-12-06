@@ -522,5 +522,29 @@
         "url": "https://buy.stripe.com/14A5kDdeuf869gocn0cAo0k"
       }
     ]
+  },
+  {
+    "slug": "12m-christmas-angel-applique-tie-sleeve-romper",
+    "name": "12M Christmas Angel Appliqué Tie Sleeve Romper",
+    "section": "girls",
+    "subcategory": "one-piece",
+    "price": 50,
+    "currency": "USD",
+    "images": [
+      "angel-romper-12m-front",
+      "angel-romper-12m-back",
+      "angel-romper-12m-angel-detail",
+      "angel-romper-12m-snap-detail"
+    ],
+    "description": "A green Christmas-print romper in size 12M, featuring a gingham angel appliqué with JOY lettering. Tie shoulders and snap leg fastenings complete this festive little outfit.",
+    "details": ["Size 12M", "Green Christmas print", "Angel appliqué with JOY lettering", "Tie shoulders", "Snap leg fastenings"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/dRm9AT2zQgca9go1ImcAo0l"
+      }
+    ]
   }
 ]

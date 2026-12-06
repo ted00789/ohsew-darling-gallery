@@ -123,6 +123,10 @@ import boysPoohSet12mShortsFront from "@/assets/boys-pooh-set-12m-shorts-front.j
 import boysPoohSet12mWaistbandDetail from "@/assets/boys-pooh-set-12m-waistband-detail.jpeg.asset.json";
 import boysPoohSet12mHemDetail from "@/assets/boys-pooh-set-12m-hem-detail.jpeg.asset.json";
 import boysPoohSet12mShortsBack from "@/assets/boys-pooh-set-12m-shorts-back.jpeg.asset.json";
+import angelRomper12mFront from "@/assets/angel-romper-12m-front.jpeg.asset.json";
+import angelRomper12mBack from "@/assets/angel-romper-12m-back.jpeg.asset.json";
+import angelRomper12mAngelDetail from "@/assets/angel-romper-12m-angel-detail.jpeg.asset.json";
+import angelRomper12mSnapDetail from "@/assets/angel-romper-12m-snap-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -248,6 +252,10 @@ export const productImages: Record<string, string> = {
   "boys-pooh-set-12m-waistband-detail": boysPoohSet12mWaistbandDetail.url,
   "boys-pooh-set-12m-hem-detail": boysPoohSet12mHemDetail.url,
   "boys-pooh-set-12m-shorts-back": boysPoohSet12mShortsBack.url,
+  "angel-romper-12m-front": angelRomper12mFront.url,
+  "angel-romper-12m-back": angelRomper12mBack.url,
+  "angel-romper-12m-angel-detail": angelRomper12mAngelDetail.url,
+  "angel-romper-12m-snap-detail": angelRomper12mSnapDetail.url,
 };
 
 export function resolveImage(key: string) {

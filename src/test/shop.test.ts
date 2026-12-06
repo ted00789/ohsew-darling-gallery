@@ -610,4 +610,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/14A5kDdeuf869gocn0cAo0k" },
     ]);
   });
+
+  it("lists the 12M Christmas Angel Appliqué Tie Sleeve Romper in Girls One Piece with four matching photos", () => {
+    const romper = productsIn("girls", "one-piece").find((product) => product.slug === "12m-christmas-angel-applique-tie-sleeve-romper");
+    expect(romper?.name).toBe("12M Christmas Angel Appliqué Tie Sleeve Romper");
+    expect(romper?.images).toEqual([
+      "angel-romper-12m-front",
+      "angel-romper-12m-back",
+      "angel-romper-12m-angel-detail",
+      "angel-romper-12m-snap-detail",
+    ]);
+    if (!romper) throw new Error("Christmas Angel Romper must be listed");
+    expect(productPhotos(romper)).toHaveLength(4);
+  });
+
+  it("prices the 12M Christmas Angel Appliqué Tie Sleeve Romper at exactly $50 USD", () => {
+    expect(findProduct("12m-christmas-angel-applique-tie-sleeve-romper")?.price).toBe(50);
+    expect(findProduct("12m-christmas-angel-applique-tie-sleeve-romper")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the 12M Christmas Angel Appliqué Tie Sleeve Romper", () => {
+    expect(findProduct("12m-christmas-angel-applique-tie-sleeve-romper")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/dRm9AT2zQgca9go1ImcAo0l" },
+    ]);
+  });
 });
