@@ -808,4 +808,29 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/4gM4gzfmC4tsbow5YCcAo0s" },
     ]);
   });
+
+  it("lists Pretty and Pink Door Decor Bow in Misc Door Bows with five matching photos", () => {
+    const bow = productsIn("misc", "door-bows").find((product) => product.slug === "pretty-and-pink-door-decor-bow");
+    expect(bow?.name).toBe("Pretty and Pink Door Decor Bow");
+    expect(bow?.images).toEqual([
+      "pretty-pink-door-bow-front",
+      "pretty-pink-door-bow-alternate-view",
+      "pretty-pink-door-bow-back",
+      "pretty-pink-door-bow-bow-detail",
+      "pretty-pink-door-bow-tail-detail",
+    ]);
+    if (!bow) throw new Error("Pretty and Pink Door Decor Bow must be listed");
+    expect(productPhotos(bow)).toHaveLength(5);
+  });
+
+  it("prices Pretty and Pink Door Decor Bow at exactly $32 USD", () => {
+    expect(findProduct("pretty-and-pink-door-decor-bow")?.price).toBe(32);
+    expect(findProduct("pretty-and-pink-door-decor-bow")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for Pretty and Pink Door Decor Bow", () => {
+    expect(findProduct("pretty-and-pink-door-decor-bow")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/eVqdR92zQ6BA508biWcAo0t" },
+    ]);
+  });
 });

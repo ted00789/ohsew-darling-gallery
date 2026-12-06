@@ -720,5 +720,30 @@
         "url": "https://buy.stripe.com/4gM4gzfmC4tsbow5YCcAo0s"
       }
     ]
+  },
+  {
+    "slug": "pretty-and-pink-door-decor-bow",
+    "name": "Pretty and Pink Door Decor Bow",
+    "section": "misc",
+    "subcategory": "door-bows",
+    "price": 32,
+    "currency": "USD",
+    "images": [
+      "pretty-pink-door-bow-front",
+      "pretty-pink-door-bow-alternate-view",
+      "pretty-pink-door-bow-back",
+      "pretty-pink-door-bow-bow-detail",
+      "pretty-pink-door-bow-tail-detail"
+    ],
+    "description": "A pretty pink gingham door decor bow with generous gathered loops and long fabric tails. The pink and white check pattern brings a cheerful, soft touch to your home.",
+    "details": ["Pink and white gingham", "Gathered bow loops", "Long fabric tails", "Door decoration"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/eVqdR92zQ6BA508biWcAo0t"
+      }
+    ]
   }
 ]

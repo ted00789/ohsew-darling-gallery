@@ -161,6 +161,11 @@ import petiteBowFront from "@/assets/petite-decor-bow-front.jpeg.asset.json";
 import petiteBowAlternate from "@/assets/petite-decor-bow-alternate-view.jpeg.asset.json";
 import petiteBowDetail from "@/assets/petite-decor-bow-bow-detail.jpeg.asset.json";
 import petiteBowTail from "@/assets/petite-decor-bow-tail-detail.jpeg.asset.json";
+import prettyPinkBowFront from "@/assets/pretty-pink-door-bow-front.jpeg.asset.json";
+import prettyPinkBowAlternate from "@/assets/pretty-pink-door-bow-alternate-view.jpeg.asset.json";
+import prettyPinkBowBack from "@/assets/pretty-pink-door-bow-back.jpeg.asset.json";
+import prettyPinkBowDetail from "@/assets/pretty-pink-door-bow-bow-detail.jpeg.asset.json";
+import prettyPinkBowTail from "@/assets/pretty-pink-door-bow-tail-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -324,6 +329,11 @@ export const productImages: Record<string, string> = {
   "petite-decor-bow-alternate-view": petiteBowAlternate.url,
   "petite-decor-bow-bow-detail": petiteBowDetail.url,
   "petite-decor-bow-tail-detail": petiteBowTail.url,
+  "pretty-pink-door-bow-front": prettyPinkBowFront.url,
+  "pretty-pink-door-bow-alternate-view": prettyPinkBowAlternate.url,
+  "pretty-pink-door-bow-back": prettyPinkBowBack.url,
+  "pretty-pink-door-bow-bow-detail": prettyPinkBowDetail.url,
+  "pretty-pink-door-bow-tail-detail": prettyPinkBowTail.url,
 };
 
 export function resolveImage(key: string) {
