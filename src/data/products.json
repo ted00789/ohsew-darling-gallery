@@ -326,5 +326,29 @@
         "url": "https://buy.stripe.com/dRm14n4HYf868ck9aOcAo0c"
       }
     ]
+  },
+  {
+    "slug": "3t-paisley-pants",
+    "name": "3T Paisley Pants",
+    "section": "girls",
+    "subcategory": "bottoms",
+    "price": 28,
+    "currency": "USD",
+    "images": [
+      "paisley-pants-front",
+      "paisley-pants-back",
+      "paisley-pants-waistband-detail",
+      "paisley-pants-hem-detail"
+    ],
+    "description": "Paisley-print pants in size 3T, featuring a blue, green, and ivory dotted pattern on a dark background with a gathered elastic waistband.",
+    "details": ["Size 3T", "Blue, green, and ivory paisley print", "Elastic waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/4gM7sL4HY2lkcsAev8cAo0d"
+      }
+    ]
   }
 ]

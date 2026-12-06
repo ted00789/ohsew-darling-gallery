@@ -87,6 +87,10 @@ import girlsFloralChickSetAppliqueDetail from "@/assets/girls-floral-chick-set-a
 import girlsFloralChickSetShorts from "@/assets/girls-floral-chick-set-shorts.jpeg.asset.json";
 import girlsFloralChickSetWaistbandDetail from "@/assets/girls-floral-chick-set-waistband-detail.jpeg.asset.json";
 import girlsFloralChickSetHemDetail from "@/assets/girls-floral-chick-set-hem-detail.jpeg.asset.json";
+import paisleyPantsFront from "@/assets/paisley-pants-front.jpeg.asset.json";
+import paisleyPantsBack from "@/assets/paisley-pants-back.jpeg.asset.json";
+import paisleyPantsWaistbandDetail from "@/assets/paisley-pants-waistband-detail.jpeg.asset.json";
+import paisleyPantsHemDetail from "@/assets/paisley-pants-hem-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -176,6 +180,10 @@ export const productImages: Record<string, string> = {
   "girls-floral-chick-set-shorts": girlsFloralChickSetShorts.url,
   "girls-floral-chick-set-waistband-detail": girlsFloralChickSetWaistbandDetail.url,
   "girls-floral-chick-set-hem-detail": girlsFloralChickSetHemDetail.url,
+  "paisley-pants-front": paisleyPantsFront.url,
+  "paisley-pants-back": paisleyPantsBack.url,
+  "paisley-pants-waistband-detail": paisleyPantsWaistbandDetail.url,
+  "paisley-pants-hem-detail": paisleyPantsHemDetail.url,
 };
 
 export function resolveImage(key: string) {

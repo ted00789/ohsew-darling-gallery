@@ -413,4 +413,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/dRm14n4HYf868ck9aOcAo0c" },
     ]);
   });
+
+  it("lists 3T Paisley Pants in Girls Bottoms with four matching photos", () => {
+    const pants = productsIn("girls", "bottoms").find((product) => product.slug === "3t-paisley-pants");
+    expect(pants?.name).toBe("3T Paisley Pants");
+    expect(pants?.images).toEqual([
+      "paisley-pants-front",
+      "paisley-pants-back",
+      "paisley-pants-waistband-detail",
+      "paisley-pants-hem-detail",
+    ]);
+    if (!pants) throw new Error("Paisley Pants must be listed");
+    expect(productPhotos(pants)).toHaveLength(4);
+  });
+
+  it("prices Paisley Pants at exactly $28 USD", () => {
+    expect(findProduct("3t-paisley-pants")?.price).toBe(28);
+    expect(findProduct("3t-paisley-pants")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for Paisley Pants", () => {
+    expect(findProduct("3t-paisley-pants")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/4gM7sL4HY2lkcsAev8cAo0d" },
+    ]);
+  });
 });
