@@ -2,7 +2,12 @@
 // This module must stay free of imports so the build tooling can load it directly.
 
 export type Subcategory = { name: string; slug: string };
-export type ShopSection = { name: string; slug: string; blurb: string; subcategories: readonly Subcategory[] };
+export type ShopSection = {
+  name: string;
+  slug: string;
+  blurb: string;
+  subcategories: readonly Subcategory[];
+};
 
 export const shopSections = [
   {
@@ -72,7 +77,7 @@ export function findSubcategory(sectionSlug: string, subcategorySlug: string) {
 // Every path the static build needs a clean deep-link entry file for.
 // Product detail pages are added separately from the product data.
 export function shopRoutePaths() {
-  const paths: string[] = ["/shop", "/made-to-order", "/made-to-order/interest-form"];
+  const paths: string[] = ["/shop", "/made-to-order", "/made-to-order/interest-form", "/policies"];
   for (const section of shopSections) {
     paths.push(`/shop/${section.slug}`);
     for (const subcategory of section.subcategories) {

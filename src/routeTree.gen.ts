@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as MadeToOrderRouteImport } from './routes/made-to-order'
+import { Route as PoliciesRouteImport } from './routes/policies'
 import { Route as ShopRouteImport } from './routes/shop'
 import { Route as MadeToOrderIndexRouteImport } from './routes/made-to-order/index'
 import { Route as MadeToOrderInterestFormRouteImport } from './routes/made-to-order/interest-form'
@@ -34,6 +35,11 @@ const ContactRoute = ContactRouteImport.update({
 const MadeToOrderRoute = MadeToOrderRouteImport.update({
   id: '/made-to-order',
   path: '/made-to-order',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PoliciesRoute = PoliciesRouteImport.update({
+  id: '/policies',
+  path: '/policies',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ShopRoute = ShopRouteImport.update({
@@ -81,6 +87,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
   '/made-to-order': typeof MadeToOrderRouteWithChildren
+  '/policies': typeof PoliciesRoute
   '/shop': typeof ShopRouteWithChildren
   '/made-to-order/interest-form': typeof MadeToOrderInterestFormRoute
   '/product/$slug': typeof ProductSlugRoute
@@ -93,6 +100,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
+  '/policies': typeof PoliciesRoute
   '/made-to-order/interest-form': typeof MadeToOrderInterestFormRoute
   '/product/$slug': typeof ProductSlugRoute
   '/made-to-order': typeof MadeToOrderIndexRoute
@@ -105,6 +113,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
   '/made-to-order': typeof MadeToOrderRouteWithChildren
+  '/policies': typeof PoliciesRoute
   '/shop': typeof ShopRouteWithChildren
   '/made-to-order/interest-form': typeof MadeToOrderInterestFormRoute
   '/product/$slug': typeof ProductSlugRoute
@@ -120,6 +129,7 @@ export interface FileRouteTypes {
     | '/'
     | '/contact'
     | '/made-to-order'
+    | '/policies'
     | '/shop'
     | '/made-to-order/interest-form'
     | '/product/$slug'
@@ -132,6 +142,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/contact'
+    | '/policies'
     | '/made-to-order/interest-form'
     | '/product/$slug'
     | '/made-to-order'
@@ -143,6 +154,7 @@ export interface FileRouteTypes {
     | '/'
     | '/contact'
     | '/made-to-order'
+    | '/policies'
     | '/shop'
     | '/made-to-order/interest-form'
     | '/product/$slug'
@@ -157,6 +169,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ContactRoute: typeof ContactRoute
   MadeToOrderRoute: typeof MadeToOrderRouteWithChildren
+  PoliciesRoute: typeof PoliciesRoute
   ShopRoute: typeof ShopRouteWithChildren
   ProductSlugRoute: typeof ProductSlugRoute
 }
@@ -182,6 +195,13 @@ declare module '@tanstack/react-router' {
       path: '/made-to-order'
       fullPath: '/made-to-order'
       preLoaderRoute: typeof MadeToOrderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/policies': {
+      id: '/policies'
+      path: '/policies'
+      fullPath: '/policies'
+      preLoaderRoute: typeof PoliciesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/shop': {
@@ -287,6 +307,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ContactRoute: ContactRoute,
   MadeToOrderRoute: MadeToOrderRouteWithChildren,
+  PoliciesRoute: PoliciesRoute,
   ShopRoute: ShopRouteWithChildren,
   ProductSlugRoute: ProductSlugRoute,
 }

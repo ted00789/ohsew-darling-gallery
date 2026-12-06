@@ -1269,6 +1269,52 @@
   margin-bottom: 22px;
 }
 
+/* ---------- Terms & Policies ---------- */
+.policies-content {
+  max-width: 900px;
+}
+.policy-section {
+  padding: 36px 40px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.policy-section + .policy-section {
+  margin-top: 24px;
+}
+.policy-section h2 {
+  font-size: 30px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+.policy-section h3 {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 26px 0 9px;
+}
+.policy-section p,
+.policy-section li {
+  font-size: 14px;
+  line-height: 1.85;
+  color: var(--muted-foreground);
+}
+.policy-section p + p {
+  margin-top: 12px;
+}
+.policy-section ul {
+  margin: 8px 0 18px;
+  padding-left: 22px;
+  list-style: disc;
+}
+.policy-section a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ---------- Home page cards ---------- */
 .home-category-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1339,5 +1385,11 @@
   }
   .inspo-sticky {
     bottom: 16px;
+  }
+  .policy-section {
+    padding: 27px 22px;
+  }
+  .policy-section h2 {
+    font-size: 26px;
   }
 }

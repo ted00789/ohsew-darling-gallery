@@ -1,4 +1,6 @@
 # OhSEWDear website
+
+- [x] Add the Terms & Policies page, footer link, static entry, and sitemap entry.
 - [x] Rearrange product details, add desktop-hover/mobile-tap photo zoom, and save a reusable product page template.
 - [ ] Optimize navigation, readability, gallery controls, and forms for mobile phones.
 - [x] Restructure the site into a static boutique: Home, Shop Now dropdown, Contact only.

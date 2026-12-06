@@ -37,7 +37,11 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="header-inner">
         <Link to="/" aria-label="OhSEWDear home" onClick={closeAll}>
-          <img className="brand-logo" src={logo.url} alt="Oh SEW Dear vintage sewing machine logo" />
+          <img
+            className="brand-logo"
+            src={logo.url}
+            alt="Oh SEW Dear vintage sewing machine logo"
+          />
         </Link>
 
         <nav className="desktop-nav" aria-label="Main navigation">
@@ -158,12 +162,7 @@ export function SiteHeader() {
               <div className="mobile-shop-column">
                 <span className="mobile-shop-title">Made to Order</span>
                 {madeToOrderLinks.map((link) => (
-                  <Link
-                    key={link.to}
-                    to={link.to}
-                    className="mobile-shop-link"
-                    onClick={closeAll}
-                  >
+                  <Link key={link.to} to={link.to} className="mobile-shop-link" onClick={closeAll}>
                     {link.name}
                   </Link>
                 ))}
@@ -217,6 +216,7 @@ export function SiteFooter() {
             <Link to="/shop">Shop Now</Link>
             <Link to="/made-to-order">Inspo Gallery</Link>
             <Link to="/made-to-order/interest-form">Interest/Idea Form</Link>
+            <Link to="/policies">Policies</Link>
             <Link to="/contact">Contact</Link>
           </div>
           <SocialLinks />

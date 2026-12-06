@@ -23,7 +23,8 @@ async function fixture() {
 describe("Static hosting output", () => {
   it("writes the freshly generated sitemap into the deployable output", async () => {
     const directory = await fixture();
-    const sitemap = '<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ohsew-darling-gallery.lovable.app/</loc></url></urlset>';
+    const sitemap =
+      '<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ohsew-darling-gallery.lovable.app/</loc></url></urlset>';
     await prepareStaticSite(directory, "client-shell-fixture", sitemap);
     expect(await readFile(resolve(directory, "dist/client/sitemap.xml"), "utf8")).toBe(sitemap);
   });
@@ -31,6 +32,7 @@ describe("Static hosting output", () => {
   it.each([
     "index.html",
     "contact/index.html",
+    "policies/index.html",
     "shop/index.html",
     "shop/girls/index.html",
     "shop/girls/dresses/index.html",
@@ -59,7 +61,10 @@ describe("Static hosting output", () => {
     );
     await prepareStaticSite(directory, "client-shell-fixture");
     expect(
-      await readFile(resolve(directory, "dist/client/product/pink-floral-dress/index.html"), "utf8"),
+      await readFile(
+        resolve(directory, "dist/client/product/pink-floral-dress/index.html"),
+        "utf8",
+      ),
     ).toBe("client-shell-fixture");
     await expect(
       readFile(resolve(directory, "dist/client/product/secret-piece/index.html"), "utf8"),
@@ -97,7 +102,11 @@ describe("Static hosting output", () => {
     const directory = await fixture();
     await writeFile(
       resolve(directory, "src/assets/photo.webp.asset.json"),
-      JSON.stringify({ url: "/__l5e/assets-v1/test/photo.webp", content_type: "image/webp", size: 3 }),
+      JSON.stringify({
+        url: "/__l5e/assets-v1/test/photo.webp",
+        content_type: "image/webp",
+        size: 3,
+      }),
     );
     vi.stubGlobal("fetch", vi.fn().mockResolvedValue(new Response(null, { status: 404 })));
     await expect(prepareStaticSite(directory, "client-shell-fixture")).rejects.toThrow("HTTP 404");

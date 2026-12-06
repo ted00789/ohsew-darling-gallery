@@ -17,6 +17,7 @@ const cases: [string, string][] = [
   ["/made-to-order", "/made-to-order/"],
   ["/made-to-order/interest-form", "/made-to-order/interest-form"],
   ["/contact", "/contact"],
+  ["/policies", "/policies"],
   ["/product/pink-floral-dress", "/product/$slug"],
 ];
 
