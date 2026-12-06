@@ -63,6 +63,12 @@ import poohRufflesDressFront from "@/assets/pooh-ruffles-dress-front.jpeg.asset.
 import poohRufflesDressBack from "@/assets/pooh-ruffles-dress-back.jpeg.asset.json";
 import poohRufflesDressEmbroideryDetail from "@/assets/pooh-ruffles-dress-embroidery-detail.jpeg.asset.json";
 import poohRufflesDressRuffleDetail from "@/assets/pooh-ruffles-dress-ruffle-detail.jpeg.asset.json";
+import boysCarAppliqueSetOutfit from "@/assets/boys-car-applique-set-outfit.jpeg.asset.json";
+import boysCarAppliqueSetShirt from "@/assets/boys-car-applique-set-shirt.jpeg.asset.json";
+import boysCarAppliqueSetAppliqueDetail from "@/assets/boys-car-applique-set-applique-detail.jpeg.asset.json";
+import boysCarAppliqueSetShorts from "@/assets/boys-car-applique-set-shorts.jpeg.asset.json";
+import boysCarAppliqueSetWaistbandDetail from "@/assets/boys-car-applique-set-waistband-detail.jpeg.asset.json";
+import boysCarAppliqueSetHemDetail from "@/assets/boys-car-applique-set-hem-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -128,6 +134,12 @@ export const productImages: Record<string, string> = {
   "pooh-ruffles-dress-back": poohRufflesDressBack.url,
   "pooh-ruffles-dress-embroidery-detail": poohRufflesDressEmbroideryDetail.url,
   "pooh-ruffles-dress-ruffle-detail": poohRufflesDressRuffleDetail.url,
+  "boys-car-applique-set-outfit": boysCarAppliqueSetOutfit.url,
+  "boys-car-applique-set-shirt": boysCarAppliqueSetShirt.url,
+  "boys-car-applique-set-applique-detail": boysCarAppliqueSetAppliqueDetail.url,
+  "boys-car-applique-set-shorts": boysCarAppliqueSetShorts.url,
+  "boys-car-applique-set-waistband-detail": boysCarAppliqueSetWaistbandDetail.url,
+  "boys-car-applique-set-hem-detail": boysCarAppliqueSetHemDetail.url,
 };
 
 export function resolveImage(key: string) {

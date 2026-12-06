@@ -309,4 +309,30 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/00w7sL7Ua7FEaksaeScAo08" },
     ]);
   });
+
+  it("lists the 3T Boys Car Applique Shorts Set in Boys Sets with its six matching photos", () => {
+    const set = productsIn("boys", "sets").find((product) => product.slug === "3t-boys-car-applique-shorts-set");
+    expect(set?.name).toBe("3T Boys Car Applique Shorts Set");
+    expect(set?.images).toEqual([
+      "boys-car-applique-set-outfit",
+      "boys-car-applique-set-shirt",
+      "boys-car-applique-set-applique-detail",
+      "boys-car-applique-set-shorts",
+      "boys-car-applique-set-waistband-detail",
+      "boys-car-applique-set-hem-detail",
+    ]);
+    if (!set) throw new Error("Boys Car Applique Shorts Set must be listed");
+    expect(productPhotos(set)).toHaveLength(6);
+  });
+
+  it("prices the Boys Car Applique Shorts Set at exactly $40 USD", () => {
+    expect(findProduct("3t-boys-car-applique-shorts-set")?.price).toBe(40);
+    expect(findProduct("3t-boys-car-applique-shorts-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Boys Car Applique Shorts Set", () => {
+    expect(findProduct("3t-boys-car-applique-shorts-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/4gMdR98Ye7FE9godr4cAo09" },
+    ]);
+  });
 });

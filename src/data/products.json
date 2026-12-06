@@ -222,5 +222,31 @@
         "url": "https://buy.stripe.com/00w7sL7Ua7FEaksaeScAo08"
       }
     ]
+  },
+  {
+    "slug": "3t-boys-car-applique-shorts-set",
+    "name": "3T Boys Car Applique Shorts Set",
+    "section": "boys",
+    "subcategory": "sets",
+    "price": 40,
+    "currency": "USD",
+    "images": [
+      "boys-car-applique-set-outfit",
+      "boys-car-applique-set-shirt",
+      "boys-car-applique-set-applique-detail",
+      "boys-car-applique-set-shorts",
+      "boys-car-applique-set-waistband-detail",
+      "boys-car-applique-set-hem-detail"
+    ],
+    "description": "A light blue short-sleeve shirt with a red car appliqué and matching white car-and-truck-print shorts, in size 3T.",
+    "details": ["Size 3T", "Matching shirt and shorts", "Red car appliqué on light blue shirt", "Colorful car-and-truck-print shorts", "Elastic shorts waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/4gMdR98Ye7FE9godr4cAo09"
+      }
+    ]
   }
 ]
