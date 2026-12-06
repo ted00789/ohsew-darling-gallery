@@ -648,5 +648,29 @@
         "url": "https://buy.stripe.com/00w5kD4HYaRQaks86KcAo0p"
       }
     ]
+  },
+  {
+    "slug": "christmas-squares-door-decor-bow",
+    "name": "Christmas Squares Door Decor Bow",
+    "section": "misc",
+    "subcategory": "door-bows",
+    "price": 32,
+    "currency": "USD",
+    "images": [
+      "christmas-squares-door-bow-front",
+      "christmas-squares-door-bow-alternate-view",
+      "christmas-squares-door-bow-bow-detail",
+      "christmas-squares-door-bow-tail-detail"
+    ],
+    "description": "A festive door decor bow with generous loops and long tails. The colorful Christmas squares print combines red, green, blue and gold patterns with snowmen, Santa, candy canes and other holiday motifs.",
+    "details": ["Christmas squares print", "Red, green, blue and gold palette", "Generous bow loops", "Long fabric tails", "Door decoration"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/14AeVd3DUgcabow2MqcAo0q"
+      }
+    ]
   }
 ]

@@ -149,6 +149,10 @@ import pigletSet18mWaistband from "@/assets/piglet-pantaloons-hat-set-18m-waistb
 import pigletSet18mCuff from "@/assets/piglet-pantaloons-hat-set-18m-cuff-detail.jpeg.asset.json";
 import pigletSet18mHat from "@/assets/piglet-pantaloons-hat-set-18m-hat.jpeg.asset.json";
 import pigletSet18mHatInside from "@/assets/piglet-pantaloons-hat-set-18m-hat-inside.jpeg.asset.json";
+import christmasSquaresBowFront from "@/assets/christmas-squares-door-bow-front.jpeg.asset.json";
+import christmasSquaresBowAlternate from "@/assets/christmas-squares-door-bow-alternate-view.jpeg.asset.json";
+import christmasSquaresBowDetail from "@/assets/christmas-squares-door-bow-bow-detail.jpeg.asset.json";
+import christmasSquaresBowTail from "@/assets/christmas-squares-door-bow-tail-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -300,6 +304,10 @@ export const productImages: Record<string, string> = {
   "piglet-pantaloons-hat-set-18m-cuff-detail": pigletSet18mCuff.url,
   "piglet-pantaloons-hat-set-18m-hat": pigletSet18mHat.url,
   "piglet-pantaloons-hat-set-18m-hat-inside": pigletSet18mHatInside.url,
+  "christmas-squares-door-bow-front": christmasSquaresBowFront.url,
+  "christmas-squares-door-bow-alternate-view": christmasSquaresBowAlternate.url,
+  "christmas-squares-door-bow-bow-detail": christmasSquaresBowDetail.url,
+  "christmas-squares-door-bow-tail-detail": christmasSquaresBowTail.url,
 };
 
 export function resolveImage(key: string) {

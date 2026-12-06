@@ -736,4 +736,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/00w5kD4HYaRQaks86KcAo0p" },
     ]);
   });
+
+  it("lists Christmas Squares Door Decor Bow in Misc Door Bows with four matching photos", () => {
+    const bow = productsIn("misc", "door-bows").find((product) => product.slug === "christmas-squares-door-decor-bow");
+    expect(bow?.name).toBe("Christmas Squares Door Decor Bow");
+    expect(bow?.images).toEqual([
+      "christmas-squares-door-bow-front",
+      "christmas-squares-door-bow-alternate-view",
+      "christmas-squares-door-bow-bow-detail",
+      "christmas-squares-door-bow-tail-detail",
+    ]);
+    if (!bow) throw new Error("Christmas Squares Door Decor Bow must be listed");
+    expect(productPhotos(bow)).toHaveLength(4);
+  });
+
+  it("prices Christmas Squares Door Decor Bow at exactly $32 USD", () => {
+    expect(findProduct("christmas-squares-door-decor-bow")?.price).toBe(32);
+    expect(findProduct("christmas-squares-door-decor-bow")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for Christmas Squares Door Decor Bow", () => {
+    expect(findProduct("christmas-squares-door-decor-bow")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/14AeVd3DUgcabow2MqcAo0q" },
+    ]);
+  });
 });
