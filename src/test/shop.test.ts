@@ -387,4 +387,30 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/bJe7sLgqGf86eAI4UycAo0b" },
     ]);
   });
+
+  it("lists the 3T Floral Chick Applique Shorts Set in Girls Sets with six matching photos", () => {
+    const set = productsIn("girls", "sets").find((product) => product.slug === "3t-floral-chick-applique-shorts-set");
+    expect(set?.name).toBe("3T Floral Chick Applique Shorts Set");
+    expect(set?.images).toEqual([
+      "girls-floral-chick-set-outfit",
+      "girls-floral-chick-set-shirt",
+      "girls-floral-chick-set-applique-detail",
+      "girls-floral-chick-set-shorts",
+      "girls-floral-chick-set-waistband-detail",
+      "girls-floral-chick-set-hem-detail",
+    ]);
+    if (!set) throw new Error("Floral Chick Applique Shorts Set must be listed");
+    expect(productPhotos(set)).toHaveLength(6);
+  });
+
+  it("prices the Floral Chick Applique Shorts Set at exactly $40 USD", () => {
+    expect(findProduct("3t-floral-chick-applique-shorts-set")?.price).toBe(40);
+    expect(findProduct("3t-floral-chick-applique-shorts-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Floral Chick Applique Shorts Set", () => {
+    expect(findProduct("3t-floral-chick-applique-shorts-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/dRm14n4HYf868ck9aOcAo0c" },
+    ]);
+  });
 });

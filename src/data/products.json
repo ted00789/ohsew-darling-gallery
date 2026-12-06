@@ -300,5 +300,31 @@
         "url": "https://buy.stripe.com/bJe7sLgqGf86eAI4UycAo0b"
       }
     ]
+  },
+  {
+    "slug": "3t-floral-chick-applique-shorts-set",
+    "name": "3T Floral Chick Applique Shorts Set",
+    "section": "girls",
+    "subcategory": "sets",
+    "price": 40,
+    "currency": "USD",
+    "images": [
+      "girls-floral-chick-set-outfit",
+      "girls-floral-chick-set-shirt",
+      "girls-floral-chick-set-applique-detail",
+      "girls-floral-chick-set-shorts",
+      "girls-floral-chick-set-waistband-detail",
+      "girls-floral-chick-set-hem-detail"
+    ],
+    "description": "A white short-sleeve shirt with a yellow chick holding a floral umbrella appliqué, paired with matching pink, peach, and yellow floral shorts, in size 3T.",
+    "details": ["Size 3T", "Matching shirt and shorts", "Yellow chick and floral umbrella appliqué", "Pink, peach, and yellow floral shorts", "Elastic shorts waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/dRm14n4HYf868ck9aOcAo0c"
+      }
+    ]
   }
 ]
