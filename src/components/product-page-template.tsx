@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Lock } from "lucide-react";
+import { ArrowLeft, ArrowRight, Info, Lock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PhotoCarousel, SoldOutBadge } from "@/components/shop-ui";
 import { canPurchase, formatPrice, isSoldOut, productPhotos, type Product } from "@/lib/shop";
@@ -51,6 +51,11 @@ export function ProductPageTemplate({ product }: { product: Product }) {
             </p>
           </div>
         )}
+        <p className="product-unique-note">
+          <Info size={12} />
+          Each piece is unique and sold individually. To buy more than one item, please complete
+          checkout separately for each piece. Thank you!
+        </p>
         <div className="product-alt">
           <Button asChild variant="outline">
             <Link to="/made-to-order/interest-form" search={{ description: similarDescription(product.name) }}>

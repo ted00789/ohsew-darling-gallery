@@ -1209,6 +1209,19 @@
   font-size: 12px;
   color: var(--muted-foreground);
 }
+.product-unique-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: color-mix(in oklab, var(--muted-foreground) 72%, var(--primary));
+}
+.product-unique-note svg {
+  flex: none;
+  margin-top: 3px;
+}
 .product-alt {
   display: grid;
   gap: 14px;
