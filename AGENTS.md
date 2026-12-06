@@ -32,6 +32,7 @@ use the editor.
 - Keep the shared header and footer in the root route and each content page in its own leaf route so navigation and metadata stay consistent.
 - Keep the shopping category structure in the shared shop-structure module so the navigation, listing pages, and static build stay in step.
 - Keep product records in the product data file and the storefront rules in the shared shop module; the site is static, so that file is the inventory and there is no admin dashboard or database.
+- Render every product through the shared ProductPageTemplate with ProductPhoto zoom controls; catalog additions must reuse the layout without creating individual page files.
 - Never show a product without a price, a photo, and a payment link; mark it sold out or hidden instead of rendering a broken card.
 - Keep request-prefill generation, form validation, and page metadata helpers in the shared sewing module so the Interest/Idea Form and every "request something similar" link stay aligned.
 - Submit contact requests directly to the user-selected Formspree service; do not introduce a storage backend for this form because the owner chose external delivery.

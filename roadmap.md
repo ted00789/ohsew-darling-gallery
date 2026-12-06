@@ -1,4 +1,5 @@
 # OhSEWDear website
+- [x] Rearrange product details, add desktop-hover/mobile-tap photo zoom, and save a reusable product page template.
 - [ ] Optimize navigation, readability, gallery controls, and forms for mobile phones.
 - [x] Restructure the site into a static boutique: Home, Shop Now dropdown, Contact only.
 - [x] Add shop listing pages for every Girls, Boys, Accessories, and Misc subcategory.

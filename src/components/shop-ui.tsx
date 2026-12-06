@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ChevronLeft, ChevronRight, Scissors } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ProductPhoto } from "@/components/product-photo";
 import { formatPrice, isSoldOut, productPhotos, type Product } from "@/lib/shop";
 import type { ShopSection } from "@/lib/shop-structure";
 
@@ -97,13 +98,7 @@ export function PhotoCarousel({ name, images }: { name: string; images: readonly
       >
         {images.map((image, index) => (
           <div className="gallery-carousel-slide" key={`${image}-${index}`}>
-            <img
-              src={image}
-              alt={`${name} — photo ${index + 1}`}
-              className="product-detail-photo"
-              loading={index === 0 ? "eager" : "lazy"}
-              draggable={false}
-            />
+            <ProductPhoto src={image} name={name} index={index} />
           </div>
         ))}
       </div>

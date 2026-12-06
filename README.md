@@ -34,6 +34,12 @@ product file **is** the inventory.
   entry is documented at the top of `src/lib/shop.ts` — name, price, category,
   photos, quantity, availability, and the Stripe payment link for that piece.
   Commit the change and GitHub Pages rebuilds the site.
+- **Reusable product page**: every catalog entry automatically uses
+  `src/components/product-page-template.tsx`. No separate page design is needed:
+  the photos sit beside the name, description, details, price, and Buy Now button.
+  Photos zoom on desktop hover and open a scrollable enlarged view on tap.
+  Send the name, price, category, description, photos, and Stripe link in chat
+  to add another product using this template.
 - **Photos**: drop the image in, then add its key to `src/lib/images.ts` and
   reference that key from the product entry.
 - **Sold out**: set `"quantity": 0` (or `"status": "sold-out"`). The piece stays
