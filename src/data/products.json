@@ -174,5 +174,29 @@
         "url": "https://buy.stripe.com/14A4gzgqG6BAdwEev8cAo06"
       }
     ]
+  },
+  {
+    "slug": "3m-tie-sleeve-winnie-the-pooh-dress",
+    "name": "3M Tie Sleeve Winnie the Pooh Dress",
+    "section": "girls",
+    "subcategory": "dresses",
+    "price": 35,
+    "currency": "USD",
+    "images": [
+      "tie-sleeve-pooh-dress-front",
+      "tie-sleeve-pooh-dress-back",
+      "tie-sleeve-pooh-dress-embroidery-detail",
+      "tie-sleeve-pooh-dress-hem-detail"
+    ],
+    "description": "A light-colored dress with tied shoulder straps and Winnie the Pooh and butterfly embroidery, handmade in size 3M.",
+    "details": ["Size 3 months", "Tie shoulder straps", "Winnie the Pooh and butterfly embroidery", "A-line shape"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/6oU7sLa2ibVU3W41ImcAo07"
+      }
+    ]
   }
 ]

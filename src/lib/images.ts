@@ -55,6 +55,10 @@ import boysTeddyVestShortsVestButtonDetail from "@/assets/boys-teddy-vest-shorts
 import boysTeddyVestShortsShorts from "@/assets/boys-teddy-vest-shorts-shorts.jpeg.asset.json";
 import boysTeddyVestShortsWaistbandDetail from "@/assets/boys-teddy-vest-shorts-waistband-detail.jpeg.asset.json";
 import boysTeddyVestShortsHemDetail from "@/assets/boys-teddy-vest-shorts-hem-detail.jpeg.asset.json";
+import tieSleevePoohDressFront from "@/assets/tie-sleeve-pooh-dress-front.jpeg.asset.json";
+import tieSleevePoohDressBack from "@/assets/tie-sleeve-pooh-dress-back.jpeg.asset.json";
+import tieSleevePoohDressEmbroideryDetail from "@/assets/tie-sleeve-pooh-dress-embroidery-detail.jpeg.asset.json";
+import tieSleevePoohDressHemDetail from "@/assets/tie-sleeve-pooh-dress-hem-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -112,6 +116,10 @@ export const productImages: Record<string, string> = {
   "boys-teddy-vest-shorts-shorts": boysTeddyVestShortsShorts.url,
   "boys-teddy-vest-shorts-waistband-detail": boysTeddyVestShortsWaistbandDetail.url,
   "boys-teddy-vest-shorts-hem-detail": boysTeddyVestShortsHemDetail.url,
+  "tie-sleeve-pooh-dress-front": tieSleevePoohDressFront.url,
+  "tie-sleeve-pooh-dress-back": tieSleevePoohDressBack.url,
+  "tie-sleeve-pooh-dress-embroidery-detail": tieSleevePoohDressEmbroideryDetail.url,
+  "tie-sleeve-pooh-dress-hem-detail": tieSleevePoohDressHemDetail.url,
 };
 
 export function resolveImage(key: string) {

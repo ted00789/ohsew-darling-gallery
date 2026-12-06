@@ -261,4 +261,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/14A4gzgqG6BAdwEev8cAo06" },
     ]);
   });
+
+  it("lists the 3M Tie Sleeve Winnie the Pooh Dress in Girls Dresses with all four matching photos", () => {
+    const dress = productsIn("girls", "dresses").find((product) => product.slug === "3m-tie-sleeve-winnie-the-pooh-dress");
+    expect(dress?.name).toBe("3M Tie Sleeve Winnie the Pooh Dress");
+    expect(dress?.images).toEqual([
+      "tie-sleeve-pooh-dress-front",
+      "tie-sleeve-pooh-dress-back",
+      "tie-sleeve-pooh-dress-embroidery-detail",
+      "tie-sleeve-pooh-dress-hem-detail",
+    ]);
+    if (!dress) throw new Error("Tie Sleeve Winnie the Pooh Dress must be listed");
+    expect(productPhotos(dress)).toHaveLength(4);
+  });
+
+  it("prices the Tie Sleeve Winnie the Pooh Dress at exactly $35 USD", () => {
+    expect(findProduct("3m-tie-sleeve-winnie-the-pooh-dress")?.price).toBe(35);
+    expect(findProduct("3m-tie-sleeve-winnie-the-pooh-dress")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Tie Sleeve Winnie the Pooh Dress", () => {
+    expect(findProduct("3m-tie-sleeve-winnie-the-pooh-dress")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/6oU7sLa2ibVU3W41ImcAo07" },
+    ]);
+  });
 });
