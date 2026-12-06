@@ -684,4 +684,29 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/8x29AT0rI7FEcsA5YCcAo0n" },
     ]);
   });
+
+  it("lists the 18M Floral Tie Sleeve Shorts Romper & Hat Set in Girls Sets with five matching photos", () => {
+    const set = productsIn("girls", "sets").find((product) => product.slug === "18m-floral-tie-sleeve-shorts-romper-hat-set");
+    expect(set?.name).toBe("18M Floral Tie Sleeve Shorts Romper & Hat Set");
+    expect(set?.images).toEqual([
+      "floral-romper-hat-set-18m-set",
+      "floral-romper-hat-set-18m-romper-front",
+      "floral-romper-hat-set-18m-romper-back",
+      "floral-romper-hat-set-18m-snap-detail",
+      "floral-romper-hat-set-18m-hat",
+    ]);
+    if (!set) throw new Error("18M Floral Tie Sleeve Shorts Romper & Hat Set must be listed");
+    expect(productPhotos(set)).toHaveLength(5);
+  });
+
+  it("prices the 18M Floral Tie Sleeve Shorts Romper & Hat Set at exactly $48 USD", () => {
+    expect(findProduct("18m-floral-tie-sleeve-shorts-romper-hat-set")?.price).toBe(48);
+    expect(findProduct("18m-floral-tie-sleeve-shorts-romper-hat-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the 18M Floral Tie Sleeve Shorts Romper & Hat Set", () => {
+    expect(findProduct("18m-floral-tie-sleeve-shorts-romper-hat-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/bJe5kDa2if86gIQ5YCcAo0o" },
+    ]);
+  });
 });

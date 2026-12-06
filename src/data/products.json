@@ -596,5 +596,30 @@
         "url": "https://buy.stripe.com/8x29AT0rI7FEcsA5YCcAo0n"
       }
     ]
+  },
+  {
+    "slug": "18m-floral-tie-sleeve-shorts-romper-hat-set",
+    "name": "18M Floral Tie Sleeve Shorts Romper & Hat Set",
+    "section": "girls",
+    "subcategory": "sets",
+    "price": 48,
+    "currency": "USD",
+    "images": [
+      "floral-romper-hat-set-18m-set",
+      "floral-romper-hat-set-18m-romper-front",
+      "floral-romper-hat-set-18m-romper-back",
+      "floral-romper-hat-set-18m-snap-detail",
+      "floral-romper-hat-set-18m-hat"
+    ],
+    "description": "A cheerful size 18M shorts romper with tie shoulders and a matching ruffled hat. Pink and blue flowers bloom across pink and green stripes, with a snap closure at the legs.",
+    "details": ["Size 18M", "Two-piece romper and hat set", "Tie shoulders", "Pink and green floral print", "Snap closure at the legs", "Matching ruffled hat"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/bJe5kDa2if86gIQ5YCcAo0o"
+      }
+    ]
   }
 ]
