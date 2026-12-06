@@ -510,4 +510,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/5kQcN50rI0dc64cdr4cAo0g" },
     ]);
   });
+
+  it("lists 4T Floral Shorts in Girls Bottoms with four matching photos", () => {
+    const shorts = productsIn("girls", "bottoms").find((product) => product.slug === "4t-floral-shorts");
+    expect(shorts?.name).toBe("4T Floral Shorts");
+    expect(shorts?.images).toEqual([
+      "floral-shorts-4t-front",
+      "floral-shorts-4t-back",
+      "floral-shorts-4t-waistband-detail",
+      "floral-shorts-4t-hem-detail",
+    ]);
+    if (!shorts) throw new Error("4T Floral Shorts must be listed");
+    expect(productPhotos(shorts)).toHaveLength(4);
+  });
+
+  it("prices 4T Floral Shorts at exactly $25 USD", () => {
+    expect(findProduct("4t-floral-shorts")?.price).toBe(25);
+    expect(findProduct("4t-floral-shorts")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for 4T Floral Shorts", () => {
+    expect(findProduct("4t-floral-shorts")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/dRm6oH3DUe42aks0EicAo0h" },
+    ]);
+  });
 });

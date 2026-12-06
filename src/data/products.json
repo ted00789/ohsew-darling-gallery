@@ -423,5 +423,29 @@
         "url": "https://buy.stripe.com/5kQcN50rI0dc64cdr4cAo0g"
       }
     ]
+  },
+  {
+    "slug": "4t-floral-shorts",
+    "name": "4T Floral Shorts",
+    "section": "girls",
+    "subcategory": "bottoms",
+    "price": 25,
+    "currency": "USD",
+    "images": [
+      "floral-shorts-4t-front",
+      "floral-shorts-4t-back",
+      "floral-shorts-4t-waistband-detail",
+      "floral-shorts-4t-hem-detail"
+    ],
+    "description": "Floral-print shorts in size 4T, with pink, peach, and yellow flowers on a light background and a gathered elastic waistband.",
+    "details": ["Size 4T", "Pink, peach, and yellow floral print", "Elastic waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/dRm6oH3DUe42aks0EicAo0h"
+      }
+    ]
   }
 ]
