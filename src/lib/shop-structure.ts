@@ -11,6 +11,7 @@ export const shopSections = [
     blurb: "Dresses, sets, and pretty little layers for girls.",
     subcategories: [
       { name: "Dresses", slug: "dresses" },
+      { name: "One Piece", slug: "one-piece" },
       { name: "Bottoms", slug: "bottoms" },
       { name: "Sets", slug: "sets" },
       { name: "Outerwear", slug: "outerwear" },

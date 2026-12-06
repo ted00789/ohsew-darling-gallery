@@ -558,4 +558,29 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/cNicN56Q6e42bowaeScAo0i" },
     ]);
   });
+
+  it("lists the 6M Christmas Tie Sleeve Romper in Girls One Piece with four matching photos", () => {
+    expect(findSubcategory("girls", "one-piece")?.subcategory.name).toBe("One Piece");
+    const romper = productsIn("girls", "one-piece").find((product) => product.slug === "6m-christmas-tie-sleeve-romper");
+    expect(romper?.name).toBe("6M Christmas Tie Sleeve Romper");
+    expect(romper?.images).toEqual([
+      "christmas-romper-6m-front",
+      "christmas-romper-6m-back",
+      "christmas-romper-6m-tie-pocket-detail",
+      "christmas-romper-6m-snap-detail",
+    ]);
+    if (!romper) throw new Error("Christmas Tie Sleeve Romper must be listed");
+    expect(productPhotos(romper)).toHaveLength(4);
+  });
+
+  it("prices the 6M Christmas Tie Sleeve Romper at exactly $40 USD", () => {
+    expect(findProduct("6m-christmas-tie-sleeve-romper")?.price).toBe(40);
+    expect(findProduct("6m-christmas-tie-sleeve-romper")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the 6M Christmas Tie Sleeve Romper", () => {
+    expect(findProduct("6m-christmas-tie-sleeve-romper")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/3cI00j8Ye0dcaks1ImcAo0j" },
+    ]);
+  });
 });

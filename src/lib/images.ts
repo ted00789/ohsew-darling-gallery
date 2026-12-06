@@ -112,6 +112,10 @@ import sunflowerPants4tFront from "@/assets/sunflower-pants-4t-front.jpeg.asset.
 import sunflowerPants4tBack from "@/assets/sunflower-pants-4t-back.jpeg.asset.json";
 import sunflowerPants4tWaistbandDetail from "@/assets/sunflower-pants-4t-waistband-detail.jpeg.asset.json";
 import sunflowerPants4tHemDetail from "@/assets/sunflower-pants-4t-hem-detail.jpeg.asset.json";
+import christmasRomper6mFront from "@/assets/christmas-romper-6m-front.jpeg.asset.json";
+import christmasRomper6mBack from "@/assets/christmas-romper-6m-back.jpeg.asset.json";
+import christmasRomper6mTiePocketDetail from "@/assets/christmas-romper-6m-tie-pocket-detail.jpeg.asset.json";
+import christmasRomper6mSnapDetail from "@/assets/christmas-romper-6m-snap-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -226,6 +230,10 @@ export const productImages: Record<string, string> = {
   "sunflower-pants-4t-back": sunflowerPants4tBack.url,
   "sunflower-pants-4t-waistband-detail": sunflowerPants4tWaistbandDetail.url,
   "sunflower-pants-4t-hem-detail": sunflowerPants4tHemDetail.url,
+  "christmas-romper-6m-front": christmasRomper6mFront.url,
+  "christmas-romper-6m-back": christmasRomper6mBack.url,
+  "christmas-romper-6m-tie-pocket-detail": christmasRomper6mTiePocketDetail.url,
+  "christmas-romper-6m-snap-detail": christmasRomper6mSnapDetail.url,
 };
 
 export function resolveImage(key: string) {
