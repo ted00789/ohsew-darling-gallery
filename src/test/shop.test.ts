@@ -210,4 +210,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/cNi28r1vM1hgaksbiWcAo04" },
     ]);
   });
+
+  it("lists the 3-6M Boys Cars Button Up One-Piece in Boys One Piece with all four photos", () => {
+    const piece = productsIn("boys", "one-piece").find((product) => product.slug === "3-6m-boys-cars-button-up-one-piece");
+    expect(piece?.name).toBe("3-6M Boys Cars Button Up One-Piece");
+    expect(piece?.images).toEqual([
+      "boys-cars-one-piece-front",
+      "boys-cars-one-piece-back",
+      "boys-cars-one-piece-button-detail",
+      "boys-cars-one-piece-fabric-detail",
+    ]);
+    if (!piece) throw new Error("Boys Cars Button Up One-Piece must be listed");
+    expect(productPhotos(piece)).toHaveLength(4);
+  });
+
+  it("prices the Boys Cars Button Up One-Piece at exactly $35 USD", () => {
+    expect(findProduct("3-6m-boys-cars-button-up-one-piece")?.price).toBe(35);
+    expect(findProduct("3-6m-boys-cars-button-up-one-piece")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Boys Cars Button Up One-Piece", () => {
+    expect(findProduct("3-6m-boys-cars-button-up-one-piece")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/14A3cv8Ye0dc508biWcAo05" },
+    ]);
+  });
 });

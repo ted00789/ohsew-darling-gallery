@@ -123,5 +123,29 @@
         "url": "https://buy.stripe.com/cNi28r1vM1hgaksbiWcAo04"
       }
     ]
+  },
+  {
+    "slug": "3-6m-boys-cars-button-up-one-piece",
+    "name": "3-6M Boys Cars Button Up One-Piece",
+    "section": "boys",
+    "subcategory": "one-piece",
+    "price": 35,
+    "currency": "USD",
+    "images": [
+      "boys-cars-one-piece-front",
+      "boys-cars-one-piece-back",
+      "boys-cars-one-piece-button-detail",
+      "boys-cars-one-piece-fabric-detail"
+    ],
+    "description": "A white one-piece with colorful cars and trucks, red front buttons, and short sleeves, handmade for ages 3–6 months.",
+    "details": ["Size 3–6 months", "Colorful car-and-truck print", "Red button front", "Short sleeves and legs"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/14A3cv8Ye0dc508biWcAo05"
+      }
+    ]
   }
 ]

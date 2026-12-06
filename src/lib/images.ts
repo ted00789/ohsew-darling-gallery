@@ -44,6 +44,10 @@ import valentinesPoshDressBack from "@/assets/valentines-posh-dress-back.jpeg.as
 import valentinesPoshDressCollarDetail from "@/assets/valentines-posh-dress-collar-detail.jpeg.asset.json";
 import valentinesPoshDressSleeveDetail from "@/assets/valentines-posh-dress-sleeve-detail.jpeg.asset.json";
 import valentinesPoshDressBackButtons from "@/assets/valentines-posh-dress-back-buttons.jpeg.asset.json";
+import boysCarsOnePieceFront from "@/assets/boys-cars-one-piece-front.jpeg.asset.json";
+import boysCarsOnePieceBack from "@/assets/boys-cars-one-piece-back.jpeg.asset.json";
+import boysCarsOnePieceButtonDetail from "@/assets/boys-cars-one-piece-button-detail.jpeg.asset.json";
+import boysCarsOnePieceFabricDetail from "@/assets/boys-cars-one-piece-fabric-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -90,6 +94,10 @@ export const productImages: Record<string, string> = {
   "valentines-posh-dress-collar-detail": valentinesPoshDressCollarDetail.url,
   "valentines-posh-dress-sleeve-detail": valentinesPoshDressSleeveDetail.url,
   "valentines-posh-dress-back-buttons": valentinesPoshDressBackButtons.url,
+  "boys-cars-one-piece-front": boysCarsOnePieceFront.url,
+  "boys-cars-one-piece-back": boysCarsOnePieceBack.url,
+  "boys-cars-one-piece-button-detail": boysCarsOnePieceButtonDetail.url,
+  "boys-cars-one-piece-fabric-detail": boysCarsOnePieceFabricDetail.url,
 };
 
 export function resolveImage(key: string) {
