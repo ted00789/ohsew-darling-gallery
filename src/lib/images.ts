@@ -166,6 +166,11 @@ import prettyPinkBowAlternate from "@/assets/pretty-pink-door-bow-alternate-view
 import prettyPinkBowBack from "@/assets/pretty-pink-door-bow-back.jpeg.asset.json";
 import prettyPinkBowDetail from "@/assets/pretty-pink-door-bow-bow-detail.jpeg.asset.json";
 import prettyPinkBowTail from "@/assets/pretty-pink-door-bow-tail-detail.jpeg.asset.json";
+import angelPurseFront from "@/assets/quilted-angel-play-purse-front.jpeg.asset.json";
+import angelPurseBack from "@/assets/quilted-angel-play-purse-back.jpeg.asset.json";
+import angelPurseTie from "@/assets/quilted-angel-play-purse-tie-detail.jpeg.asset.json";
+import angelPurseLining from "@/assets/quilted-angel-play-purse-lining-detail.jpeg.asset.json";
+import angelPurseInterior from "@/assets/quilted-angel-play-purse-interior-view.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -334,6 +339,11 @@ export const productImages: Record<string, string> = {
   "pretty-pink-door-bow-back": prettyPinkBowBack.url,
   "pretty-pink-door-bow-bow-detail": prettyPinkBowDetail.url,
   "pretty-pink-door-bow-tail-detail": prettyPinkBowTail.url,
+  "quilted-angel-play-purse-front": angelPurseFront.url,
+  "quilted-angel-play-purse-back": angelPurseBack.url,
+  "quilted-angel-play-purse-tie-detail": angelPurseTie.url,
+  "quilted-angel-play-purse-lining-detail": angelPurseLining.url,
+  "quilted-angel-play-purse-interior-view": angelPurseInterior.url,
 };
 
 export function resolveImage(key: string) {

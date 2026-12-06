@@ -833,4 +833,29 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/eVqdR92zQ6BA508biWcAo0t" },
     ]);
   });
+
+  it("lists Quilted Angel Play Purse in Accessories Purses with five matching photos", () => {
+    const purse = productsIn("accessories", "purses").find((product) => product.slug === "quilted-angel-play-purse");
+    expect(purse?.name).toBe('Quilted Angel Play "Purse"');
+    expect(purse?.images).toEqual([
+      "quilted-angel-play-purse-front",
+      "quilted-angel-play-purse-back",
+      "quilted-angel-play-purse-tie-detail",
+      "quilted-angel-play-purse-lining-detail",
+      "quilted-angel-play-purse-interior-view",
+    ]);
+    if (!purse) throw new Error("Quilted Angel Play Purse must be listed");
+    expect(productPhotos(purse)).toHaveLength(5);
+  });
+
+  it("prices Quilted Angel Play Purse at exactly $18 USD", () => {
+    expect(findProduct("quilted-angel-play-purse")?.price).toBe(18);
+    expect(findProduct("quilted-angel-play-purse")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for Quilted Angel Play Purse", () => {
+    expect(findProduct("quilted-angel-play-purse")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/eVqaEXb6m9NM64c9aOcAo0u" },
+    ]);
+  });
 });

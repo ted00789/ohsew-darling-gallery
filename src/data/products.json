@@ -745,5 +745,30 @@
         "url": "https://buy.stripe.com/eVqdR92zQ6BA508biWcAo0t"
       }
     ]
+  },
+  {
+    "slug": "quilted-angel-play-purse",
+    "name": "Quilted Angel Play \"Purse\"",
+    "section": "accessories",
+    "subcategory": "purses",
+    "price": 18,
+    "currency": "USD",
+    "images": [
+      "quilted-angel-play-purse-front",
+      "quilted-angel-play-purse-back",
+      "quilted-angel-play-purse-tie-detail",
+      "quilted-angel-play-purse-lining-detail",
+      "quilted-angel-play-purse-interior-view"
+    ],
+    "description": "A quilted play purse in blue angel-print fabric, finished with patterned handles and red and cream gingham lining. A matching gingham tie adds a sweet finishing touch.",
+    "details": ["Blue angel and star print", "Diamond quilting", "Patterned fabric handles", "Red and cream gingham lining", "Gingham tie closure"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/eVqaEXb6m9NM64c9aOcAo0u"
+      }
+    ]
   }
 ]
