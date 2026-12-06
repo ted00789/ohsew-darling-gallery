@@ -131,6 +131,12 @@ import poohFloralShortsSet12mFront from "@/assets/pooh-floral-shorts-set-12m-fro
 import poohFloralShortsSet12mBack from "@/assets/pooh-floral-shorts-set-12m-back.jpeg.asset.json";
 import poohFloralShortsSet12mShorts from "@/assets/pooh-floral-shorts-set-12m-shorts.jpeg.asset.json";
 import poohFloralShortsSet12mWaistbandDetail from "@/assets/pooh-floral-shorts-set-12m-waistband-detail.jpeg.asset.json";
+import boysPoohPocketSet18mOutfit from "@/assets/boys-pooh-pocket-set-18m-outfit.jpeg.asset.json";
+import boysPoohPocketSet18mEmbroideryDetail from "@/assets/boys-pooh-pocket-set-18m-embroidery-detail.jpeg.asset.json";
+import boysPoohPocketSet18mShortsFront from "@/assets/boys-pooh-pocket-set-18m-shorts-front.jpeg.asset.json";
+import boysPoohPocketSet18mShortsBack from "@/assets/boys-pooh-pocket-set-18m-shorts-back.jpeg.asset.json";
+import boysPoohPocketSet18mPocketDetail from "@/assets/boys-pooh-pocket-set-18m-pocket-detail.jpeg.asset.json";
+import boysPoohPocketSet18mPocketCloseup from "@/assets/boys-pooh-pocket-set-18m-pocket-closeup.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -264,6 +270,12 @@ export const productImages: Record<string, string> = {
   "pooh-floral-shorts-set-12m-back": poohFloralShortsSet12mBack.url,
   "pooh-floral-shorts-set-12m-shorts": poohFloralShortsSet12mShorts.url,
   "pooh-floral-shorts-set-12m-waistband-detail": poohFloralShortsSet12mWaistbandDetail.url,
+  "boys-pooh-pocket-set-18m-outfit": boysPoohPocketSet18mOutfit.url,
+  "boys-pooh-pocket-set-18m-embroidery-detail": boysPoohPocketSet18mEmbroideryDetail.url,
+  "boys-pooh-pocket-set-18m-shorts-front": boysPoohPocketSet18mShortsFront.url,
+  "boys-pooh-pocket-set-18m-shorts-back": boysPoohPocketSet18mShortsBack.url,
+  "boys-pooh-pocket-set-18m-pocket-detail": boysPoohPocketSet18mPocketDetail.url,
+  "boys-pooh-pocket-set-18m-pocket-closeup": boysPoohPocketSet18mPocketCloseup.url,
 };
 
 export function resolveImage(key: string) {

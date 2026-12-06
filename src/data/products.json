@@ -570,5 +570,31 @@
         "url": "https://buy.stripe.com/cNibJ18Ye8JIdwE0EicAo0m"
       }
     ]
+  },
+  {
+    "slug": "18m-boys-winnie-the-pooh-pocket-shorts-set",
+    "name": "18M Boys Winnie the Pooh Pocket Shorts Set",
+    "section": "boys",
+    "subcategory": "sets",
+    "price": 40,
+    "currency": "USD",
+    "images": [
+      "boys-pooh-pocket-set-18m-outfit",
+      "boys-pooh-pocket-set-18m-embroidery-detail",
+      "boys-pooh-pocket-set-18m-shorts-front",
+      "boys-pooh-pocket-set-18m-shorts-back",
+      "boys-pooh-pocket-set-18m-pocket-detail",
+      "boys-pooh-pocket-set-18m-pocket-closeup"
+    ],
+    "description": "A size 18M set pairing a white short-sleeve shirt with red gingham pocket shorts. The shirt features Winnie the Pooh with honey pots and a bee in an embroidered design, while the shorts have an elastic waistband and patch pockets.",
+    "details": ["Size 18M", "Two-piece shirt and shorts set", "Winnie the Pooh honey-pot embroidery", "Red gingham shorts with patch pockets", "Elastic waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/8x29AT0rI7FEcsA5YCcAo0n"
+      }
+    ]
   }
 ]

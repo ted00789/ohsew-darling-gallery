@@ -658,4 +658,30 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/cNibJ18Ye8JIdwE0EicAo0m" },
     ]);
   });
+
+  it("lists the 18M Boys Winnie the Pooh Pocket Shorts Set in Boys Sets with six matching photos", () => {
+    const set = productsIn("boys", "sets").find((product) => product.slug === "18m-boys-winnie-the-pooh-pocket-shorts-set");
+    expect(set?.name).toBe("18M Boys Winnie the Pooh Pocket Shorts Set");
+    expect(set?.images).toEqual([
+      "boys-pooh-pocket-set-18m-outfit",
+      "boys-pooh-pocket-set-18m-embroidery-detail",
+      "boys-pooh-pocket-set-18m-shorts-front",
+      "boys-pooh-pocket-set-18m-shorts-back",
+      "boys-pooh-pocket-set-18m-pocket-detail",
+      "boys-pooh-pocket-set-18m-pocket-closeup",
+    ]);
+    if (!set) throw new Error("18M Boys Winnie the Pooh Pocket Shorts Set must be listed");
+    expect(productPhotos(set)).toHaveLength(6);
+  });
+
+  it("prices the 18M Boys Winnie the Pooh Pocket Shorts Set at exactly $40 USD", () => {
+    expect(findProduct("18m-boys-winnie-the-pooh-pocket-shorts-set")?.price).toBe(40);
+    expect(findProduct("18m-boys-winnie-the-pooh-pocket-shorts-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the 18M Boys Winnie the Pooh Pocket Shorts Set", () => {
+    expect(findProduct("18m-boys-winnie-the-pooh-pocket-shorts-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/8x29AT0rI7FEcsA5YCcAo0n" },
+    ]);
+  });
 });
