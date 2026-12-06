@@ -234,4 +234,31 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/14A3cv8Ye0dc508biWcAo05" },
     ]);
   });
+
+  it("lists the 3-6M Boys Teddy Vest & Shorts Set in Boys Sets with all seven photos", () => {
+    const set = productsIn("boys", "sets").find((product) => product.slug === "3-6m-boys-teddy-vest-shorts-set");
+    expect(set?.name).toBe("3-6M Boys Teddy Vest & Shorts Set");
+    expect(set?.images).toEqual([
+      "boys-teddy-vest-shorts-front",
+      "boys-teddy-vest-shorts-back",
+      "boys-teddy-vest-shorts-back-strap-detail",
+      "boys-teddy-vest-shorts-vest-button-detail",
+      "boys-teddy-vest-shorts-shorts",
+      "boys-teddy-vest-shorts-waistband-detail",
+      "boys-teddy-vest-shorts-hem-detail",
+    ]);
+    if (!set) throw new Error("Boys Teddy Vest & Shorts Set must be listed");
+    expect(productPhotos(set)).toHaveLength(7);
+  });
+
+  it("prices the Boys Teddy Vest & Shorts Set at exactly $50 USD", () => {
+    expect(findProduct("3-6m-boys-teddy-vest-shorts-set")?.price).toBe(50);
+    expect(findProduct("3-6m-boys-teddy-vest-shorts-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Boys Teddy Vest & Shorts Set", () => {
+    expect(findProduct("3-6m-boys-teddy-vest-shorts-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/14A4gzgqG6BAdwEev8cAo06" },
+    ]);
+  });
 });

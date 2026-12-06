@@ -48,6 +48,13 @@ import boysCarsOnePieceFront from "@/assets/boys-cars-one-piece-front.jpeg.asset
 import boysCarsOnePieceBack from "@/assets/boys-cars-one-piece-back.jpeg.asset.json";
 import boysCarsOnePieceButtonDetail from "@/assets/boys-cars-one-piece-button-detail.jpeg.asset.json";
 import boysCarsOnePieceFabricDetail from "@/assets/boys-cars-one-piece-fabric-detail.jpeg.asset.json";
+import boysTeddyVestShortsFront from "@/assets/boys-teddy-vest-shorts-front.jpeg.asset.json";
+import boysTeddyVestShortsBack from "@/assets/boys-teddy-vest-shorts-back.jpeg.asset.json";
+import boysTeddyVestShortsBackStrapDetail from "@/assets/boys-teddy-vest-shorts-back-strap-detail.jpeg.asset.json";
+import boysTeddyVestShortsVestButtonDetail from "@/assets/boys-teddy-vest-shorts-vest-button-detail.jpeg.asset.json";
+import boysTeddyVestShortsShorts from "@/assets/boys-teddy-vest-shorts-shorts.jpeg.asset.json";
+import boysTeddyVestShortsWaistbandDetail from "@/assets/boys-teddy-vest-shorts-waistband-detail.jpeg.asset.json";
+import boysTeddyVestShortsHemDetail from "@/assets/boys-teddy-vest-shorts-hem-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -98,6 +105,13 @@ export const productImages: Record<string, string> = {
   "boys-cars-one-piece-back": boysCarsOnePieceBack.url,
   "boys-cars-one-piece-button-detail": boysCarsOnePieceButtonDetail.url,
   "boys-cars-one-piece-fabric-detail": boysCarsOnePieceFabricDetail.url,
+  "boys-teddy-vest-shorts-front": boysTeddyVestShortsFront.url,
+  "boys-teddy-vest-shorts-back": boysTeddyVestShortsBack.url,
+  "boys-teddy-vest-shorts-back-strap-detail": boysTeddyVestShortsBackStrapDetail.url,
+  "boys-teddy-vest-shorts-vest-button-detail": boysTeddyVestShortsVestButtonDetail.url,
+  "boys-teddy-vest-shorts-shorts": boysTeddyVestShortsShorts.url,
+  "boys-teddy-vest-shorts-waistband-detail": boysTeddyVestShortsWaistbandDetail.url,
+  "boys-teddy-vest-shorts-hem-detail": boysTeddyVestShortsHemDetail.url,
 };
 
 export function resolveImage(key: string) {

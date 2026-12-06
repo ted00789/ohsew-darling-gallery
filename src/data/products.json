@@ -147,5 +147,32 @@
         "url": "https://buy.stripe.com/14A3cv8Ye0dc508biWcAo05"
       }
     ]
+  },
+  {
+    "slug": "3-6m-boys-teddy-vest-shorts-set",
+    "name": "3-6M Boys Teddy Vest & Shorts Set",
+    "section": "boys",
+    "subcategory": "sets",
+    "price": 50,
+    "currency": "USD",
+    "images": [
+      "boys-teddy-vest-shorts-front",
+      "boys-teddy-vest-shorts-back",
+      "boys-teddy-vest-shorts-back-strap-detail",
+      "boys-teddy-vest-shorts-vest-button-detail",
+      "boys-teddy-vest-shorts-shorts",
+      "boys-teddy-vest-shorts-waistband-detail",
+      "boys-teddy-vest-shorts-hem-detail"
+    ],
+    "description": "A red teddy-bear-print vest and matching shorts with black buttons and trim, handmade for ages 3–6 months.",
+    "details": ["Size 3–6 months", "Matching vest and shorts", "Red teddy-bear-print fabric", "Black buttons and trim", "Crossed back straps", "Elastic shorts waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/14A4gzgqG6BAdwEev8cAo06"
+      }
+    ]
   }
 ]
