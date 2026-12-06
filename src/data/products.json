@@ -447,5 +447,29 @@
         "url": "https://buy.stripe.com/dRm6oH3DUe42aks0EicAo0h"
       }
     ]
+  },
+  {
+    "slug": "4t-sunflower-pants",
+    "name": "4T Sunflower Pants",
+    "section": "girls",
+    "subcategory": "bottoms",
+    "price": 28,
+    "currency": "USD",
+    "images": [
+      "sunflower-pants-4t-front",
+      "sunflower-pants-4t-back",
+      "sunflower-pants-4t-waistband-detail",
+      "sunflower-pants-4t-hem-detail"
+    ],
+    "description": "Sunflower-print pants in size 4T, with yellow, orange, and red blooms and green leaves on a light background, finished with a gathered elastic waistband.",
+    "details": ["Size 4T", "Colorful sunflower print", "Elastic waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/cNicN56Q6e42bowaeScAo0i"
+      }
+    ]
   }
 ]

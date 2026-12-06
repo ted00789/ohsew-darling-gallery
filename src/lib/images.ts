@@ -108,6 +108,10 @@ import floralShorts4tFront from "@/assets/floral-shorts-4t-front.jpeg.asset.json
 import floralShorts4tBack from "@/assets/floral-shorts-4t-back.jpeg.asset.json";
 import floralShorts4tWaistbandDetail from "@/assets/floral-shorts-4t-waistband-detail.jpeg.asset.json";
 import floralShorts4tHemDetail from "@/assets/floral-shorts-4t-hem-detail.jpeg.asset.json";
+import sunflowerPants4tFront from "@/assets/sunflower-pants-4t-front.jpeg.asset.json";
+import sunflowerPants4tBack from "@/assets/sunflower-pants-4t-back.jpeg.asset.json";
+import sunflowerPants4tWaistbandDetail from "@/assets/sunflower-pants-4t-waistband-detail.jpeg.asset.json";
+import sunflowerPants4tHemDetail from "@/assets/sunflower-pants-4t-hem-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -218,6 +222,10 @@ export const productImages: Record<string, string> = {
   "floral-shorts-4t-back": floralShorts4tBack.url,
   "floral-shorts-4t-waistband-detail": floralShorts4tWaistbandDetail.url,
   "floral-shorts-4t-hem-detail": floralShorts4tHemDetail.url,
+  "sunflower-pants-4t-front": sunflowerPants4tFront.url,
+  "sunflower-pants-4t-back": sunflowerPants4tBack.url,
+  "sunflower-pants-4t-waistband-detail": sunflowerPants4tWaistbandDetail.url,
+  "sunflower-pants-4t-hem-detail": sunflowerPants4tHemDetail.url,
 };
 
 export function resolveImage(key: string) {

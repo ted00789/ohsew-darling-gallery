@@ -534,4 +534,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/dRm6oH3DUe42aks0EicAo0h" },
     ]);
   });
+
+  it("lists 4T Sunflower Pants in Girls Bottoms with four matching photos", () => {
+    const pants = productsIn("girls", "bottoms").find((product) => product.slug === "4t-sunflower-pants");
+    expect(pants?.name).toBe("4T Sunflower Pants");
+    expect(pants?.images).toEqual([
+      "sunflower-pants-4t-front",
+      "sunflower-pants-4t-back",
+      "sunflower-pants-4t-waistband-detail",
+      "sunflower-pants-4t-hem-detail",
+    ]);
+    if (!pants) throw new Error("4T Sunflower Pants must be listed");
+    expect(productPhotos(pants)).toHaveLength(4);
+  });
+
+  it("prices 4T Sunflower Pants at exactly $28 USD", () => {
+    expect(findProduct("4t-sunflower-pants")?.price).toBe(28);
+    expect(findProduct("4t-sunflower-pants")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for 4T Sunflower Pants", () => {
+    expect(findProduct("4t-sunflower-pants")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/cNicN56Q6e42bowaeScAo0i" },
+    ]);
+  });
 });
