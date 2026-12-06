@@ -75,6 +75,12 @@ import boysConstructionSetAppliqueDetail from "@/assets/boys-construction-set-ap
 import boysConstructionSetShorts from "@/assets/boys-construction-set-shorts.jpeg.asset.json";
 import boysConstructionSetWaistbandDetail from "@/assets/boys-construction-set-waistband-detail.jpeg.asset.json";
 import boysConstructionSetHemDetail from "@/assets/boys-construction-set-hem-detail.jpeg.asset.json";
+import boysMonsterTruckSetOutfit from "@/assets/boys-monster-truck-set-outfit.jpeg.asset.json";
+import boysMonsterTruckSetShirt from "@/assets/boys-monster-truck-set-shirt.jpeg.asset.json";
+import boysMonsterTruckSetAppliqueDetail from "@/assets/boys-monster-truck-set-applique-detail.jpeg.asset.json";
+import boysMonsterTruckSetShorts from "@/assets/boys-monster-truck-set-shorts.jpeg.asset.json";
+import boysMonsterTruckSetWaistbandDetail from "@/assets/boys-monster-truck-set-waistband-detail.jpeg.asset.json";
+import boysMonsterTruckSetHemDetail from "@/assets/boys-monster-truck-set-hem-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -152,6 +158,12 @@ export const productImages: Record<string, string> = {
   "boys-construction-set-shorts": boysConstructionSetShorts.url,
   "boys-construction-set-waistband-detail": boysConstructionSetWaistbandDetail.url,
   "boys-construction-set-hem-detail": boysConstructionSetHemDetail.url,
+  "boys-monster-truck-set-outfit": boysMonsterTruckSetOutfit.url,
+  "boys-monster-truck-set-shirt": boysMonsterTruckSetShirt.url,
+  "boys-monster-truck-set-applique-detail": boysMonsterTruckSetAppliqueDetail.url,
+  "boys-monster-truck-set-shorts": boysMonsterTruckSetShorts.url,
+  "boys-monster-truck-set-waistband-detail": boysMonsterTruckSetWaistbandDetail.url,
+  "boys-monster-truck-set-hem-detail": boysMonsterTruckSetHemDetail.url,
 };
 
 export function resolveImage(key: string) {

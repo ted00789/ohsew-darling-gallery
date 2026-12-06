@@ -274,5 +274,31 @@
         "url": "https://buy.stripe.com/5kQ3cv3DUaRQ1NWgDgcAo0a"
       }
     ]
+  },
+  {
+    "slug": "3t-boys-monster-truck-applique-shorts-set",
+    "name": "3T Boys Monster Truck Appliqué Shorts Set",
+    "section": "boys",
+    "subcategory": "sets",
+    "price": 40,
+    "currency": "USD",
+    "images": [
+      "boys-monster-truck-set-outfit",
+      "boys-monster-truck-set-shirt",
+      "boys-monster-truck-set-applique-detail",
+      "boys-monster-truck-set-shorts",
+      "boys-monster-truck-set-waistband-detail",
+      "boys-monster-truck-set-hem-detail"
+    ],
+    "description": "A white short-sleeve shirt with a blue monster truck appliqué, paired with blue shorts featuring colorful monster trucks and checkered flags, in size 3T.",
+    "details": ["Size 3T", "Matching shirt and shorts", "Blue monster truck appliqué on white shirt", "Colorful monster-truck-and-checkered-flag-print shorts", "Elastic shorts waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/bJe7sLgqGf86eAI4UycAo0b"
+      }
+    ]
   }
 ]

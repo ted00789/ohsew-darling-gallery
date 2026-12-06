@@ -361,4 +361,30 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/5kQ3cv3DUaRQ1NWgDgcAo0a" },
     ]);
   });
+
+  it("lists the 3T Boys Monster Truck Appliqué Shorts Set in Boys Sets with six matching photos", () => {
+    const set = productsIn("boys", "sets").find((product) => product.slug === "3t-boys-monster-truck-applique-shorts-set");
+    expect(set?.name).toBe("3T Boys Monster Truck Appliqué Shorts Set");
+    expect(set?.images).toEqual([
+      "boys-monster-truck-set-outfit",
+      "boys-monster-truck-set-shirt",
+      "boys-monster-truck-set-applique-detail",
+      "boys-monster-truck-set-shorts",
+      "boys-monster-truck-set-waistband-detail",
+      "boys-monster-truck-set-hem-detail",
+    ]);
+    if (!set) throw new Error("Boys Monster Truck Appliqué Shorts Set must be listed");
+    expect(productPhotos(set)).toHaveLength(6);
+  });
+
+  it("prices the Boys Monster Truck Appliqué Shorts Set at exactly $40 USD", () => {
+    expect(findProduct("3t-boys-monster-truck-applique-shorts-set")?.price).toBe(40);
+    expect(findProduct("3t-boys-monster-truck-applique-shorts-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Boys Monster Truck Appliqué Shorts Set", () => {
+    expect(findProduct("3t-boys-monster-truck-applique-shorts-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/bJe7sLgqGf86eAI4UycAo0b" },
+    ]);
+  });
 });
