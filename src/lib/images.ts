@@ -157,6 +157,10 @@ import fallFoodsBowFront from "@/assets/fall-foods-door-bow-front.jpeg.asset.jso
 import fallFoodsBowAlternate from "@/assets/fall-foods-door-bow-alternate-view.jpeg.asset.json";
 import fallFoodsBowDetail from "@/assets/fall-foods-door-bow-bow-detail.jpeg.asset.json";
 import fallFoodsBowTail from "@/assets/fall-foods-door-bow-tail-detail.jpeg.asset.json";
+import petiteBowFront from "@/assets/petite-decor-bow-front.jpeg.asset.json";
+import petiteBowAlternate from "@/assets/petite-decor-bow-alternate-view.jpeg.asset.json";
+import petiteBowDetail from "@/assets/petite-decor-bow-bow-detail.jpeg.asset.json";
+import petiteBowTail from "@/assets/petite-decor-bow-tail-detail.jpeg.asset.json";
 
 export const productImages: Record<string, string> = {
   "girls-floral-dress": girlsFloralDress.url,
@@ -316,6 +320,10 @@ export const productImages: Record<string, string> = {
   "fall-foods-door-bow-alternate-view": fallFoodsBowAlternate.url,
   "fall-foods-door-bow-bow-detail": fallFoodsBowDetail.url,
   "fall-foods-door-bow-tail-detail": fallFoodsBowTail.url,
+  "petite-decor-bow-front": petiteBowFront.url,
+  "petite-decor-bow-alternate-view": petiteBowAlternate.url,
+  "petite-decor-bow-bow-detail": petiteBowDetail.url,
+  "petite-decor-bow-tail-detail": petiteBowTail.url,
 };
 
 export function resolveImage(key: string) {

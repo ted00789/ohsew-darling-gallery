@@ -696,5 +696,29 @@
         "url": "https://buy.stripe.com/aFa6oH1vM1hg9go2MqcAo0r"
       }
     ]
+  },
+  {
+    "slug": "petite-decor-bow",
+    "name": "Petite Decor Bow",
+    "section": "misc",
+    "subcategory": "door-bows",
+    "price": 22,
+    "currency": "USD",
+    "images": [
+      "petite-decor-bow-front",
+      "petite-decor-bow-alternate-view",
+      "petite-decor-bow-bow-detail",
+      "petite-decor-bow-tail-detail"
+    ],
+    "description": "A cheerful petite decor bow in pink fabric scattered with white daisies, yellow centers and green leaves. Gathered loops and pointed fabric tails bring a sweet floral touch to your home.",
+    "details": ["Pink daisy print", "White flowers with yellow centers", "Gathered bow loops", "Pointed fabric tails", "Home decoration"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/4gM4gzfmC4tsbow5YCcAo0s"
+      }
+    ]
   }
 ]

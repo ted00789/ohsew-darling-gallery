@@ -784,4 +784,28 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/aFa6oH1vM1hg9go2MqcAo0r" },
     ]);
   });
+
+  it("lists Petite Decor Bow in Misc Door Bows with four matching photos", () => {
+    const bow = productsIn("misc", "door-bows").find((product) => product.slug === "petite-decor-bow");
+    expect(bow?.name).toBe("Petite Decor Bow");
+    expect(bow?.images).toEqual([
+      "petite-decor-bow-front",
+      "petite-decor-bow-alternate-view",
+      "petite-decor-bow-bow-detail",
+      "petite-decor-bow-tail-detail",
+    ]);
+    if (!bow) throw new Error("Petite Decor Bow must be listed");
+    expect(productPhotos(bow)).toHaveLength(4);
+  });
+
+  it("prices Petite Decor Bow at exactly $22 USD", () => {
+    expect(findProduct("petite-decor-bow")?.price).toBe(22);
+    expect(findProduct("petite-decor-bow")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for Petite Decor Bow", () => {
+    expect(findProduct("petite-decor-bow")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/4gM4gzfmC4tsbow5YCcAo0s" },
+    ]);
+  });
 });
