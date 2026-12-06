@@ -248,5 +248,31 @@
         "url": "https://buy.stripe.com/4gMdR98Ye7FE9godr4cAo09"
       }
     ]
+  },
+  {
+    "slug": "3t-boys-construction-shorts-set",
+    "name": "3T Boys Construction Shorts Set",
+    "section": "boys",
+    "subcategory": "sets",
+    "price": 40,
+    "currency": "USD",
+    "images": [
+      "boys-construction-set-outfit",
+      "boys-construction-set-shirt",
+      "boys-construction-set-applique-detail",
+      "boys-construction-set-shorts",
+      "boys-construction-set-waistband-detail",
+      "boys-construction-set-hem-detail"
+    ],
+    "description": "A white short-sleeve shirt with a red dump truck appliqué and ‘can you DIG it?’ embroidery, paired with navy construction-vehicle-print shorts, in size 3T.",
+    "details": ["Size 3T", "Matching shirt and shorts", "Red dump truck appliqué on white shirt", "‘can you DIG it?’ embroidery", "Navy construction-vehicle-print shorts", "Elastic shorts waistband"],
+    "quantity": 1,
+    "status": "available",
+    "stripeLinks": [
+      {
+        "label": "Pay with card",
+        "url": "https://buy.stripe.com/5kQ3cv3DUaRQ1NWgDgcAo0a"
+      }
+    ]
   }
 ]

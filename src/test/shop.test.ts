@@ -335,4 +335,30 @@ describe("Storefront rules", () => {
       { label: "Pay with card", url: "https://buy.stripe.com/4gMdR98Ye7FE9godr4cAo09" },
     ]);
   });
+
+  it("lists the 3T Boys Construction Shorts Set in Boys Sets with its six matching photos", () => {
+    const set = productsIn("boys", "sets").find((product) => product.slug === "3t-boys-construction-shorts-set");
+    expect(set?.name).toBe("3T Boys Construction Shorts Set");
+    expect(set?.images).toEqual([
+      "boys-construction-set-outfit",
+      "boys-construction-set-shirt",
+      "boys-construction-set-applique-detail",
+      "boys-construction-set-shorts",
+      "boys-construction-set-waistband-detail",
+      "boys-construction-set-hem-detail",
+    ]);
+    if (!set) throw new Error("Boys Construction Shorts Set must be listed");
+    expect(productPhotos(set)).toHaveLength(6);
+  });
+
+  it("prices the Boys Construction Shorts Set at exactly $40 USD", () => {
+    expect(findProduct("3t-boys-construction-shorts-set")?.price).toBe(40);
+    expect(findProduct("3t-boys-construction-shorts-set")?.currency).toBe("USD");
+  });
+
+  it("uses the supplied Stripe link for the Boys Construction Shorts Set", () => {
+    expect(findProduct("3t-boys-construction-shorts-set")?.stripeLinks).toEqual([
+      { label: "Pay with card", url: "https://buy.stripe.com/5kQ3cv3DUaRQ1NWgDgcAo0a" },
+    ]);
+  });
 });
